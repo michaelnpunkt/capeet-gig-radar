@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:24:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:36:46 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-wien.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: SAFARI BONUCO, DAS NEUE LEBEN – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0486cebbbe03fea7c3c3-1</link>
+      <guid isPermaLink="false">0486cebbbe03fea7c3c3:1</guid>
+      <pubDate>Mon, 30 Nov 2026 11:36:46 +0000</pubDate>
+      <description>2026-12-05 · Loop,  Wien · Wien</description>
+    </item>
     <item>
       <title>Abgesagt: Christiane Rösinger, Die REVUE – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5416e287c5d30582b663-2</link>
@@ -699,13 +706,6 @@
       <guid isPermaLink="false">e80a4bc688137b484560:1</guid>
       <pubDate>Thu, 12 Nov 2026 09:51:17 +0000</pubDate>
       <description>2026-11-13 · Celeste,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Geändert: HUGO RACE FATALISTS, Esther Olivia – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-657ccf4ea53d7a9befa3-1</link>
-      <guid isPermaLink="false">657ccf4ea53d7a9befa3:1</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:17 +0000</pubDate>
-      <description>2026-11-15 · Haus der Musik,  Wien · Wien · Line-up: HUGO RACE FATALISTS → HUGO RACE FATALISTS · Esther Olivia</description>
     </item>
   </channel>
 </rss>

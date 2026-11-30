@@ -78410,5 +78410,125 @@
     "guid": "945fa3d7915e9c95aef8:1",
     "kind": "new",
     "revision": 1
+  },
+  {
+    "changes": {
+      "artists": {
+        "from": [
+          {
+            "name": "CF98"
+          }
+        ],
+        "to": [
+          {
+            "name": "CF98"
+          },
+          {
+            "name": "BOING FLIP"
+          }
+        ]
+      }
+    },
+    "detected_at": "2026-11-30T11:36:46.752254+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "POL",
+          "link": "https://cf98.bandcamp.com/",
+          "name": "CF98"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/boingflipband/",
+          "name": "BOING FLIP"
+        }
+      ],
+      "baseline": true,
+      "changed_at": "2026-11-30T11:36:46.752254+00:00",
+      "city": "Graz",
+      "event_date": "2026-12-03",
+      "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+      "genre": {
+        "family": "Punk",
+        "source": "lastfm",
+        "subgenres": []
+      },
+      "id": "1ae2e63e1c1f0c519c49",
+      "last_seen_at": "2026-11-30T11:36:46.752254+00:00",
+      "links": [
+        {
+          "label": "CF98",
+          "url": "https://cf98.bandcamp.com/"
+        },
+        {
+          "label": "BOING FLIP",
+          "url": "https://www.instagram.com/boingflipband/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "03.12.: CF98 (pol) / BOING FLIP @ Music-House, Graz",
+      "state": "Steiermark",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Music-House"
+    },
+    "event_id": "1ae2e63e1c1f0c519c49",
+    "guid": "1ae2e63e1c1f0c519c49:1",
+    "kind": "changed",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-11-30T11:36:46.752254+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.instagram.com/safari.bonuco/",
+          "name": "SAFARI BONUCO"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/noise_leben/",
+          "name": "DAS NEUE LEBEN"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-11-30T11:36:46.752254+00:00",
+      "city": "Wien",
+      "event_date": "2026-12-05",
+      "first_seen_at": "2026-11-30T11:36:46.752254+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "0486cebbbe03fea7c3c3",
+      "last_seen_at": "2026-11-30T11:36:46.752254+00:00",
+      "links": [
+        {
+          "label": "SAFARI BONUCO",
+          "url": "https://www.instagram.com/safari.bonuco/"
+        },
+        {
+          "label": "DAS NEUE LEBEN",
+          "url": "https://www.instagram.com/noise_leben/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "05.12.: SAFARI BONUCO / DAS NEUE LEBEN @ Loop, Wien",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Loop"
+    },
+    "event_id": "0486cebbbe03fea7c3c3",
+    "guid": "0486cebbbe03fea7c3c3:1",
+    "kind": "new",
+    "revision": 1
   }
 ]
