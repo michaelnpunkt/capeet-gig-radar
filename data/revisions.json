@@ -78530,5 +78530,315 @@
     "guid": "0486cebbbe03fea7c3c3:1",
     "kind": "new",
     "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-01T19:17:51.820104+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "SVK",
+          "link": "https://incriminate.bandcamp.com/",
+          "name": "INCRIMINATE"
+        },
+        {
+          "country": "SLO/AUT",
+          "link": null,
+          "name": "CHAIN SCOURGE"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/snoutfever/",
+          "name": "SNOUT FEVER"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-01T19:17:51.820104+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-07",
+      "first_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "2c08f479766ddab5d8dc",
+      "last_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "links": [
+        {
+          "label": "INCRIMINATE",
+          "url": "https://incriminate.bandcamp.com/"
+        },
+        {
+          "label": "SNOUT FEVER",
+          "url": "https://www.instagram.com/snoutfever/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1128960633081634"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "07.01.: INCRIMINATE (svk) / CHAIN SCOURGE (slo/aut) / SNOUT FEVER @ Venster, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Venster"
+    },
+    "event_id": "2c08f479766ddab5d8dc",
+    "guid": "2c08f479766ddab5d8dc:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-01T19:17:51.820104+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.elektroguzzi.net/",
+          "name": "ELEKTRO GUZZI"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-01T19:17:51.820104+00:00",
+      "city": "Dornbirn",
+      "event_date": "2027-02-05",
+      "first_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "genre": {
+        "family": "Electronic/Industrial",
+        "source": "lastfm",
+        "subgenres": []
+      },
+      "id": "0f758678acc4c923962c",
+      "last_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "links": [
+        {
+          "label": "ELEKTRO GUZZI",
+          "url": "https://www.elektroguzzi.net/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/2438032993398606/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "05.02.: ELEKTRO GUZZI @ Spielboden, Dornbirn [fb]",
+      "state": "Vorarlberg",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Spielboden"
+    },
+    "event_id": "0f758678acc4c923962c",
+    "guid": "0f758678acc4c923962c:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-01T19:17:51.820104+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "FRA",
+          "link": "https://pilori.bandcamp.com/",
+          "name": "PILORI"
+        },
+        {
+          "country": null,
+          "link": "https://obsoleteorder666.bandcamp.com/",
+          "name": "OBSOLETE ORDER"
+        },
+        {
+          "country": null,
+          "link": "https://bim666.bandcamp.com/",
+          "name": "BIM"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-01T19:17:51.820104+00:00",
+      "city": "Wien",
+      "event_date": "2027-02-08",
+      "first_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "32b64b8c721728711992",
+      "last_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "links": [
+        {
+          "label": "PILORI",
+          "url": "https://pilori.bandcamp.com/"
+        },
+        {
+          "label": "OBSOLETE ORDER",
+          "url": "https://obsoleteorder666.bandcamp.com/"
+        },
+        {
+          "label": "BIM",
+          "url": "https://bim666.bandcamp.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1099101759754875"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "08.02.: PILORI (fra) / OBSOLETE ORDER / BIM @ Venster, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Venster"
+    },
+    "event_id": "32b64b8c721728711992",
+    "guid": "32b64b8c721728711992:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-01T19:17:51.820104+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "GRE/AUS",
+          "link": "https://frenzee.bandcamp.com/",
+          "name": "FRENZEE"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-01T19:17:51.820104+00:00",
+      "city": "Wien",
+      "event_date": "2027-05-20",
+      "first_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "a64831a0c78c80d83286",
+      "last_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "links": [
+        {
+          "label": "FRENZEE",
+          "url": "https://frenzee.bandcamp.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1170101008910054"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "20.05.: FRENZEE (gre/aus) @ Arena (kl. Halle), Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Arena (kl. Halle)"
+    },
+    "event_id": "a64831a0c78c80d83286",
+    "guid": "a64831a0c78c80d83286:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-01T19:17:51.820104+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "USA",
+          "link": "https://www.thestrokes.com/",
+          "name": "The STROKES"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-01T19:17:51.820104+00:00",
+      "city": "Klam",
+      "event_date": "2027-06-20",
+      "first_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "06481c9bf189823c4795",
+      "last_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "links": [
+        {
+          "label": "The STROKES",
+          "url": "https://www.thestrokes.com/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "20.06.: The STROKES (usa) @ Burg Clam, Klam",
+      "state": "Oberösterreich",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Burg Clam"
+    },
+    "event_id": "06481c9bf189823c4795",
+    "guid": "06481c9bf189823c4795:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-01T19:17:51.820104+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "USA",
+          "link": "https://prongmusic.com/",
+          "name": "PRONG"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-01T19:17:51.820104+00:00",
+      "city": "Wien",
+      "event_date": "2027-07-29",
+      "first_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "a295525a4a42510371f6",
+      "last_seen_at": "2026-12-01T19:17:51.820104+00:00",
+      "links": [
+        {
+          "label": "PRONG",
+          "url": "https://prongmusic.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1463233511988197/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "29.07.: PRONG (usa) @ Szene, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Szene"
+    },
+    "event_id": "a295525a4a42510371f6",
+    "guid": "a295525a4a42510371f6:1",
+    "kind": "new",
+    "revision": 1
   }
 ]

@@ -5,8 +5,50 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:36:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: INCRIMINATE, CHAIN SCOURGE, SNOUT FEVER – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2c08f479766ddab5d8dc-1</link>
+      <guid isPermaLink="false">2c08f479766ddab5d8dc:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-01-07 · Venster,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: ELEKTRO GUZZI – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0f758678acc4c923962c-1</link>
+      <guid isPermaLink="false">0f758678acc4c923962c:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-02-05 · Spielboden,  Dornbirn · Vorarlberg</description>
+    </item>
+    <item>
+      <title>Neu: PILORI, OBSOLETE ORDER, BIM – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-32b64b8c721728711992-1</link>
+      <guid isPermaLink="false">32b64b8c721728711992:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-02-08 · Venster,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: FRENZEE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a64831a0c78c80d83286-1</link>
+      <guid isPermaLink="false">a64831a0c78c80d83286:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-05-20 · Arena (kl. Halle),  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: The STROKES – Klam</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-06481c9bf189823c4795-1</link>
+      <guid isPermaLink="false">06481c9bf189823c4795:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-06-20 · Burg Clam,  Klam · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: PRONG – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a295525a4a42510371f6-1</link>
+      <guid isPermaLink="false">a295525a4a42510371f6:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-07-29 · Szene,  Wien · Wien</description>
+    </item>
     <item>
       <title>Geändert: CF98, BOING FLIP – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1ae2e63e1c1f0c519c49-1</link>
@@ -664,48 +706,6 @@
       <guid isPermaLink="false">a59043875c1c4c84274e:1</guid>
       <pubDate>Thu, 19 Nov 2026 10:21:47 +0000</pubDate>
       <description>2027-04-17 · Szene,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: PENNYWISE, DESCENDENTS, END IT, DFL – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a455b22429466dfd2812-1</link>
-      <guid isPermaLink="false">a455b22429466dfd2812:1</guid>
-      <pubDate>Thu, 19 Nov 2026 10:21:47 +0000</pubDate>
-      <description>2027-05-13 · Arena (Open Air),  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: EXIT VOID – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1f6dcce65bf1200843cf-1</link>
-      <guid isPermaLink="false">1f6dcce65bf1200843cf:1</guid>
-      <pubDate>Thu, 19 Nov 2026 10:21:47 +0000</pubDate>
-      <description>2027-09-18 · Spielboden,  Dornbirn · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: James Harries – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-6efd81c40e5679e85938-1</link>
-      <guid isPermaLink="false">6efd81c40e5679e85938:1</guid>
-      <pubDate>Wed, 18 Nov 2026 10:11:17 +0000</pubDate>
-      <description>2026-11-18 · Sargfabrik,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: ULTRA SUNN, Sydney Valette, SAD MADONA – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bc24cf37e64d31c8307e-1</link>
-      <guid isPermaLink="false">bc24cf37e64d31c8307e:1</guid>
-      <pubDate>Wed, 18 Nov 2026 10:11:17 +0000</pubDate>
-      <description>2026-11-20 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: VIOLET BLOOM, SCRUFFY – Innsbruck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2e02f9ac4ac159c2f72c-1</link>
-      <guid isPermaLink="false">2e02f9ac4ac159c2f72c:1</guid>
-      <pubDate>Wed, 18 Nov 2026 10:11:17 +0000</pubDate>
-      <description>2026-11-21 · St. Bartlmä (Halle 5),  Innsbruck · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: AMBERAT, VETO, NICHT DIE ORCHIDEEN! – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0ebd59947ab2a5a8844f-1</link>
-      <guid isPermaLink="false">0ebd59947ab2a5a8844f:1</guid>
-      <pubDate>Wed, 18 Nov 2026 10:11:17 +0000</pubDate>
-      <description>2026-11-25 · Venster,  Wien · Wien</description>
     </item>
   </channel>
 </rss>

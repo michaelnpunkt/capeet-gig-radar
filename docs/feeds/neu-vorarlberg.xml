@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:36:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-vorarlberg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: ELEKTRO GUZZI – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0f758678acc4c923962c-1</link>
+      <guid isPermaLink="false">0f758678acc4c923962c:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-02-05 · Spielboden,  Dornbirn · Vorarlberg</description>
+    </item>
     <item>
       <title>Neu: EXIT VOID – Dornbirn</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1f6dcce65bf1200843cf-1</link>
@@ -153,41 +160,6 @@
       <guid isPermaLink="false">183f5bf6b82b7f95cd48:1</guid>
       <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
       <description>2026-11-28 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: MAYA ONGAKU, TOPSY TURVY, LAUNDROMAT CHICKS – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-80bd893b22c7ec1e9cb5-1</link>
-      <guid isPermaLink="false">80bd893b22c7ec1e9cb5:1</guid>
-      <pubDate>Wed, 02 Sep 2026 07:06:47 +0000</pubDate>
-      <description>2026-09-18 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Geändert: 1914, SWEEPING DEATH – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-729df99e635aa43ffc8e-1</link>
-      <guid isPermaLink="false">729df99e635aa43ffc8e:1</guid>
-      <pubDate>Wed, 02 Sep 2026 07:06:47 +0000</pubDate>
-      <description>2026-09-25 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg · Line-up: 1914 → 1914 · SWEEPING DEATH</description>
-    </item>
-    <item>
-      <title>Neu: UH! BATMAN, The ROCK'N'ROLL ADVENTURE KIDS – Feldkirch</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-022fd4dd10abee239958-1</link>
-      <guid isPermaLink="false">022fd4dd10abee239958:1</guid>
-      <pubDate>Wed, 02 Sep 2026 07:06:47 +0000</pubDate>
-      <description>2026-10-02 · Tür Eins,  Feldkirch · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Geändert: KRALLICE, ANACHRONISM – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-05622397312c73db3a5f-1</link>
-      <guid isPermaLink="false">05622397312c73db3a5f:1</guid>
-      <pubDate>Wed, 02 Sep 2026 07:06:47 +0000</pubDate>
-      <description>2026-10-31 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg · Line-up: KRALLICE → KRALLICE · ANACHRONISM</description>
-    </item>
-    <item>
-      <title>Neu: E-L-R, ISKANDR – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a29f418028af6326c418-1</link>
-      <guid isPermaLink="false">a29f418028af6326c418:1</guid>
-      <pubDate>Wed, 02 Sep 2026 07:06:47 +0000</pubDate>
-      <description>2026-12-05 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg</description>
     </item>
   </channel>
 </rss>

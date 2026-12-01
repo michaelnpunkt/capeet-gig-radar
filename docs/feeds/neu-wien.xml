@@ -5,8 +5,36 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:36:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-wien.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: INCRIMINATE, CHAIN SCOURGE, SNOUT FEVER – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2c08f479766ddab5d8dc-1</link>
+      <guid isPermaLink="false">2c08f479766ddab5d8dc:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-01-07 · Venster,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: PILORI, OBSOLETE ORDER, BIM – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-32b64b8c721728711992-1</link>
+      <guid isPermaLink="false">32b64b8c721728711992:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-02-08 · Venster,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: FRENZEE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a64831a0c78c80d83286-1</link>
+      <guid isPermaLink="false">a64831a0c78c80d83286:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-05-20 · Arena (kl. Halle),  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: PRONG – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a295525a4a42510371f6-1</link>
+      <guid isPermaLink="false">a295525a4a42510371f6:1</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:51 +0000</pubDate>
+      <description>2027-07-29 · Szene,  Wien · Wien</description>
+    </item>
     <item>
       <title>Neu: SAFARI BONUCO, DAS NEUE LEBEN – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0486cebbbe03fea7c3c3-1</link>
@@ -678,34 +706,6 @@
       <guid isPermaLink="false">c551c49bf4807240c9c6:1</guid>
       <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
       <description>2027-02-06 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: Johnny Delaware – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0df03fc92b040e5e699f-1</link>
-      <guid isPermaLink="false">0df03fc92b040e5e699f:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2027-05-11 · rhiz,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Geändert: BULL NAKANO, CATASTROPHY, BIM – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-80a54b514f4c6dcf52ad-2</link>
-      <guid isPermaLink="false">80a54b514f4c6dcf52ad:2</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:17 +0000</pubDate>
-      <description>2026-11-13 · Secret Location,  Wien · Wien · Line-up: BULL NAKANO · CATASTROPHY · HARSH RESPONSE · BIM → BULL NAKANO · CATASTROPHY · BIM</description>
-    </item>
-    <item>
-      <title>Geändert: GURRIERS, ENOLA GAY – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-892fb50463168a9f2dc1-2</link>
-      <guid isPermaLink="false">892fb50463168a9f2dc1:2</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:17 +0000</pubDate>
-      <description>2026-11-20 · Flex (Café),  Wien · Wien · Line-up: GURRIERS → GURRIERS · ENOLA GAY</description>
-    </item>
-    <item>
-      <title>Neu: VANTAN, RUG, Nava Hemyari – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e80a4bc688137b484560-1</link>
-      <guid isPermaLink="false">e80a4bc688137b484560:1</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:17 +0000</pubDate>
-      <description>2026-11-13 · Celeste,  Wien · Wien</description>
     </item>
   </channel>
 </rss>
