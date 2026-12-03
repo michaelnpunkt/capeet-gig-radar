@@ -5,8 +5,36 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-salzburg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: WOLF, FURY – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-4ad8b9d5f337437e40f4-1</link>
+      <guid isPermaLink="false">4ad8b9d5f337437e40f4:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-02-17 · Rockhouse Bar,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: NO FACE NO CASE, BIRTH STRUGGLE DEATH – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-51bbc4068958a3d859ca-1</link>
+      <guid isPermaLink="false">51bbc4068958a3d859ca:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-03-24 · Rockhouse Bar,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: SOEN – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e2a507780d21b0ef5533-1</link>
+      <guid isPermaLink="false">e2a507780d21b0ef5533:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-03-31 · Rockhouse,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: PRONG – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bef0c22e05e3954aecf3-1</link>
+      <guid isPermaLink="false">bef0c22e05e3954aecf3:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-07-27 · Rockhouse Bar,  Salzburg · Salzburg</description>
+    </item>
     <item>
       <title>Abgesagt: ARKONA, SETH, The GREAT OLD ONES – Salzburg</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-78aa7a00bbf61def0a7e-2</link>
@@ -356,13 +384,6 @@
       <guid isPermaLink="false">2c208413062cadd78e8e:1</guid>
       <pubDate>Fri, 04 Sep 2026 07:14:46 +0000</pubDate>
       <description>2026-10-24 · Bricks,  Salzburg · Salzburg</description>
-    </item>
-    <item>
-      <title>Neu: Bob Dylan – Salzburg</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c39f9e9279ce94917d48-1</link>
-      <guid isPermaLink="false">c39f9e9279ce94917d48:1</guid>
-      <pubDate>Thu, 03 Sep 2026 07:11:19 +0000</pubDate>
-      <description>2026-11-14 · Salzburgarena,  Salzburg · Salzburg</description>
     </item>
   </channel>
 </rss>

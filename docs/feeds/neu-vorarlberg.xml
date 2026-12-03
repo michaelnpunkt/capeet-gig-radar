@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-vorarlberg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: BAITS – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1c6a88d5ed4acd28c828-1</link>
+      <guid isPermaLink="false">1c6a88d5ed4acd28c828:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-05-01 · Spielboden,  Dornbirn · Vorarlberg</description>
+    </item>
     <item>
       <title>Neu: ELEKTRO GUZZI – Dornbirn</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-0f758678acc4c923962c-1</link>

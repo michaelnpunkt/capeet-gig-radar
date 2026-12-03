@@ -1,6 +1,1311 @@
 {
-  "generated_at": "2026-12-01T19:17:51.820104+00:00",
+  "generated_at": "2026-12-03T00:31:10.177930+00:00",
   "revisions": [
+    {
+      "anchor": "change-a74e0383cb91ef8fa1ab-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "CIOS"
+            }
+          ],
+          "to": [
+            {
+              "name": "CIOS"
+            },
+            {
+              "name": "90"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UKR",
+            "link": "https://cios.bandcamp.com/music",
+            "name": "CIOS"
+          },
+          {
+            "country": null,
+            "link": "https://90music.bandcamp.com/",
+            "name": "90"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-18",
+        "first_seen_at": "2026-10-24T07:18:17.087401+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Street Punk"
+          ]
+        },
+        "id": "a74e0383cb91ef8fa1ab",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "CIOS",
+            "url": "https://cios.bandcamp.com/music"
+          },
+          {
+            "label": "90",
+            "url": "https://90music.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "18.12.: CIOS (ukr) / 90 @ Arena-Beisl, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena-Beisl"
+      },
+      "event_id": "a74e0383cb91ef8fa1ab",
+      "guid": "a74e0383cb91ef8fa1ab:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-f47047dcefb6c88d7464-1",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "FLIEGENDE HAIE"
+            }
+          ],
+          "to": [
+            {
+              "name": "FLIEGENDE HAIE"
+            },
+            {
+              "name": "FETTE FETE"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://fliegendehaie.com/",
+            "name": "FLIEGENDE HAIE"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/fettefete.official/",
+            "name": "FETTE FETE"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Graz",
+        "event_date": "2026-12-03",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "f47047dcefb6c88d7464",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "FLIEGENDE HAIE",
+            "url": "https://fliegendehaie.com/"
+          },
+          {
+            "label": "FETTE FETE",
+            "url": "https://www.instagram.com/fettefete.official/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1315784513948759"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.12.: FLIEGENDE HAIE (d) / FETTE FETE @ Café Wolf, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Café Wolf"
+      },
+      "event_id": "f47047dcefb6c88d7464",
+      "guid": "f47047dcefb6c88d7464:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-76adbc54048682acb370-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://fliegendehaie.com/",
+            "name": "FLIEGENDE HAIE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Klagenfurt",
+        "event_date": "2026-12-04",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "76adbc54048682acb370",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "FLIEGENDE HAIE",
+            "url": "https://fliegendehaie.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.hafenstadt.at/produkt/fliegende-haie-04-12-2026/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "04.12.: FLIEGENDE HAIE (d) @ Hafenstadt, Klagenfurt [web]",
+        "state": "Kärnten",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Hafenstadt"
+      },
+      "event_id": "76adbc54048682acb370",
+      "guid": "76adbc54048682acb370:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-d294ed0fc2c232749ff6-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://kittyandthecatmeow.bandcamp.com/",
+            "name": "KITTY & THE CAT"
+          },
+          {
+            "country": "D",
+            "link": "https://fliegendehaie.com/",
+            "name": "FLIEGENDE HAIE"
+          },
+          {
+            "country": null,
+            "link": "https://rawc.at/",
+            "name": "RawCat & Miss BunPun"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-05",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "d294ed0fc2c232749ff6",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "KITTY & THE CAT",
+            "url": "https://kittyandthecatmeow.bandcamp.com/"
+          },
+          {
+            "label": "FLIEGENDE HAIE",
+            "url": "https://fliegendehaie.com/"
+          },
+          {
+            "label": "RawCat",
+            "url": "https://rawc.at/"
+          },
+          {
+            "label": "Miss BunPun",
+            "url": "https://missbunpun.bandcamp.com/music"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1315784513948759/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.12.: KITTY & THE CAT (d) / FLIEGENDE HAIE (d) / RawCat & Miss BunPun @ Kramladen, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kramladen"
+      },
+      "event_id": "d294ed0fc2c232749ff6",
+      "guid": "d294ed0fc2c232749ff6:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3ef2b92c596b4938d146-1",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "SACE6"
+            }
+          ],
+          "to": [
+            {
+              "name": "SACE6"
+            },
+            {
+              "name": "LOVE IS NOISE"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.instagram.com/sace6/",
+            "name": "SACE6"
+          },
+          {
+            "country": "UK",
+            "link": "https://loveisnoise.bandcamp.com/",
+            "name": "LOVE IS NOISE"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-05",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": [
+            "Shoegaze"
+          ]
+        },
+        "id": "3ef2b92c596b4938d146",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "SACE6",
+            "url": "https://www.instagram.com/sace6/"
+          },
+          {
+            "label": "LOVE IS NOISE",
+            "url": "https://loveisnoise.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1272608634829152/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.12.: SACE6 (usa) / LOVE IS NOISE (uk) @ B72, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "B72"
+      },
+      "event_id": "3ef2b92c596b4938d146",
+      "guid": "3ef2b92c596b4938d146:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-235e9a64af382abf94c0-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/_willie_omen_/",
+            "name": "Willie Omen"
+          },
+          {
+            "country": null,
+            "link": "https://xshewasholdinganumbrellax.bandcamp.com/",
+            "name": "Kidlol Korey"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-05",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "235e9a64af382abf94c0",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "Willie Omen",
+            "url": "https://www.instagram.com/_willie_omen_/"
+          },
+          {
+            "label": "Kidlol Korey",
+            "url": "https://xshewasholdinganumbrellax.bandcamp.com/"
+          }
+        ],
+        "postal_code": "1140",
+        "revision": 1,
+        "source_text": "05.12.: Willie Omen / Kidlol Korey @ Der Verein, Leegasse 9, 1140 Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Der Verein, Leegasse 9"
+      },
+      "event_id": "235e9a64af382abf94c0",
+      "guid": "235e9a64af382abf94c0:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-ca8af817e30938b1babc-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/ybsole/",
+            "name": "YBsole"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/telebrains666/",
+            "name": "TELEBRAINS"
+          },
+          {
+            "country": "LAT",
+            "link": "https://ofae.bandcamp.com/",
+            "name": "Ofae"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-19",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "ca8af817e30938b1babc",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "YBsole",
+            "url": "https://www.instagram.com/ybsole/"
+          },
+          {
+            "label": "TELEBRAINS",
+            "url": "https://www.instagram.com/telebrains666/"
+          },
+          {
+            "label": "Ofae",
+            "url": "https://ofae.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://rhiz.wien/?copilot-slug=19-12-2026_sometimes-we-need-help"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.12.: YBsole / TELEBRAINS / Ofae (lat) @ rhiz, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "rhiz"
+      },
+      "event_id": "ca8af817e30938b1babc",
+      "guid": "ca8af817e30938b1babc:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-fc6439cf7057855b7215-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "ITA",
+            "link": "https://blimeyhc.bandcamp.com/",
+            "name": "BL!MEY"
+          },
+          {
+            "country": null,
+            "link": "https://leechpitdiy.bandcamp.com/album/demo-2025",
+            "name": "RITUALIZE"
+          },
+          {
+            "country": "SVK",
+            "link": "https://incriminate.bandcamp.com/",
+            "name": "INCRIMINATE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Innsbruck",
+        "event_date": "2027-01-09",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "fc6439cf7057855b7215",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "BL!MEY",
+            "url": "https://blimeyhc.bandcamp.com/"
+          },
+          {
+            "label": "RITUALIZE",
+            "url": "https://leechpitdiy.bandcamp.com/album/demo-2025"
+          },
+          {
+            "label": "INCRIMINATE",
+            "url": "https://incriminate.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.01.: BL!MEY (ita) / RITUALIZE / INCRIMINATE (svk) @ p.m.k., Innsbruck",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "p.m.k."
+      },
+      "event_id": "fc6439cf7057855b7215",
+      "guid": "fc6439cf7057855b7215:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e451e74de95dab7fc0ca-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/marigold_dieband",
+            "name": "MARIGOLD"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/emotionalsupporthornet/",
+            "name": "EMOTIONAL SUPPORT HORNET"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/fireinthesubmarine/",
+            "name": "FIRE IN THE SUBMARINE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-09",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "e451e74de95dab7fc0ca",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "MARIGOLD",
+            "url": "https://www.instagram.com/marigold_dieband"
+          },
+          {
+            "label": "EMOTIONAL SUPPORT HORNET",
+            "url": "https://www.instagram.com/emotionalsupporthornet/"
+          },
+          {
+            "label": "FIRE IN THE SUBMARINE",
+            "url": "https://www.instagram.com/fireinthesubmarine/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.01.: MARIGOLD / EMOTIONAL SUPPORT HORNET / FIRE IN THE SUBMARINE @ Replugged, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Replugged"
+      },
+      "event_id": "e451e74de95dab7fc0ca",
+      "guid": "e451e74de95dab7fc0ca:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-f2697c7094969afa5570-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/7sioux",
+            "name": "7 SIOUX"
+          },
+          {
+            "country": null,
+            "link": "https://www.med-user.net/~dimprospects/",
+            "name": "DIM PROSPECTS"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/flowersinconcrete/",
+            "name": "FLOWERS IN CONCRETE"
+          },
+          {
+            "country": null,
+            "link": "https://leberzerroze.bandcamp.com/",
+            "name": "LEBERZERROZE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Graz",
+        "event_date": "2027-01-23",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "f2697c7094969afa5570",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "7 SIOUX",
+            "url": "https://www.facebook.com/7sioux"
+          },
+          {
+            "label": "DIM PROSPECTS",
+            "url": "https://www.med-user.net/~dimprospects/"
+          },
+          {
+            "label": "FLOWERS IN CONCRETE",
+            "url": "https://www.facebook.com/flowersinconcrete/"
+          },
+          {
+            "label": "LEBERZERROZE",
+            "url": "https://leberzerroze.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2357588261447678/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "23.01.: 7 SIOUX / DIM PROSPECTS / FLOWERS IN CONCRETE / LEBERZERROZE @ Music-House, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Music-House"
+      },
+      "event_id": "f2697c7094969afa5570",
+      "guid": "f2697c7094969afa5570:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-ed864da7595dbc1e3750-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CZE",
+            "link": "https://www.facebook.com/abbiefallsband",
+            "name": "ABBIE FALLS"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/EmbraceTheFireOfficial/",
+            "name": "EMBRACE THE FIRE"
+          },
+          {
+            "country": null,
+            "link": "https://covenofficial.bandcamp.com/",
+            "name": "COVENDEATH"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/veritate.official/",
+            "name": "VERITATE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Hartberg",
+        "event_date": "2027-01-30",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Deathcore",
+            "Metalcore",
+            "Death Metal"
+          ]
+        },
+        "id": "ed864da7595dbc1e3750",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "ABBIE FALLS",
+            "url": "https://www.facebook.com/abbiefallsband"
+          },
+          {
+            "label": "EMBRACE THE FIRE",
+            "url": "https://www.facebook.com/EmbraceTheFireOfficial/"
+          },
+          {
+            "label": "COVENDEATH",
+            "url": "https://covenofficial.bandcamp.com/"
+          },
+          {
+            "label": "VERITATE",
+            "url": "https://www.instagram.com/veritate.official/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1452199533769504"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.01.: ABBIE FALLS (cze) / EMBRACE THE FIRE / COVENDEATH / VERITATE u.a. @ Excalibur, Hartberg [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Excalibur"
+      },
+      "event_id": "ed864da7595dbc1e3750",
+      "guid": "ed864da7595dbc1e3750:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3fdb6963306f9462c1fa-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://wilhelmshowmethemajorlabel.bandcamp.com/album/tape-01",
+            "name": "PTR LZRS"
+          },
+          {
+            "country": null,
+            "link": "https://wilhelmshowmethemajorlabel.bandcamp.com/album/the-damski-terz-nervosa",
+            "name": "The DAMSKI"
+          },
+          {
+            "country": null,
+            "link": "https://tendermatter.bandcamp.com/album/shadow-eyes",
+            "name": "TERZ NERVOSA"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-30",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3fdb6963306f9462c1fa",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "PTR LZRS",
+            "url": "https://wilhelmshowmethemajorlabel.bandcamp.com/album/tape-01"
+          },
+          {
+            "label": "The DAMSKI",
+            "url": "https://wilhelmshowmethemajorlabel.bandcamp.com/album/the-damski-terz-nervosa"
+          },
+          {
+            "label": "TERZ NERVOSA",
+            "url": "https://tendermatter.bandcamp.com/album/shadow-eyes"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1516618410593282/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.01.: PTR LZRS / The DAMSKI / TERZ NERVOSA @ Einbaumöbel, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Einbaumöbel"
+      },
+      "event_id": "3fdb6963306f9462c1fa",
+      "guid": "3fdb6963306f9462c1fa:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-4ad8b9d5f337437e40f4-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "SWE",
+            "link": "https://www.facebook.com/officialwolf",
+            "name": "WOLF"
+          },
+          {
+            "country": "UK",
+            "link": "https://furyofficial.bandcamp.com/",
+            "name": "FURY"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-17",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "4ad8b9d5f337437e40f4",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "WOLF",
+            "url": "https://www.facebook.com/officialwolf"
+          },
+          {
+            "label": "FURY",
+            "url": "https://furyofficial.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2103159743664512/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "17.02.: WOLF (swe) / FURY (uk) @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "4ad8b9d5f337437e40f4",
+      "guid": "4ad8b9d5f337437e40f4:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-bd56e40b989d277a035b-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.thesilos.net/",
+            "name": "The SILOS"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/springandtheland/",
+            "name": "SPRING AND THE LAND"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Graz",
+        "event_date": "2027-02-19",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "bd56e40b989d277a035b",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "The SILOS",
+            "url": "https://www.thesilos.net/"
+          },
+          {
+            "label": "SPRING AND THE LAND",
+            "url": "https://www.facebook.com/springandtheland/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1467458731862696"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.02.: The SILOS (usa) / SPRING AND THE LAND @ Die Scherbe, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Die Scherbe"
+      },
+      "event_id": "bd56e40b989d277a035b",
+      "guid": "bd56e40b989d277a035b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-9388e1567c086339caea-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://skubut.bandcamp.com/",
+            "name": "СКУБУТ"
+          },
+          {
+            "country": null,
+            "link": "https://ivur.bandcamp.com/",
+            "name": "IVUR"
+          },
+          {
+            "country": null,
+            "link": "https://darkvenus.bandcamp.com/",
+            "name": "DARK VENUS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-06",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "9388e1567c086339caea",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "СКУБУТ",
+            "url": "https://skubut.bandcamp.com/"
+          },
+          {
+            "label": "IVUR",
+            "url": "https://ivur.bandcamp.com/"
+          },
+          {
+            "label": "DARK VENUS",
+            "url": "https://darkvenus.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4730683807257840/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "06.03.: СКУБУТ / IVUR / DARK VENUS @ Kramladen, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kramladen"
+      },
+      "event_id": "9388e1567c086339caea",
+      "guid": "9388e1567c086339caea:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-51bbc4068958a3d859ca-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CZE",
+            "link": "https://www.facebook.com/nfncbeatdown",
+            "name": "NO FACE NO CASE"
+          },
+          {
+            "country": "D",
+            "link": "https://birthstruggledeath.bandcamp.com/",
+            "name": "BIRTH STRUGGLE DEATH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-03-24",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Deathcore"
+          ]
+        },
+        "id": "51bbc4068958a3d859ca",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "NO FACE NO CASE",
+            "url": "https://www.facebook.com/nfncbeatdown"
+          },
+          {
+            "label": "BIRTH STRUGGLE DEATH",
+            "url": "https://birthstruggledeath.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/29208365758817429/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "24.03.: NO FACE NO CASE (cze) / BIRTH STRUGGLE DEATH (d) @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "51bbc4068958a3d859ca",
+      "guid": "51bbc4068958a3d859ca:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e2a507780d21b0ef5533-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "SWE",
+            "link": "https://www.soenmusic.com/",
+            "name": "SOEN"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-03-31",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "e2a507780d21b0ef5533",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "SOEN",
+            "url": "https://www.soenmusic.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1115727307812500/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "31.03.: SOEN (swe) @ Rockhouse, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "e2a507780d21b0ef5533",
+      "guid": "e2a507780d21b0ef5533:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-c9b74bafc684db337786-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.instagram.com/thisiswargasmuk/",
+            "name": "WARGASM"
+          },
+          {
+            "country": "UK",
+            "link": "https://www.instagram.com/tropicgoldmusic/",
+            "name": "TROPIC GOLD"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-07",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "c9b74bafc684db337786",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "WARGASM",
+            "url": "https://www.instagram.com/thisiswargasmuk/"
+          },
+          {
+            "label": "TROPIC GOLD",
+            "url": "https://www.instagram.com/tropicgoldmusic/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "07.04.: WARGASM (uk) / TROPIC GOLD (uk) @ Flex, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Flex"
+      },
+      "event_id": "c9b74bafc684db337786",
+      "guid": "c9b74bafc684db337786:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-1c6a88d5ed4acd28c828-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.baitsmusic.com/",
+            "name": "BAITS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-05-01",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "1c6a88d5ed4acd28c828",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "BAITS",
+            "url": "https://www.baitsmusic.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1823273085591629/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "01.05.: BAITS @ Spielboden, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Spielboden"
+      },
+      "event_id": "1c6a88d5ed4acd28c828",
+      "guid": "1c6a88d5ed4acd28c828:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-bef0c22e05e3954aecf3-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://prongmusic.com/",
+            "name": "PRONG"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-07-27",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "bef0c22e05e3954aecf3",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "PRONG",
+            "url": "https://prongmusic.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1539613731415092/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "27.07.: PRONG (usa) @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "bef0c22e05e3954aecf3",
+      "guid": "bef0c22e05e3954aecf3:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-8ea8ebe16ed46c62c1cc-1",
+      "changes": {},
+      "detected_at": "2026-12-03T00:31:10.177930+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://dreamtheater.net/",
+            "name": "DREAM THEATER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-03T00:31:10.177930+00:00",
+        "city": "Wien",
+        "event_date": "2027-11-09",
+        "first_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "8ea8ebe16ed46c62c1cc",
+        "last_seen_at": "2026-12-03T00:31:10.177930+00:00",
+        "links": [
+          {
+            "label": "DREAM THEATER",
+            "url": "https://dreamtheater.net/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1197749189599714/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.11.: DREAM THEATER (usa) @ Stadthalle, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadthalle"
+      },
+      "event_id": "8ea8ebe16ed46c62c1cc",
+      "guid": "8ea8ebe16ed46c62c1cc:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-2c08f479766ddab5d8dc-1",
       "changes": {},

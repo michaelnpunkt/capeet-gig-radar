@@ -5,8 +5,78 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-wien.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: CIOS, 90 – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a74e0383cb91ef8fa1ab-2</link>
+      <guid isPermaLink="false">a74e0383cb91ef8fa1ab:2</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2026-12-18 · Arena-Beisl,  Wien · Wien · Line-up: CIOS → CIOS · 90</description>
+    </item>
+    <item>
+      <title>Neu: KITTY &amp; THE CAT, FLIEGENDE HAIE, RawCat &amp; Miss BunPun – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d294ed0fc2c232749ff6-1</link>
+      <guid isPermaLink="false">d294ed0fc2c232749ff6:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2026-12-05 · Kramladen,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Geändert: SACE6, LOVE IS NOISE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3ef2b92c596b4938d146-1</link>
+      <guid isPermaLink="false">3ef2b92c596b4938d146:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2026-12-05 · B72,  Wien · Wien · Line-up: SACE6 → SACE6 · LOVE IS NOISE</description>
+    </item>
+    <item>
+      <title>Neu: Willie Omen, Kidlol Korey – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-235e9a64af382abf94c0-1</link>
+      <guid isPermaLink="false">235e9a64af382abf94c0:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2026-12-05 · Der Verein, Leegasse 9, 1140 Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: YBsole, TELEBRAINS, Ofae – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ca8af817e30938b1babc-1</link>
+      <guid isPermaLink="false">ca8af817e30938b1babc:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2026-12-19 · rhiz,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: MARIGOLD, EMOTIONAL SUPPORT HORNET, FIRE IN THE SUBMARINE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e451e74de95dab7fc0ca-1</link>
+      <guid isPermaLink="false">e451e74de95dab7fc0ca:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-01-09 · Replugged,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: PTR LZRS, The DAMSKI, TERZ NERVOSA – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3fdb6963306f9462c1fa-1</link>
+      <guid isPermaLink="false">3fdb6963306f9462c1fa:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-01-30 · Einbaumöbel,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: СКУБУТ, IVUR, DARK VENUS – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9388e1567c086339caea-1</link>
+      <guid isPermaLink="false">9388e1567c086339caea:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-03-06 · Kramladen,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: WARGASM, TROPIC GOLD – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c9b74bafc684db337786-1</link>
+      <guid isPermaLink="false">c9b74bafc684db337786:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-04-07 · Flex,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: DREAM THEATER – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8ea8ebe16ed46c62c1cc-1</link>
+      <guid isPermaLink="false">8ea8ebe16ed46c62c1cc:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-11-09 · Stadthalle,  Wien · Wien</description>
+    </item>
     <item>
       <title>Neu: INCRIMINATE, CHAIN SCOURGE, SNOUT FEVER – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2c08f479766ddab5d8dc-1</link>
@@ -636,76 +706,6 @@
       <guid isPermaLink="false">0425fb9d5853b56c30e7:2</guid>
       <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
       <description>2026-11-14 · Escape,  Wien · Wien · Line-up: GRAVE DANCE COMPANY · The DEVASTATION → GRAVE DANCE COMPANY · IN AEVUM AGERE · BLACK REVELATION · The DEVASTATION</description>
-    </item>
-    <item>
-      <title>Geändert: GRANTSCHERBEN, GREEN HORSE – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-041a1d1d3c6790fbc32c-2</link>
-      <guid isPermaLink="false">041a1d1d3c6790fbc32c:2</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2026-11-20 · TüWi,  Wien · Wien · Venue: T¨Wi → TüWi</description>
-    </item>
-    <item>
-      <title>Geändert: SADNESS, PHAL:ANGST – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-623cf6950bd78beced00-2</link>
-      <guid isPermaLink="false">623cf6950bd78beced00:2</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2027-05-03 · Arena (kl. Halle),  Wien · Wien · Line-up: SADNESS → SADNESS · PHAL:ANGST</description>
-    </item>
-    <item>
-      <title>Neu: The MESSTHETICS &amp; James Brandon Lewis – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a302e8af49990346548b-1</link>
-      <guid isPermaLink="false">a302e8af49990346548b:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2026-11-13 · Porgy &amp; Bess,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Geändert: Alela Diane, The HACKLES – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5f47b021f87ff2482531-1</link>
-      <guid isPermaLink="false">5f47b021f87ff2482531:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2026-11-16 · Chelsea,  Wien · Wien · Line-up: Alela Diane → Alela Diane · The HACKLES</description>
-    </item>
-    <item>
-      <title>Neu: Anna Grob, Mara May – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a34e60ab5afb2bd5f9c8-1</link>
-      <guid isPermaLink="false">a34e60ab5afb2bd5f9c8:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2026-11-19 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: ULTRA SUNN, Sydney Valette, SAD MADONA – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bc24cf37e64d31c8307e-1</link>
-      <guid isPermaLink="false">bc24cf37e64d31c8307e:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2026-11-20 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: GEHÖRSTURZ, INDIREKT GRELL, KALTER NASSER STEIN – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1e0d37a35dc05d9c49fc-1</link>
-      <guid isPermaLink="false">1e0d37a35dc05d9c49fc:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2026-11-21 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: BACON PIGLETS, The GENERATION – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bc75ac03f683262ab0a5-1</link>
-      <guid isPermaLink="false">bc75ac03f683262ab0a5:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2027-01-28 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: DAMAGE RECALL, ONE ERECTION – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5b461739a0af1052826e-1</link>
-      <guid isPermaLink="false">5b461739a0af1052826e:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2027-01-30 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: DAS TROJANISCHE PFERD – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c551c49bf4807240c9c6-1</link>
-      <guid isPermaLink="false">c551c49bf4807240c9c6:1</guid>
-      <pubDate>Sat, 14 Nov 2026 08:58:55 +0000</pubDate>
-      <description>2027-02-06 · Chelsea,  Wien · Wien</description>
     </item>
   </channel>
 </rss>

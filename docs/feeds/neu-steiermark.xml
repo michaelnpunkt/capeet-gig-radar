@@ -5,8 +5,36 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: FLIEGENDE HAIE, FETTE FETE – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f47047dcefb6c88d7464-1</link>
+      <guid isPermaLink="false">f47047dcefb6c88d7464:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2026-12-03 · Café Wolf,  Graz · Steiermark · Line-up: FLIEGENDE HAIE → FLIEGENDE HAIE · FETTE FETE</description>
+    </item>
+    <item>
+      <title>Neu: 7 SIOUX, DIM PROSPECTS, FLOWERS IN CONCRETE, LEBERZERROZE – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f2697c7094969afa5570-1</link>
+      <guid isPermaLink="false">f2697c7094969afa5570:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-01-23 · Music-House,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: ABBIE FALLS, EMBRACE THE FIRE, COVENDEATH, VERITATE – Hartberg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ed864da7595dbc1e3750-1</link>
+      <guid isPermaLink="false">ed864da7595dbc1e3750:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-01-30 · Excalibur,  Hartberg · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: The SILOS, SPRING AND THE LAND – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bd56e40b989d277a035b-1</link>
+      <guid isPermaLink="false">bd56e40b989d277a035b:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-02-19 · Die Scherbe,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Geändert: CF98, BOING FLIP – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1ae2e63e1c1f0c519c49-1</link>
@@ -678,34 +706,6 @@
       <guid isPermaLink="false">65282cac6beb4aed7d46:1</guid>
       <pubDate>Wed, 23 Sep 2026 07:46:24 +0000</pubDate>
       <description>2026-11-02 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: EREBOS, FLESH REMAINS, BITCHFORK – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-79baa9045cc08ac3f8b9-1</link>
-      <guid isPermaLink="false">79baa9045cc08ac3f8b9:1</guid>
-      <pubDate>Wed, 23 Sep 2026 07:46:24 +0000</pubDate>
-      <description>2026-11-14 · Club Wakuum,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: STYRIAN BOOTBOYS, MIDNIGHT TATTOO, GUŽVA U BAJT – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-806eda9fb9a4085ea7fe-1</link>
-      <guid isPermaLink="false">806eda9fb9a4085ea7fe:1</guid>
-      <pubDate>Wed, 23 Sep 2026 07:46:24 +0000</pubDate>
-      <description>2027-01-08 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Geändert: ALTAR OF OBLIVION, METALLUS, KILLER WHALES, BONEGRINDER – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e46225e82267e1e2f393-3</link>
-      <guid isPermaLink="false">e46225e82267e1e2f393:3</guid>
-      <pubDate>Sun, 20 Sep 2026 07:44:57 +0000</pubDate>
-      <description>2026-10-24 · Club Wakuum,  Graz · Steiermark · Line-up: METALLUS · BONEGRINDER → ALTAR OF OBLIVION · METALLUS · KILLER WHALES · BONEGRINDER</description>
-    </item>
-    <item>
-      <title>Geändert: Die VERLIERER, STUHLKREIS, SCAMPI BUMP – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d224d80ecce549f1cc64-1</link>
-      <guid isPermaLink="false">d224d80ecce549f1cc64:1</guid>
-      <pubDate>Wed, 16 Sep 2026 07:42:17 +0000</pubDate>
-      <description>2026-10-16 · Music-House,  Graz · Steiermark · Line-up: Die VERLIERER → Die VERLIERER · STUHLKREIS · SCAMPI BUMP</description>
     </item>
   </channel>
 </rss>

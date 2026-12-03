@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: BL!MEY, RITUALIZE, INCRIMINATE – Innsbruck</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-fc6439cf7057855b7215-1</link>
+      <guid isPermaLink="false">fc6439cf7057855b7215:1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:10 +0000</pubDate>
+      <description>2027-01-09 · p.m.k.,  Innsbruck · Tirol</description>
+    </item>
     <item>
       <title>Neu: VIOLET BLOOM, SCRUFFY – Innsbruck</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2e02f9ac4ac159c2f72c-1</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">ad496a9b482dd739bd8b:1</guid>
       <pubDate>Tue, 08 Sep 2026 07:15:33 +0000</pubDate>
       <description>2027-03-18 · p.m.k.,  Innsbruck · Tirol</description>
-    </item>
-    <item>
-      <title>Geändert: OUR PROMISE, VICIOUS RAIN, VANDANS – Innsbruck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-86b4e16556eba3aca7c9-1</link>
-      <guid isPermaLink="false">86b4e16556eba3aca7c9:1</guid>
-      <pubDate>Thu, 03 Sep 2026 07:11:19 +0000</pubDate>
-      <description>2026-11-20 · p.m.k.,  Innsbruck · Tirol · Line-up: OUR PROMISE → OUR PROMISE · VICIOUS RAIN · VANDANS</description>
     </item>
   </channel>
 </rss>
