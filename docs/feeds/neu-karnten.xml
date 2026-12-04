@@ -5,8 +5,22 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:12:26 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-karnten.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: HØRGERÆT, Dirty Kurty, I CAZZI – Klagenfurt</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1bf7345e345511df6dfc-1</link>
+      <guid isPermaLink="false">1bf7345e345511df6dfc:1</guid>
+      <pubDate>Fri, 04 Dec 2026 03:12:26 +0000</pubDate>
+      <description>2026-12-05 · Kwadrat,  Klagenfurt · Kärnten</description>
+    </item>
+    <item>
+      <title>Neu: BOMBARGO – Klagenfurt</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d07a2a2e8d1367113fbb-1</link>
+      <guid isPermaLink="false">d07a2a2e8d1367113fbb:1</guid>
+      <pubDate>Fri, 04 Dec 2026 03:12:26 +0000</pubDate>
+      <description>2027-03-03 · Hafenstadt,  Klagenfurt · Kärnten</description>
+    </item>
     <item>
       <title>Neu: FLIEGENDE HAIE – Klagenfurt</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-76adbc54048682acb370-1</link>

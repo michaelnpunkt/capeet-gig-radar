@@ -1,6 +1,868 @@
 {
-  "generated_at": "2026-12-03T00:31:10.177930+00:00",
+  "generated_at": "2026-12-04T03:12:26.707109+00:00",
   "revisions": [
+    {
+      "anchor": "change-c6b47fdea0a4735e801c-2",
+      "changes": {
+        "status": {
+          "from": "scheduled",
+          "to": "cancelled"
+        }
+      },
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "cancelled",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": null,
+            "name": "HIDDEN BY THE GRAPES"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "LAMBDA"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "MANEKI NEKOČ"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Graz",
+        "event_date": "2026-12-04",
+        "first_seen_at": "2026-10-26T07:48:52.027472+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "c6b47fdea0a4735e801c",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "04.12.: HIDDEN BY THE GRAPES / LAMBDA / MANEKI NEKOČ @ SUb, Graz [cancelled.] [neu: tba]",
+        "state": "Steiermark",
+        "status": "cancelled",
+        "title": null,
+        "venue": "SUb"
+      },
+      "event_id": "c6b47fdea0a4735e801c",
+      "guid": "c6b47fdea0a4735e801c:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-ac6b46b4eb772ee16103-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "ZOMBIEFIED"
+            },
+            {
+              "name": "Die MITTAGSPAUSENBAND"
+            },
+            {
+              "name": "ZxUxA"
+            }
+          ],
+          "to": [
+            {
+              "name": "ZOMBIEFIED"
+            },
+            {
+              "name": "Die MITTAGSPAUSENBAND"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://sra.at/band/39917",
+            "name": "ZOMBIEFIED"
+          },
+          {
+            "country": null,
+            "link": "https://diemittagspausenband.bandcamp.com/",
+            "name": "Die MITTAGSPAUSENBAND"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Linz",
+        "event_date": "2026-12-04",
+        "first_seen_at": "2026-11-27T10:52:38.028952+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "ac6b46b4eb772ee16103",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "ZOMBIEFIED",
+            "url": "https://sra.at/band/39917"
+          },
+          {
+            "label": "Die MITTAGSPAUSENBAND",
+            "url": "https://diemittagspausenband.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kapu.at/event/2026/12/04/zombiefied-mittagspausenband-zua"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "04.12.: ZOMBIEFIED / Die MITTAGSPAUSENBAND @ Kapu, Linz [web]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kapu"
+      },
+      "event_id": "ac6b46b4eb772ee16103",
+      "guid": "ac6b46b4eb772ee16103:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-75531fdc41248394122b-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "MAD FOXES"
+            }
+          ],
+          "to": [
+            {
+              "name": "MAD FOXES"
+            },
+            {
+              "name": "DOGS VS. GODS"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "FRA",
+            "link": "https://madfoxes1.bandcamp.com/",
+            "name": "MAD FOXES"
+          },
+          {
+            "country": null,
+            "link": "https://dogsvsgods.bandcamp.com/",
+            "name": "DOGS VS. GODS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-16",
+        "first_seen_at": "2026-11-04T09:14:26.217404+00:00",
+        "genre": {
+          "family": "Rock",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "75531fdc41248394122b",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "MAD FOXES",
+            "url": "https://madfoxes1.bandcamp.com/"
+          },
+          {
+            "label": "DOGS VS. GODS",
+            "url": "https://dogsvsgods.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.clublucia.at/event/mad-foxes-3/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "16.02.: MAD FOXES (fra) / DOGS VS. GODS @ Lucia, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Lucia"
+      },
+      "event_id": "75531fdc41248394122b",
+      "guid": "75531fdc41248394122b:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-821e786192eb3201a86d-1",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "CRUSH"
+            },
+            {
+              "name": "JAYDEN"
+            }
+          ],
+          "to": [
+            {
+              "name": "CRUSH"
+            },
+            {
+              "name": "NAPAEA"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://crushcrushcrush.bandcamp.com/",
+            "name": "CRUSH"
+          },
+          {
+            "country": null,
+            "link": "https://www.napaea.at/",
+            "name": "NAPAEA"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Graz",
+        "event_date": "2026-12-05",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "821e786192eb3201a86d",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "CRUSH",
+            "url": "https://crushcrushcrush.bandcamp.com/"
+          },
+          {
+            "label": "NAPAEA",
+            "url": "https://www.napaea.at/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/908108072126858/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.12.: CRUSH / NAPAEA @ Forum Stadtpark, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Forum Stadtpark"
+      },
+      "event_id": "821e786192eb3201a86d",
+      "guid": "821e786192eb3201a86d:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-1bf7345e345511df6dfc-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://hoergeraet.bandcamp.com/",
+            "name": "HØRGERÆT"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/dirtykurty.band/",
+            "name": "Dirty Kurty"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/i_cazzzi/",
+            "name": "I CAZZI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Klagenfurt",
+        "event_date": "2026-12-05",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "1bf7345e345511df6dfc",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "HØRGERÆT",
+            "url": "https://hoergeraet.bandcamp.com/"
+          },
+          {
+            "label": "Dirty Kurty",
+            "url": "https://www.instagram.com/dirtykurty.band/"
+          },
+          {
+            "label": "I CAZZI",
+            "url": "https://www.instagram.com/i_cazzzi/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.12.: HØRGERÆT / Dirty Kurty / I CAZZI @ Kwadrat, Klagenfurt",
+        "state": "Kärnten",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kwadrat"
+      },
+      "event_id": "1bf7345e345511df6dfc",
+      "guid": "1bf7345e345511df6dfc:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-9a05ed16d7af61227bbd-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://bipolarpenguins.bandcamp.com/",
+            "name": "BIPOLAR PENGUINS"
+          },
+          {
+            "country": null,
+            "link": "https://bim666.bandcamp.com/",
+            "name": "BIM"
+          },
+          {
+            "country": null,
+            "link": "https://vknt.bandcamp.com/music",
+            "name": "VERKLÄRUNGSNOT"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-19",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "9a05ed16d7af61227bbd",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "BIPOLAR PENGUINS",
+            "url": "https://bipolarpenguins.bandcamp.com/"
+          },
+          {
+            "label": "BIM",
+            "url": "https://bim666.bandcamp.com/"
+          },
+          {
+            "label": "VERKLÄRUNGSNOT",
+            "url": "https://vknt.bandcamp.com/music"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.12.: KUKU Soli feat. BIPOLAR PENGUINS / BIM / VERKLÄRUNGSNOT @ Venster, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": "KUKU Soli",
+        "venue": "Venster"
+      },
+      "event_id": "9a05ed16d7af61227bbd",
+      "guid": "9a05ed16d7af61227bbd:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-08f495ba4cf88517d4e5-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://uh-batman.bandcamp.com/",
+            "name": "UH! BATMAN"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Feldkirch",
+        "event_date": "2027-01-08",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "08f495ba4cf88517d4e5",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "UH! BATMAN",
+            "url": "https://uh-batman.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "08.01.: UH! BATMAN @ Antiquariat Chybulski, Feldkirch",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Antiquariat Chybulski"
+      },
+      "event_id": "08f495ba4cf88517d4e5",
+      "guid": "08f495ba4cf88517d4e5:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-4575c6f3cfe2167027e3-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://gyfth.bandcamp.com/",
+            "name": "GYFTH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Feldkirch",
+        "event_date": "2027-01-09",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Crust Punk"
+          ]
+        },
+        "id": "4575c6f3cfe2167027e3",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "GYFTH",
+            "url": "https://gyfth.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.01.: GYFTH @ Antiquariat Chybulski, Feldkirch",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Antiquariat Chybulski"
+      },
+      "event_id": "4575c6f3cfe2167027e3",
+      "guid": "4575c6f3cfe2167027e3:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-fd01b600ae9d4c03e266-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://www.bombargo.com/",
+            "name": "BOMBARGO"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-28",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "fd01b600ae9d4c03e266",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "BOMBARGO",
+            "url": "https://www.bombargo.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.02.: BOMBARGO (can) @ Flucc, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Flucc"
+      },
+      "event_id": "fd01b600ae9d4c03e266",
+      "guid": "fd01b600ae9d4c03e266:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-2861d6996c9ea3ee2210-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://www.bombargo.com/",
+            "name": "BOMBARGO"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Innsbruck",
+        "event_date": "2027-03-02",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "2861d6996c9ea3ee2210",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "BOMBARGO",
+            "url": "https://www.bombargo.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "02.03.: BOMBARGO (can) @ mariatheresia, Innsbruck",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "mariatheresia"
+      },
+      "event_id": "2861d6996c9ea3ee2210",
+      "guid": "2861d6996c9ea3ee2210:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-d07a2a2e8d1367113fbb-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://www.bombargo.com/",
+            "name": "BOMBARGO"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Klagenfurt",
+        "event_date": "2027-03-03",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "d07a2a2e8d1367113fbb",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "BOMBARGO",
+            "url": "https://www.bombargo.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.03.: BOMBARGO (can) @ Hafenstadt, Klagenfurt",
+        "state": "Kärnten",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Hafenstadt"
+      },
+      "event_id": "d07a2a2e8d1367113fbb",
+      "guid": "d07a2a2e8d1367113fbb:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-f4321c0e7ac1d3cd2908-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.franzfuexe.at/",
+            "name": "FRANZ FUEXE"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/ewigfrost",
+            "name": "EWÏG FROST"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-10",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Hardcore",
+          "source": "lastfm",
+          "subgenres": [
+            "Hardcore Punk"
+          ]
+        },
+        "id": "f4321c0e7ac1d3cd2908",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "FRANZ FUEXE",
+            "url": "https://www.franzfuexe.at/"
+          },
+          {
+            "label": "EWÏG FROST",
+            "url": "https://www.facebook.com/ewigfrost"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2021420851862043/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "10.03.: FRANZ FUEXE / EWÏG FROST @ Viper Room, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Viper Room"
+      },
+      "event_id": "f4321c0e7ac1d3cd2908",
+      "guid": "f4321c0e7ac1d3cd2908:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-cb439e033e7ba1324b5c-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "IRL",
+            "link": "https://malthusian.bandcamp.com/",
+            "name": "MALTHUSIAN"
+          },
+          {
+            "country": "IRL",
+            "link": "https://coscradh.bandcamp.com/",
+            "name": "COSCRADH"
+          },
+          {
+            "country": null,
+            "link": "https://fessus.bandcamp.com/",
+            "name": "FESSUS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Linz",
+        "event_date": "2027-03-12",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "cb439e033e7ba1324b5c",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "MALTHUSIAN",
+            "url": "https://malthusian.bandcamp.com/"
+          },
+          {
+            "label": "COSCRADH",
+            "url": "https://coscradh.bandcamp.com/"
+          },
+          {
+            "label": "FESSUS",
+            "url": "https://fessus.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1157465123340477/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.03.: MALTHUSIAN (irl) / COSCRADH (irl) / FESSUS @ Kapu, Linz [fb]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kapu"
+      },
+      "event_id": "cb439e033e7ba1324b5c",
+      "guid": "cb439e033e7ba1324b5c:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-2374d48eacc22c87b8e1-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://www.bombargo.com/",
+            "name": "BOMBARGO"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-03-16",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "2374d48eacc22c87b8e1",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "BOMBARGO",
+            "url": "https://www.bombargo.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "16.03.: BOMBARGO (can) @ Rockhouse Bar, Salzburg",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "2374d48eacc22c87b8e1",
+      "guid": "2374d48eacc22c87b8e1:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-fe307daee13df4b5e51a-1",
+      "changes": {},
+      "detected_at": "2026-12-04T03:12:26.707109+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "NED",
+            "link": "https://tramhaus.bandcamp.com/",
+            "name": "TRAMHAUS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-04T03:12:26.707109+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-07",
+        "first_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "fe307daee13df4b5e51a",
+        "last_seen_at": "2026-12-04T03:12:26.707109+00:00",
+        "links": [
+          {
+            "label": "TRAMHAUS",
+            "url": "https://tramhaus.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.clublucia.at/event/tramhaus/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "07.04.: TRAMHAUS (ned) @ Lucia, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Lucia"
+      },
+      "event_id": "fe307daee13df4b5e51a",
+      "guid": "fe307daee13df4b5e51a:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-a74e0383cb91ef8fa1ab-2",
       "changes": {

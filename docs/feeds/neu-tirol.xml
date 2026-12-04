@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:31:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:12:26 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: BOMBARGO – Innsbruck</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2861d6996c9ea3ee2210-1</link>
+      <guid isPermaLink="false">2861d6996c9ea3ee2210:1</guid>
+      <pubDate>Fri, 04 Dec 2026 03:12:26 +0000</pubDate>
+      <description>2027-03-02 · mariatheresia,  Innsbruck · Tirol</description>
+    </item>
     <item>
       <title>Neu: BL!MEY, RITUALIZE, INCRIMINATE – Innsbruck</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-fc6439cf7057855b7215-1</link>
