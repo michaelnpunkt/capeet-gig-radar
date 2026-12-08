@@ -1,6 +1,845 @@
 {
-  "generated_at": "2026-12-07T11:34:50.426032+00:00",
+  "generated_at": "2026-12-08T13:14:43.781174+00:00",
   "revisions": [
+    {
+      "anchor": "change-a74e0383cb91ef8fa1ab-3",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "CIOS"
+            },
+            {
+              "name": "90"
+            }
+          ],
+          "to": [
+            {
+              "name": "CIOS"
+            },
+            {
+              "name": "MALTSCHICK'S MOLODOI"
+            },
+            {
+              "name": "90"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UKR",
+            "link": "https://cios.bandcamp.com/music",
+            "name": "CIOS"
+          },
+          {
+            "country": null,
+            "link": "https://maltschicksmolodoi.bandcamp.com/",
+            "name": "MALTSCHICK'S MOLODOI"
+          },
+          {
+            "country": null,
+            "link": "https://90music.bandcamp.com/",
+            "name": "90"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-18",
+        "first_seen_at": "2026-10-24T07:18:17.087401+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Street Punk"
+          ]
+        },
+        "id": "a74e0383cb91ef8fa1ab",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "CIOS",
+            "url": "https://cios.bandcamp.com/music"
+          },
+          {
+            "label": "MALTSCHICK'S MOLODOI",
+            "url": "https://maltschicksmolodoi.bandcamp.com/"
+          },
+          {
+            "label": "90",
+            "url": "https://90music.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 3,
+        "source_text": "18.12.: CIOS (ukr) / MALTSCHICK'S MOLODOI / 90 @ Arena-Beisl, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena-Beisl"
+      },
+      "event_id": "a74e0383cb91ef8fa1ab",
+      "guid": "a74e0383cb91ef8fa1ab:3",
+      "kind": "changed",
+      "revision": 3
+    },
+    {
+      "anchor": "change-9b1819cde20f73715200-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://ageofstrangecults.bandcamp.com/",
+            "name": "AGE OF STRANGE CULTS"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/junesyndrome/",
+            "name": "JUNE SYNDROME"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "MOTHRA"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Reith bei Hartmannsdorf",
+        "event_date": "2026-12-18",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "9b1819cde20f73715200",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "AGE OF STRANGE CULTS",
+            "url": "https://ageofstrangecults.bandcamp.com/"
+          },
+          {
+            "label": "JUNE SYNDROME",
+            "url": "https://www.instagram.com/junesyndrome/"
+          }
+        ],
+        "postal_code": "8311",
+        "revision": 1,
+        "source_text": "18.12.: AGE OF STRANGE CULTS / JUNE SYNDROME / MOTHRA @ HermaX Brau, 8311 Reith bei Hartmannsdorf",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "HermaX Brau"
+      },
+      "event_id": "9b1819cde20f73715200",
+      "guid": "9b1819cde20f73715200:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3578ce63d858938e745b-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://weltenasche.bandcamp.com/",
+            "name": "WELTENASCHE"
+          },
+          {
+            "country": null,
+            "link": "https://ageofstrangecults.bandcamp.com/",
+            "name": "AGE OF STRANGE CULTS"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/primal_void_hc/",
+            "name": "PRIMAL VOID"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-29",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal",
+            "Black Metal"
+          ]
+        },
+        "id": "3578ce63d858938e745b",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "WELTENASCHE",
+            "url": "https://weltenasche.bandcamp.com/"
+          },
+          {
+            "label": "AGE OF STRANGE CULTS",
+            "url": "https://ageofstrangecults.bandcamp.com/"
+          },
+          {
+            "label": "PRIMAL VOID",
+            "url": "https://www.instagram.com/primal_void_hc/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1696257952154574/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "29.12.: WELTENASCHE / AGE OF STRANGE CULTS / PRIMAL VOID @ Venster, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "3578ce63d858938e745b",
+      "guid": "3578ce63d858938e745b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-9e9251c8073fc2b5dbdd-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/Textacrew",
+            "name": "TEXTA"
+          },
+          {
+            "country": null,
+            "link": "https://vacunt.bandcamp.com/",
+            "name": "VACUNT"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/aist_connexion/",
+            "name": "AIST CONNEXION"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Linz",
+        "event_date": "2027-01-22",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "9e9251c8073fc2b5dbdd",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "TEXTA",
+            "url": "https://www.facebook.com/Textacrew"
+          },
+          {
+            "label": "VACUNT",
+            "url": "https://vacunt.bandcamp.com/"
+          },
+          {
+            "label": "AIST CONNEXION",
+            "url": "https://www.instagram.com/aist_connexion/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "22.01.: TEXTA / VACUNT / AIST CONNEXION @ Stadtwerkstatt, Linz",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadtwerkstatt"
+      },
+      "event_id": "9e9251c8073fc2b5dbdd",
+      "guid": "9e9251c8073fc2b5dbdd:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-1fd9ef5674eee725de0b-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://grade2official.co.uk/",
+            "name": "GRADE 2"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-15",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Street Punk"
+          ]
+        },
+        "id": "1fd9ef5674eee725de0b",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "GRADE 2",
+            "url": "https://grade2official.co.uk/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1044210918699892/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.03.: GRADE 2 (uk) @ B72, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "B72"
+      },
+      "event_id": "1fd9ef5674eee725de0b",
+      "guid": "1fd9ef5674eee725de0b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-f3f5f66fe67e95b5baee-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.rebellbagatell.at/",
+            "name": "REBELL BAGATELL"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-08",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "f3f5f66fe67e95b5baee",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "REBELL BAGATELL",
+            "url": "https://www.rebellbagatell.at/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1836167657669131/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "08.04.: REBELL BAGATELL @ Arena (DreiRaum), Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (DreiRaum)"
+      },
+      "event_id": "f3f5f66fe67e95b5baee",
+      "guid": "f3f5f66fe67e95b5baee:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-5211c314e1c3af55d8c0-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://publicacid.bandcamp.com/",
+            "name": "PUBLIC ACID"
+          },
+          {
+            "country": "USA",
+            "link": "https://invertebrates.bandcamp.com/",
+            "name": "INVERTEBRATES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-14",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "5211c314e1c3af55d8c0",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "PUBLIC ACID",
+            "url": "https://publicacid.bandcamp.com/"
+          },
+          {
+            "label": "INVERTEBRATES",
+            "url": "https://invertebrates.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.04.: PUBLIC ACID (usa) / INVERTEBRATES (usa) @ Venster, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "5211c314e1c3af55d8c0",
+      "guid": "5211c314e1c3af55d8c0:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-ff69d3f2fca3334dbaeb-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.baitsmusic.com/",
+            "name": "BAITS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Lienz",
+        "event_date": "2027-04-30",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "ff69d3f2fca3334dbaeb",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "BAITS",
+            "url": "https://www.baitsmusic.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.04.: BAITS @ mukl, Lienz",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "mukl"
+      },
+      "event_id": "ff69d3f2fca3334dbaeb",
+      "guid": "ff69d3f2fca3334dbaeb:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-a1adf9293754a8fbeb4a-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.baitsmusic.com/",
+            "name": "BAITS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Villach",
+        "event_date": "2027-06-05",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "a1adf9293754a8fbeb4a",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "BAITS",
+            "url": "https://www.baitsmusic.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.06.: BAITS @ Kulturhof, Villach",
+        "state": "Kärnten",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kulturhof"
+      },
+      "event_id": "a1adf9293754a8fbeb4a",
+      "guid": "a1adf9293754a8fbeb4a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-34d0da0515733fa36d2b-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.instagram.com/pointnorthband/",
+            "name": "POINT NORTH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-06-06",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "heuristic",
+          "subgenres": [
+            "Street Punk"
+          ]
+        },
+        "id": "34d0da0515733fa36d2b",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "POINT NORTH",
+            "url": "https://www.instagram.com/pointnorthband/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1057184836642932/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "06.06.: POINT NORTH (usa) @ B72, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "B72"
+      },
+      "event_id": "34d0da0515733fa36d2b",
+      "guid": "34d0da0515733fa36d2b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-64c61cb722c36936187e-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "GRE",
+            "link": "https://pisssniffers.bandcamp.com/",
+            "name": "PISSSNIFFERS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-07-19",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "64c61cb722c36936187e",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "PISSSNIFFERS",
+            "url": "https://pisssniffers.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.07.: PISSSNIFFERS (gre) @ Venster, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "64c61cb722c36936187e",
+      "guid": "64c61cb722c36936187e:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-6a24acd07d10ecd8d42e-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/fivefingerdeathpunch",
+            "name": "FIVE FINGER DEATH PUNCH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Graz",
+        "event_date": "2027-07-28",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Metalcore",
+            "Thrash Metal"
+          ]
+        },
+        "id": "6a24acd07d10ecd8d42e",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "FIVE FINGER DEATH PUNCH",
+            "url": "https://www.facebook.com/fivefingerdeathpunch"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.07.: FIVE FINGER DEATH PUNCH (usa) @ Freiluftarena B, Graz",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Freiluftarena B"
+      },
+      "event_id": "6a24acd07d10ecd8d42e",
+      "guid": "6a24acd07d10ecd8d42e:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-a78b54399132cfb92315-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://eulogy-crust.bandcamp.com/",
+            "name": "EULOGY"
+          },
+          {
+            "country": "D",
+            "link": "https://terminalfilth.bandcamp.com/",
+            "name": "TERMINAL FILTH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-10-05",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "a78b54399132cfb92315",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "EULOGY",
+            "url": "https://eulogy-crust.bandcamp.com/"
+          },
+          {
+            "label": "TERMINAL FILTH",
+            "url": "https://terminalfilth.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.10.: EULOGY (can) / TERMINAL FILTH (d) @ Venster, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "a78b54399132cfb92315",
+      "guid": "a78b54399132cfb92315:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-89630c99d986a3ac1bc7-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.aseverythingunfolds.com/",
+            "name": "AS EVERYTHING UNFOLDS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-10-26",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Hardcore",
+          "source": "lastfm",
+          "subgenres": [
+            "Hardcore Punk"
+          ]
+        },
+        "id": "89630c99d986a3ac1bc7",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "AS EVERYTHING UNFOLDS",
+            "url": "https://www.aseverythingunfolds.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1496221989387281/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "26.10.: AS EVERYTHING UNFOLDS (uk) @ Viper Room, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Viper Room"
+      },
+      "event_id": "89630c99d986a3ac1bc7",
+      "guid": "89630c99d986a3ac1bc7:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-40fffaa9fc7b7941fc49-1",
+      "changes": {},
+      "detected_at": "2026-12-08T13:14:43.781174+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.facebook.com/annisokay/",
+            "name": "ANNISOKAY"
+          },
+          {
+            "country": "USA",
+            "link": "https://www.instagram.com/zero/",
+            "name": "ZERO 9:36"
+          },
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/ArchersOfficial",
+            "name": "ARCHERS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-08T13:14:43.781174+00:00",
+        "city": "Wien",
+        "event_date": "2027-11-28",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "40fffaa9fc7b7941fc49",
+        "last_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "links": [
+          {
+            "label": "ANNISOKAY",
+            "url": "https://www.facebook.com/annisokay/"
+          },
+          {
+            "label": "ZERO 9:36",
+            "url": "https://www.instagram.com/zero/"
+          },
+          {
+            "label": "ARCHERS",
+            "url": "https://www.facebook.com/ArchersOfficial"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1473921434164020/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.11.: ANNISOKAY (d) / ZERO 9:36 (usa) / ARCHERS (usa) @ Simm City, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Simm City"
+      },
+      "event_id": "40fffaa9fc7b7941fc49",
+      "guid": "40fffaa9fc7b7941fc49:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-c6b47fdea0a4735e801c-2",
       "changes": {

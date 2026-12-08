@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:34:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:14:43 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: BAITS – Lienz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ff69d3f2fca3334dbaeb-1</link>
+      <guid isPermaLink="false">ff69d3f2fca3334dbaeb:1</guid>
+      <pubDate>Tue, 08 Dec 2026 13:14:43 +0000</pubDate>
+      <description>2027-04-30 · mukl,  Lienz · Tirol</description>
+    </item>
     <item>
       <title>Neu: BOMBARGO – Innsbruck</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2861d6996c9ea3ee2210-1</link>
