@@ -5,8 +5,36 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:53:22 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-oberosterreich.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: PREDICTION, DÜSENJÄGER, PHOBOS, AWA:POLIS – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-01a3f3883caf60bf0093-1</link>
+      <guid isPermaLink="false">01a3f3883caf60bf0093:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-01-23 · Kapu,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: NAKED LUNCH – Wels</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ffcf50388080c06ff8fb-1</link>
+      <guid isPermaLink="false">ffcf50388080c06ff8fb:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-02-13 · Alter Schlachthof,  Wels · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: NAKED LUNCH – Weyer</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d986eff6c4ef21726e65-1</link>
+      <guid isPermaLink="false">d986eff6c4ef21726e65:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-03-06 · Bertholdsaal,  Weyer · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: VIOLENCIA – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8b173cc5584494edc3cd-1</link>
+      <guid isPermaLink="false">8b173cc5584494edc3cd:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-03-31 · Kapu,  Linz · Oberösterreich</description>
+    </item>
     <item>
       <title>Neu: TEXTA, VACUNT, AIST CONNEXION – Linz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9e9251c8073fc2b5dbdd-1</link>
@@ -678,34 +706,6 @@
       <guid isPermaLink="false">47ac699c3154c0b6cdc5:1</guid>
       <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
       <description>2026-10-12 · Posthof,  Linz · Oberösterreich · Line-up: SPORTFREUNDE STILLER → SPORTFREUNDE STILLER · LAURAINE</description>
-    </item>
-    <item>
-      <title>Geändert: NAKED CAMEO, Ava Fina – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5fa5980bf1ebe4115f76-1</link>
-      <guid isPermaLink="false">5fa5980bf1ebe4115f76:1</guid>
-      <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
-      <description>2026-10-15 · Posthof,  Linz · Oberösterreich · Line-up: NAKED CAMEO → NAKED CAMEO · Ava Fina</description>
-    </item>
-    <item>
-      <title>Neu: KANINE, AS GOD CREATED, CONTAINER OF FOOLS, YIELD POINT – Attnang-Puchheim</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-709ce427719c3b2da6e8-1</link>
-      <guid isPermaLink="false">709ce427719c3b2da6e8:1</guid>
-      <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
-      <description>2026-10-17 · RAWS-Diner,  Attnang-Puchheim · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Geändert: OH NON – Kirchdorf an der Krems</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-887513f47ddf5ad75936-1</link>
-      <guid isPermaLink="false">887513f47ddf5ad75936:1</guid>
-      <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
-      <description>2026-10-17 · Bar-Café Hildegard,  Kirchdorf an der Krems · Oberösterreich · Line-up: Kayla the Crow → OH NON</description>
-    </item>
-    <item>
-      <title>Abgesagt: NEUNUNDNEUNZIG – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7893d6d1b0ec12aa8908-1</link>
-      <guid isPermaLink="false">7893d6d1b0ec12aa8908:1</guid>
-      <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
-      <description>2026-10-20 · Posthof,  Linz · Oberösterreich · Status: angekündigt → abgesagt</description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,57 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:53:22 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: BEHIND THE RAILS, VIRIAL, BLINDGODS – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a631e888fbd8722f3319-1</link>
+      <guid isPermaLink="false">a631e888fbd8722f3319:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2026-12-10 · Music-House,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: MISTY MOON, Small Souki &amp; The BIG TROUBLE BAND, SERENADE NOW! – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2bcbb5202a57d4547ec1-1</link>
+      <guid isPermaLink="false">2bcbb5202a57d4547ec1:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2026-12-10 · Club Wakuum,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: NEGATIVE FRAME – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-027da6b0f591d62ba8fc-1</link>
+      <guid isPermaLink="false">027da6b0f591d62ba8fc:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2026-12-17 · Music-House,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: GRAND HOTEL SCHILLING, UMAMI – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-4de27a55730ea94b2c17-1</link>
+      <guid isPermaLink="false">4de27a55730ea94b2c17:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2026-12-18 · Wakuum B-Side,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: FM RAW, CROMBF – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9177b5b122974fffd811-1</link>
+      <guid isPermaLink="false">9177b5b122974fffd811:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-04-01 · Club Wakuum,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: FRANTX, ETHER DRIFT – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ff3f1bb869c21c0178ad-1</link>
+      <guid isPermaLink="false">ff3f1bb869c21c0178ad:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-05-06 · Club Wakuum,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: HARAKIRI FOR THE SKY, ANOMALIE – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9f3b8462e9b54c70f4e3-1</link>
+      <guid isPermaLink="false">9f3b8462e9b54c70f4e3:1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
+      <description>2027-06-06 · Dom im Berg,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Neu: AGE OF STRANGE CULTS, JUNE SYNDROME, MOTHRA – Reith bei Hartmannsdorf</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9b1819cde20f73715200-1</link>
@@ -657,55 +706,6 @@
       <guid isPermaLink="false">2d09e9cd8a026cb6b9f9:1</guid>
       <pubDate>Sat, 03 Oct 2026 08:07:24 +0000</pubDate>
       <description>2026-11-20 · Hard Rock Café Sven,  Knittelfeld · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: GNOJ, BONDAGE TOES – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-99b41f68481036c44db9-1</link>
-      <guid isPermaLink="false">99b41f68481036c44db9:1</guid>
-      <pubDate>Thu, 01 Oct 2026 08:57:47 +0000</pubDate>
-      <description>2026-10-13 · Club Wakuum,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Geändert: MISSSTAND, ENDLICH SCHLECHTE MUSIK – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e5f02f4a3d22a348e180-1</link>
-      <guid isPermaLink="false">e5f02f4a3d22a348e180:1</guid>
-      <pubDate>Thu, 01 Oct 2026 08:57:47 +0000</pubDate>
-      <description>2026-10-23 · Music-House,  Graz · Steiermark · Line-up: MISSSTAND · STAGE BOTTLES · ENDLICH SCHLECHTE MUSIK → MISSSTAND · ENDLICH SCHLECHTE MUSIK</description>
-    </item>
-    <item>
-      <title>Neu: AMIMIA, EVERYTHING DIES, SVNTARER – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-47bd71936b1c45d2b7a7-1</link>
-      <guid isPermaLink="false">47bd71936b1c45d2b7a7:1</guid>
-      <pubDate>Thu, 01 Oct 2026 08:57:47 +0000</pubDate>
-      <description>2026-10-30 · Club Wakuum,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: JANKA – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5237adfd8b49975aa330-1</link>
-      <guid isPermaLink="false">5237adfd8b49975aa330:1</guid>
-      <pubDate>Thu, 01 Oct 2026 08:57:47 +0000</pubDate>
-      <description>2026-11-18 · Café Wolf,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: JIGSAW BEGGARS, THOSAR – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e092db96e28b45a1801b-1</link>
-      <guid isPermaLink="false">e092db96e28b45a1801b:1</guid>
-      <pubDate>Wed, 30 Sep 2026 08:35:18 +0000</pubDate>
-      <description>2026-11-28 · p.p.c.,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: CALORIS IMPACT, SIX-SCORE, TUTTI DILEMMA – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ea643e19b2af2c2e60cd-1</link>
-      <guid isPermaLink="false">ea643e19b2af2c2e60cd:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-11-21 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Geändert: LEFTOVERS, PURPLE – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f595930b28bb70a69221-1</link>
-      <guid isPermaLink="false">f595930b28bb70a69221:1</guid>
-      <pubDate>Sun, 27 Sep 2026 08:11:59 +0000</pubDate>
-      <description>2026-10-02 · p.p.c.,  Graz · Steiermark · Line-up: LEFTOVERS → LEFTOVERS · PURPLE</description>
     </item>
   </channel>
 </rss>
