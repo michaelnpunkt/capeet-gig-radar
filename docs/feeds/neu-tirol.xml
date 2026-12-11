@@ -5,7 +5,7 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:53:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:12:32 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Neu: BAITS – Lienz</title>
@@ -321,20 +321,6 @@
       <guid isPermaLink="false">721c29111f24bf7c4780:1</guid>
       <pubDate>Wed, 16 Sep 2026 07:42:17 +0000</pubDate>
       <description>2027-02-18 · Altes Kino,  Landeck · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: MOON WOMAN, MEAT CHEESE, CHVONCE – Imst</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a75fcd72ad07a310e8d9-1</link>
-      <guid isPermaLink="false">a75fcd72ad07a310e8d9:1</guid>
-      <pubDate>Sat, 12 Sep 2026 07:10:17 +0000</pubDate>
-      <description>2026-09-18 · Stadtbühne,  Imst · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: PHAL:ANGST – Innsbruck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2ec6e57dae29e66a0b09-1</link>
-      <guid isPermaLink="false">2ec6e57dae29e66a0b09:1</guid>
-      <pubDate>Sat, 12 Sep 2026 07:10:17 +0000</pubDate>
-      <description>2026-11-14 · Kult Bar,  Innsbruck · Tirol</description>
     </item>
   </channel>
 </rss>

@@ -83092,5 +83092,87 @@
     "guid": "0d318951c6c1d22f5f9c:1",
     "kind": "new",
     "revision": 1
+  },
+  {
+    "changes": {
+      "artists": {
+        "from": [
+          {
+            "name": "BACKWARDS CHARM"
+          }
+        ],
+        "to": [
+          {
+            "name": "SVNTARER"
+          },
+          {
+            "name": "RISS"
+          },
+          {
+            "name": "BACKWARDS CHARM"
+          }
+        ]
+      }
+    },
+    "detected_at": "2026-12-11T18:12:32.867004+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://svntarer.bandcamp.com/",
+          "name": "SVNTARER"
+        },
+        {
+          "country": null,
+          "link": null,
+          "name": "RISS"
+        },
+        {
+          "country": null,
+          "link": "https://backwardscharm.bandcamp.com/",
+          "name": "BACKWARDS CHARM"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-11T18:12:32.867004+00:00",
+      "city": "Wien",
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-10-14T07:39:35.163385+00:00",
+      "genre": {
+        "family": "Metal",
+        "source": "lastfm",
+        "subgenres": [
+          "Sludge Metal"
+        ]
+      },
+      "id": "f06676ce517fb34053a6",
+      "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+      "links": [
+        {
+          "label": "SVNTARER",
+          "url": "https://svntarer.bandcamp.com/"
+        },
+        {
+          "label": "BACKWARDS CHARM",
+          "url": "https://backwardscharm.bandcamp.com/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://rhiz.wien/?copilot-slug=12-12-2026_raw-noise"
+        }
+      ],
+      "postal_code": null,
+      "revision": 2,
+      "source_text": "12.12.: SVNTARER / RISS / BACKWARDS CHARM @ rhiz, Wien [web]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "rhiz"
+    },
+    "event_id": "f06676ce517fb34053a6",
+    "guid": "f06676ce517fb34053a6:2",
+    "kind": "changed",
+    "revision": 2
   }
 ]

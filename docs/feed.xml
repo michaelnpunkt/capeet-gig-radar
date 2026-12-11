@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:53:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:12:32 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: SVNTARER, RISS, BACKWARDS CHARM – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f06676ce517fb34053a6-2</link>
+      <guid isPermaLink="false">f06676ce517fb34053a6:2</guid>
+      <pubDate>Fri, 11 Dec 2026 18:12:32 +0000</pubDate>
+      <description>2026-12-12 · rhiz,  Wien · Wien · Line-up: BACKWARDS CHARM → SVNTARER · RISS · BACKWARDS CHARM</description>
+    </item>
     <item>
       <title>Geändert: BÄRCHEN UND DIE MILCHBUBIS, SCHÜND, JOPA – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-6ffc6b94f4bb792a388e-2</link>
@@ -699,13 +706,6 @@
       <guid isPermaLink="false">712eb533f221a2150ae2:1</guid>
       <pubDate>Thu, 26 Nov 2026 10:55:44 +0000</pubDate>
       <description>2026-12-09 · Café Wolf,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: METAK, PERFUMED GARDEN, STEAMBREATHER, *HEAVY – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-22d0d5f8de8f2cacb603-1</link>
-      <guid isPermaLink="false">22d0d5f8de8f2cacb603:1</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:44 +0000</pubDate>
-      <description>2026-12-12 · Lucia,  Wien · Wien</description>
     </item>
   </channel>
 </rss>
