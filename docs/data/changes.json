@@ -1,6 +1,2234 @@
 {
-  "generated_at": "2026-12-11T18:12:32.867004+00:00",
+  "generated_at": "2026-12-12T16:55:20.711833+00:00",
   "revisions": [
+    {
+      "anchor": "change-e8a72d8e20ca421e82b0-4",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "NICKELCRACK"
+            },
+            {
+              "name": "HARSH RESPONSE"
+            },
+            {
+              "name": "LHUMA"
+            },
+            {
+              "name": "STRAGE DI STATO"
+            },
+            {
+              "name": "STÄB"
+            }
+          ],
+          "to": [
+            {
+              "name": "NICKELCRACK"
+            },
+            {
+              "name": "STRAGE DI STATO"
+            },
+            {
+              "name": "DEGENERNATION"
+            },
+            {
+              "name": "STÄB"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://nickelcrack.bandcamp.com/",
+            "name": "NICKELCRACK"
+          },
+          {
+            "country": "CZE",
+            "link": "https://stragedistato.bandcamp.com/",
+            "name": "STRAGE DI STATO"
+          },
+          {
+            "country": "D",
+            "link": "https://degenernation.bandcamp.com/",
+            "name": "DEGENERNATION"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/staeb_baend/",
+            "name": "STÄB"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-12",
+        "first_seen_at": "2026-09-24T07:36:55.483465+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Grindcore"
+          ]
+        },
+        "id": "e8a72d8e20ca421e82b0",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "NICKELCRACK",
+            "url": "https://nickelcrack.bandcamp.com/"
+          },
+          {
+            "label": "STRAGE DI STATO",
+            "url": "https://stragedistato.bandcamp.com/"
+          },
+          {
+            "label": "DEGENERNATION",
+            "url": "https://degenernation.bandcamp.com/"
+          },
+          {
+            "label": "STÄB",
+            "url": "https://www.instagram.com/staeb_baend/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 4,
+        "source_text": "12.12.: A Punk Market feat. NICKELCRACK (d) / STRAGE DI STATO (cze) / DEGENERNATION (d) / STÄB u.a. @ SchloR, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": "A Punk Market",
+        "venue": "SchloR"
+      },
+      "event_id": "e8a72d8e20ca421e82b0",
+      "guid": "e8a72d8e20ca421e82b0:4",
+      "kind": "changed",
+      "revision": 4
+    },
+    {
+      "anchor": "change-8223207396dcdf52a0dc-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "OUT OF PHASE"
+            },
+            {
+              "name": "LHUMA"
+            }
+          ],
+          "to": [
+            {
+              "name": "OUT OF PHASE"
+            },
+            {
+              "name": "STICKY MOLOCH"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://outofphase.bandcamp.com/",
+            "name": "OUT OF PHASE"
+          },
+          {
+            "country": null,
+            "link": "https://stickymoloch161.bandcamp.com/",
+            "name": "STICKY MOLOCH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Linz",
+        "event_date": "2026-12-13",
+        "first_seen_at": "2026-10-14T07:39:35.163385+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "8223207396dcdf52a0dc",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "OUT OF PHASE",
+            "url": "https://outofphase.bandcamp.com/"
+          },
+          {
+            "label": "STICKY MOLOCH",
+            "url": "https://stickymoloch161.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1117950273970692/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "13.12.: OUT OF PHASE (d) / STICKY MOLOCH @ Secret Location, Linz [16:00!] [fb]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Secret Location"
+      },
+      "event_id": "8223207396dcdf52a0dc",
+      "guid": "8223207396dcdf52a0dc:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-3a20f6ae8d6fafa23d7a-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "OH-FI"
+            },
+            {
+              "name": "SPARKWOOD AND 21"
+            }
+          ],
+          "to": [
+            {
+              "name": "SPARKWOOD AND 21"
+            },
+            {
+              "name": "OH-FI"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/profile.php?id=100063490013740",
+            "name": "SPARKWOOD AND 21"
+          },
+          {
+            "country": null,
+            "link": "https://oh-fi.bandcamp.com/",
+            "name": "OH-FI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-22",
+        "first_seen_at": "2026-10-24T07:18:17.087401+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3a20f6ae8d6fafa23d7a",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "SPARKWOOD AND 21",
+            "url": "https://www.facebook.com/profile.php?id=100063490013740"
+          },
+          {
+            "label": "OH-FI",
+            "url": "https://oh-fi.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2114450085874255/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "22.01.: SPARKWOOD AND 21 / OH-FI @ Arena-Beisl, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena-Beisl"
+      },
+      "event_id": "3a20f6ae8d6fafa23d7a",
+      "guid": "3a20f6ae8d6fafa23d7a:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-1048f36fdf2e5a2293ca-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "BREAKDOWN OF SANITY"
+            }
+          ],
+          "to": [
+            {
+              "name": "BREAKDOWN OF SANITY"
+            },
+            {
+              "name": "DALI"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CH",
+            "link": "https://www.facebook.com/breakdownofsanity/",
+            "name": "BREAKDOWN OF SANITY"
+          },
+          {
+            "country": "FRA",
+            "link": "https://thedalithunderingconcept.bandcamp.com/",
+            "name": "DALI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-27",
+        "first_seen_at": "2026-10-28T08:34:19.517870+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Deathcore",
+            "Metalcore"
+          ]
+        },
+        "id": "1048f36fdf2e5a2293ca",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "BREAKDOWN OF SANITY",
+            "url": "https://www.facebook.com/breakdownofsanity/"
+          },
+          {
+            "label": "DALI",
+            "url": "https://thedalithunderingconcept.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2172068996703862"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "27.04.: BREAKDOWN OF SANITY (ch) / DALI (fra) @ Arena (kl. Halle), Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (kl. Halle)"
+      },
+      "event_id": "1048f36fdf2e5a2293ca",
+      "guid": "1048f36fdf2e5a2293ca:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-82c8760c1d583b50266a-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/EmbraceTheFireOfficial/",
+            "name": "EMBRACE THE FIRE"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/facepeelerofficial/",
+            "name": "FACEPEELER"
+          },
+          {
+            "country": null,
+            "link": "https://advocem.bandcamp.com/",
+            "name": "ADVOCEM"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Telfs",
+        "event_date": "2026-12-12",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "82c8760c1d583b50266a",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "EMBRACE THE FIRE",
+            "url": "https://www.facebook.com/EmbraceTheFireOfficial/"
+          },
+          {
+            "label": "FACEPEELER",
+            "url": "https://www.instagram.com/facepeelerofficial/"
+          },
+          {
+            "label": "ADVOCEM",
+            "url": "https://advocem.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1008003035063572/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.12.: EMBRACE THE FIRE / FACEPEELER / ADVOCEM @ Kulturweberei, Telfs [fb]",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kulturweberei"
+      },
+      "event_id": "82c8760c1d583b50266a",
+      "guid": "82c8760c1d583b50266a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-5a3a760b7ae6b4644335-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://misophoniac.bandcamp.com/",
+            "name": "MISOPHONIAC"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "SHITZKRIEG"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Salzburg",
+        "event_date": "2026-12-12",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Crust Punk"
+          ]
+        },
+        "id": "5a3a760b7ae6b4644335",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "MISOPHONIAC",
+            "url": "https://misophoniac.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.12.: MISOPHONIAC / SHITZKRIEG @ SUB, Salzburg",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "SUB"
+      },
+      "event_id": "5a3a760b7ae6b4644335",
+      "guid": "5a3a760b7ae6b4644335:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-c6349062d7641c05dc8a-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.tigerlillies.com/",
+            "name": "The TIGER LILLIES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-12",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "c6349062d7641c05dc8a",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "The TIGER LILLIES",
+            "url": "https://www.tigerlillies.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://porgy.at/events/13223/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.12.: The TIGER LILLIES (uk) @ Porgy & Bess, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Porgy & Bess"
+      },
+      "event_id": "c6349062d7641c05dc8a",
+      "guid": "c6349062d7641c05dc8a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-38661ad77e53246408bd-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.tigerlillies.com/",
+            "name": "The TIGER LILLIES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-13",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "38661ad77e53246408bd",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "The TIGER LILLIES",
+            "url": "https://www.tigerlillies.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://porgy.at/events/13224/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "13.12.: The TIGER LILLIES (uk) @ Porgy & Bess, Wien [20:30] [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Porgy & Bess"
+      },
+      "event_id": "38661ad77e53246408bd",
+      "guid": "38661ad77e53246408bd:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-8ef0db0ea290be5b38b6-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://soundcloud.com/aljhonphan",
+            "name": "A_PHAN"
+          },
+          {
+            "country": "NED",
+            "link": "https://archetype1994.bandcamp.com/",
+            "name": "ARCHETYPE"
+          },
+          {
+            "country": null,
+            "link": "https://sannaluuna.bandcamp.com/",
+            "name": "Sanna Lu Una"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-17",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "8ef0db0ea290be5b38b6",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "A_PHAN",
+            "url": "https://soundcloud.com/aljhonphan"
+          },
+          {
+            "label": "ARCHETYPE",
+            "url": "https://archetype1994.bandcamp.com/"
+          },
+          {
+            "label": "Sanna Lu Una",
+            "url": "https://sannaluuna.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kupfticket.com/events/heavy-listening-season-closing"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "17.12.: A_PHAN / ARCHETYPE (ned) / Sanna Lu Una @ Coco Bar, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Coco Bar"
+      },
+      "event_id": "8ef0db0ea290be5b38b6",
+      "guid": "8ef0db0ea290be5b38b6:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-d35bfaaade2d5a6f2428-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/osirismetal/",
+            "name": "OSIRIS"
+          },
+          {
+            "country": null,
+            "link": "https://discopowerboxxx.bandcamp.com/",
+            "name": "DISCOPOWERBOXXX"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/blood_meadow/",
+            "name": "BLOOD MEADOW"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2026-12-18",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "d35bfaaade2d5a6f2428",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "OSIRIS",
+            "url": "https://www.instagram.com/osirismetal/"
+          },
+          {
+            "label": "DISCOPOWERBOXXX",
+            "url": "https://discopowerboxxx.bandcamp.com/"
+          },
+          {
+            "label": "BLOOD MEADOW",
+            "url": "https://www.instagram.com/blood_meadow/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2258681974729173/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "18.12.: OSIRIS / DISCOPOWERBOXXX / BLOOD MEADOW @ Kulturcafé Schlachthaus, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kulturcafé Schlachthaus"
+      },
+      "event_id": "d35bfaaade2d5a6f2428",
+      "guid": "d35bfaaade2d5a6f2428:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-b02b5c8b0ead0baaf0e3-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/grelkaonline/",
+            "name": "GRELKA"
+          },
+          {
+            "country": null,
+            "link": "https://samarecordings.bandcamp.com/album/georg-st-germayer-valley-of-mirrors-samatape020",
+            "name": "Georg Stögermayer"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-19",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "b02b5c8b0ead0baaf0e3",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "GRELKA",
+            "url": "https://www.instagram.com/grelkaonline/"
+          },
+          {
+            "label": "Georg Stögermayer",
+            "url": "https://samarecordings.bandcamp.com/album/georg-st-germayer-valley-of-mirrors-samatape020"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kupfticket.com/events/s-c-h-w-e-b-e-n-19-12-26-celeste"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.12.: GRELKA / Georg Stögermayer @ Celeste, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Celeste"
+      },
+      "event_id": "b02b5c8b0ead0baaf0e3",
+      "guid": "b02b5c8b0ead0baaf0e3:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3cb50674e43cdff98827-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": null,
+            "name": "RUIN RISING"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "DECIUS"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "BENEATH CURSED SANDS"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "FACE THE DOWNFALL"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Feldkirch",
+        "event_date": "2026-12-19",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3cb50674e43cdff98827",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.12.: RUIN RISING / DECIUS / BENEATH CURSED SANDS / FACE THE DOWNFALL @ Graf Hugo, Feldkirch [cancelled.]",
+        "state": "Vorarlberg",
+        "status": "cancelled",
+        "title": null,
+        "venue": "Graf Hugo"
+      },
+      "event_id": "3cb50674e43cdff98827",
+      "guid": "3cb50674e43cdff98827:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-bf1b4cbc26b9eb5c4f9f-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://gyfth.bandcamp.com/",
+            "name": "GYFTH"
+          },
+          {
+            "country": null,
+            "link": "https://traegheit.bandcamp.com/",
+            "name": "TRÄGHEIT"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Innsbruck",
+        "event_date": "2027-01-08",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Crust Punk"
+          ]
+        },
+        "id": "bf1b4cbc26b9eb5c4f9f",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "GYFTH",
+            "url": "https://gyfth.bandcamp.com/"
+          },
+          {
+            "label": "TRÄGHEIT",
+            "url": "https://traegheit.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kupfticket.com/events/gyfthsupport-traegheit"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "08.01.: GYFTH / TRÄGHEIT @ p.m.k., Innsbruck [web]",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "p.m.k."
+      },
+      "event_id": "bf1b4cbc26b9eb5c4f9f",
+      "guid": "bf1b4cbc26b9eb5c4f9f:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e4dc185ca36a188b2e6d-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/InstantKarmaAustria/",
+            "name": "INSTANT KARMA"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/hightransition",
+            "name": "HIGH TRANSITION"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-01-09",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "e4dc185ca36a188b2e6d",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "INSTANT KARMA",
+            "url": "https://www.facebook.com/InstantKarmaAustria/"
+          },
+          {
+            "label": "HIGH TRANSITION",
+            "url": "https://www.facebook.com/hightransition"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kupfticket.com/events/instant-karma-album-release-show"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.01.: INSTANT KARMA / HIGH TRANSITION @ MARK, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "MARK"
+      },
+      "event_id": "e4dc185ca36a188b2e6d",
+      "guid": "e4dc185ca36a188b2e6d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-16dd4bf96dc13277193b-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "ITA",
+            "link": "https://sacrisuonidoom.bandcamp.com/",
+            "name": "SACRI SUONI"
+          },
+          {
+            "country": "ITA",
+            "link": "https://witheredriffs.bandcamp.com/",
+            "name": "WITHERED"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-01-22",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "16dd4bf96dc13277193b",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "SACRI SUONI",
+            "url": "https://sacrisuonidoom.bandcamp.com/"
+          },
+          {
+            "label": "WITHERED",
+            "url": "https://witheredriffs.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1212628971327742/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "22.01.: SACRI SUONI (ita) / WITHERED (ita) @ Kulturcafé Schlachthaus, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kulturcafé Schlachthaus"
+      },
+      "event_id": "16dd4bf96dc13277193b",
+      "guid": "16dd4bf96dc13277193b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-97ee90ce7dbffd47898e-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.instagram.com/christianeroesinger/",
+            "name": "Christiane Rösinger"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "Die REVUE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-28",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "97ee90ce7dbffd47898e",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "Christiane Rösinger",
+            "url": "https://www.instagram.com/christianeroesinger/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.01.: Christiane Rösinger (d) / Die REVUE @ Kaorle OWA, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kaorle OWA"
+      },
+      "event_id": "97ee90ce7dbffd47898e",
+      "guid": "97ee90ce7dbffd47898e:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-794e9d1026607c2d67dd-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://orangegone.bandcamp.com/",
+            "name": "ORANGE GONE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Graz",
+        "event_date": "2027-01-28",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "794e9d1026607c2d67dd",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "ORANGE GONE",
+            "url": "https://orangegone.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4589241277887018"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.01.: ORANGE GONE @ Café Wolf, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Café Wolf"
+      },
+      "event_id": "794e9d1026607c2d67dd",
+      "guid": "794e9d1026607c2d67dd:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-029ed8a9fd8611f9075d-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/ozymandiasrocks/",
+            "name": "OZYMANDIAS"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/profile.php?id=61574987199272",
+            "name": "The SPILL IN DREAMS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Steyr",
+        "event_date": "2027-01-30",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "029ed8a9fd8611f9075d",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "OZYMANDIAS",
+            "url": "https://www.facebook.com/ozymandiasrocks/"
+          },
+          {
+            "label": "The SPILL IN DREAMS",
+            "url": "https://www.facebook.com/profile.php?id=61574987199272"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kupfticket.com/events/ozymandias-the-spill-in-dreams"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.01.: OZYMANDIAS / The SPILL IN DREAMS @ röda, Steyr [web]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "röda"
+      },
+      "event_id": "029ed8a9fd8611f9075d",
+      "guid": "029ed8a9fd8611f9075d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-23f71b5c482795450ed5-1",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "EDITORS"
+            }
+          ],
+          "to": [
+            {
+              "name": "EDITORS"
+            },
+            {
+              "name": "BIG SLEEP"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.facebook.com/editorsmusic",
+            "name": "EDITORS"
+          },
+          {
+            "country": "IRL",
+            "link": "https://bigsleepsounds.bandcamp.com/",
+            "name": "BIG SLEEP"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-08",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "23f71b5c482795450ed5",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "EDITORS",
+            "url": "https://www.facebook.com/editorsmusic"
+          },
+          {
+            "label": "BIG SLEEP",
+            "url": "https://bigsleepsounds.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1232290378983450/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "08.02.: EDITORS (uk) / BIG SLEEP (irl) @ Gasometer, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Gasometer"
+      },
+      "event_id": "23f71b5c482795450ed5",
+      "guid": "23f71b5c482795450ed5:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-f138644d6151f87cff1b-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "FRA",
+            "link": "https://pilori.bandcamp.com/",
+            "name": "PILORI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Linz",
+        "event_date": "2027-02-09",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "f138644d6151f87cff1b",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "PILORI",
+            "url": "https://pilori.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1442409587615530"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.02.: PILORI (fra) @ Secret Location, Linz [fb]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Secret Location"
+      },
+      "event_id": "f138644d6151f87cff1b",
+      "guid": "f138644d6151f87cff1b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-8bd277ee6504dbb460f7-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.instagram.com/shutdownnyhc/",
+            "name": "SHUTDOWN"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/livelifehc/",
+            "name": "LIVE LIFE"
+          },
+          {
+            "country": null,
+            "link": "https://makeachange.bandcamp.com/",
+            "name": "MAKE A CHANGE"
+          },
+          {
+            "country": null,
+            "link": "https://ratkinggone.bandcamp.com/",
+            "name": "RAT KING GONE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-14",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "8bd277ee6504dbb460f7",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "SHUTDOWN",
+            "url": "https://www.instagram.com/shutdownnyhc/"
+          },
+          {
+            "label": "LIVE LIFE",
+            "url": "https://www.instagram.com/livelifehc/"
+          },
+          {
+            "label": "MAKE A CHANGE",
+            "url": "https://makeachange.bandcamp.com/"
+          },
+          {
+            "label": "RAT KING GONE",
+            "url": "https://ratkinggone.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.02.: SHUTDOWN (usa) / LIVE LIFE / MAKE A CHANGE / RAT KING GONE @ Venster, Wien [16:00!] [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "8bd277ee6504dbb460f7",
+      "guid": "8bd277ee6504dbb460f7:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-be2c7e1f258581166277-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://drittewahl.de/",
+            "name": "DRITTE WAHL"
+          },
+          {
+            "country": "D",
+            "link": "https://www.facebook.com/rawsideofficial/",
+            "name": "RAWSIDE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Feldkirch",
+        "event_date": "2027-02-19",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "be2c7e1f258581166277",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "DRITTE WAHL",
+            "url": "https://drittewahl.de/"
+          },
+          {
+            "label": "RAWSIDE",
+            "url": "https://www.facebook.com/rawsideofficial/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1389518366346407"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.02.: DRITTE WAHL (d) / RAWSIDE (d) @ Altes Hallenbad, Feldkirch [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Altes Hallenbad"
+      },
+      "event_id": "be2c7e1f258581166277",
+      "guid": "be2c7e1f258581166277:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-2c1b3ce063dcaa850cc1-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/myuglyclementine/",
+            "name": "MY UGLY CLEMENTINE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-03-05",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "2c1b3ce063dcaa850cc1",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "MY UGLY CLEMENTINE",
+            "url": "https://www.facebook.com/myuglyclementine/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/744369005438408/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.03.: MY UGLY CLEMENTINE @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "2c1b3ce063dcaa850cc1",
+      "guid": "2c1b3ce063dcaa850cc1:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-f5333915c3200cb7146e-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "ITA",
+            "link": "https://tombal.bandcamp.com/",
+            "name": "TOMBAL"
+          },
+          {
+            "country": "ITA",
+            "link": "https://exequiaesacro.bandcamp.com/",
+            "name": "EXEQUIAE SACRO"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-03-06",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "f5333915c3200cb7146e",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "TOMBAL",
+            "url": "https://tombal.bandcamp.com/"
+          },
+          {
+            "label": "EXEQUIAE SACRO",
+            "url": "https://exequiaesacro.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1636521030670115/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "06.03.: TOMBAL (ita) / EXEQUIAE SACRO (ita) @ Kulturcafé Schlachthaus, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kulturcafé Schlachthaus"
+      },
+      "event_id": "f5333915c3200cb7146e",
+      "guid": "f5333915c3200cb7146e:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-c95280cf2bd1488a8ad4-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/ellende.official",
+            "name": "ELLENDE"
+          },
+          {
+            "country": "DEN",
+            "link": "https://sunkendenmark.bandcamp.com/",
+            "name": "SUNKEN"
+          },
+          {
+            "country": "ITA",
+            "link": "https://duir.bandcamp.com/",
+            "name": "DUIR"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-03-21",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "c95280cf2bd1488a8ad4",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "ELLENDE",
+            "url": "https://www.facebook.com/ellende.official"
+          },
+          {
+            "label": "SUNKEN",
+            "url": "https://sunkendenmark.bandcamp.com/"
+          },
+          {
+            "label": "DUIR",
+            "url": "https://duir.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4622276574765862/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "21.03.: ELLENDE / SUNKEN (den) / DUIR (ita) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "c95280cf2bd1488a8ad4",
+      "guid": "c95280cf2bd1488a8ad4:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-315e4a9e884ba3b69a6a-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://blacksabbitch.bandcamp.com/",
+            "name": "BLACK SABBITCH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-04-14",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Doom Metal",
+            "Stoner Metal"
+          ]
+        },
+        "id": "315e4a9e884ba3b69a6a",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "BLACK SABBITCH",
+            "url": "https://blacksabbitch.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2021436621781125/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.04.: BLACK SABBITCH (usa) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "315e4a9e884ba3b69a6a",
+      "guid": "315e4a9e884ba3b69a6a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-0f612618f6ef4a3d52d8-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/pleasemadame",
+            "name": "PLEASE MADAME"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-04-23",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "0f612618f6ef4a3d52d8",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "PLEASE MADAME",
+            "url": "https://www.facebook.com/pleasemadame"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/29459114837108508/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "23.04.: PLEASE MADAME @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "0f612618f6ef4a3d52d8",
+      "guid": "0f612618f6ef4a3d52d8:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-c34b41fbd600e95eb652-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://vulvarine.band/",
+            "name": "VULVARINE"
+          },
+          {
+            "country": "DEN",
+            "link": "https://junkyarddrive.bandcamp.com/music",
+            "name": "JUNKYARD DRIVE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-05-15",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "c34b41fbd600e95eb652",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "VULVARINE",
+            "url": "https://vulvarine.band/"
+          },
+          {
+            "label": "JUNKYARD DRIVE",
+            "url": "https://junkyarddrive.bandcamp.com/music"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1881310419565837/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.05.: VULVARINE / JUNKYARD DRIVE (den) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "c34b41fbd600e95eb652",
+      "guid": "c34b41fbd600e95eb652:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-651cafbf5b1ddd6a111b-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CZE",
+            "link": "https://epicardiectomy.bandcamp.com/",
+            "name": "EPICARDIECTOMY"
+          },
+          {
+            "country": "THA",
+            "link": "https://ecchymosis.bandcamp.com/",
+            "name": "ECCHYMOSIS"
+          },
+          {
+            "country": "USA",
+            "link": "https://virologist.bandcamp.com/music",
+            "name": "VIROLOGIST"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-05-16",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal"
+          ]
+        },
+        "id": "651cafbf5b1ddd6a111b",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "EPICARDIECTOMY",
+            "url": "https://epicardiectomy.bandcamp.com/"
+          },
+          {
+            "label": "ECCHYMOSIS",
+            "url": "https://ecchymosis.bandcamp.com/"
+          },
+          {
+            "label": "VIROLOGIST",
+            "url": "https://virologist.bandcamp.com/music"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1081974948196353"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "16.05.: EPICARDIECTOMY (cze) / ECCHYMOSIS (tha) / VIROLOGIST (usa) u.a. @ Viper Room, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Viper Room"
+      },
+      "event_id": "651cafbf5b1ddd6a111b",
+      "guid": "651cafbf5b1ddd6a111b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-071f38400cb95867d89d-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://jethrotull.com/",
+            "name": "JETHRO TULL"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Bregenz",
+        "event_date": "2027-05-17",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Rock",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "071f38400cb95867d89d",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "JETHRO TULL",
+            "url": "https://jethrotull.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1090536429704820/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "17.05.: JETHRO TULL (uk) @ Festspielhaus, Bregenz [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Festspielhaus"
+      },
+      "event_id": "071f38400cb95867d89d",
+      "guid": "071f38400cb95867d89d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-c50f8977dac2242ab58c-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://vulvarine.band/",
+            "name": "VULVARINE"
+          },
+          {
+            "country": "DEN",
+            "link": "https://junkyarddrive.bandcamp.com/music",
+            "name": "JUNKYARD DRIVE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-05-22",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "c50f8977dac2242ab58c",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "VULVARINE",
+            "url": "https://vulvarine.band/"
+          },
+          {
+            "label": "JUNKYARD DRIVE",
+            "url": "https://junkyarddrive.bandcamp.com/music"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4505277176388446/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "22.05.: VULVARINE / JUNKYARD DRIVE (den) @ Flex, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Flex"
+      },
+      "event_id": "c50f8977dac2242ab58c",
+      "guid": "c50f8977dac2242ab58c:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-0367a4c4b04f885bf495-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.kreator-terrorzone.de/",
+            "name": "KREATOR"
+          },
+          {
+            "country": "USA",
+            "link": "https://gwar.net/",
+            "name": "GWAR"
+          },
+          {
+            "country": "UK",
+            "link": "https://www.hellripper.com/",
+            "name": "HELLRIPPER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-06-10",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "0367a4c4b04f885bf495",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "KREATOR",
+            "url": "https://www.kreator-terrorzone.de/"
+          },
+          {
+            "label": "GWAR",
+            "url": "https://gwar.net/"
+          },
+          {
+            "label": "HELLRIPPER",
+            "url": "https://www.hellripper.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2047540979271155/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "10.06.: KREATOR (d) / GWAR (usa) / HELLRIPPER (uk) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "0367a4c4b04f885bf495",
+      "guid": "0367a4c4b04f885bf495:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-cdde2b5c56e01ee8c286-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/BEARTOOTHband/",
+            "name": "BEARTOOTH"
+          },
+          {
+            "country": "UK",
+            "link": "https://www.holdingabsence.com/",
+            "name": "HOLDING ABSENCE"
+          },
+          {
+            "country": "FRA",
+            "link": "https://www.facebook.com/NovelistsFR/",
+            "name": "NOVELISTS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-06-15",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Metalcore"
+          ]
+        },
+        "id": "cdde2b5c56e01ee8c286",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "BEARTOOTH",
+            "url": "https://www.facebook.com/BEARTOOTHband/"
+          },
+          {
+            "label": "HOLDING ABSENCE",
+            "url": "https://www.holdingabsence.com/"
+          },
+          {
+            "label": "NOVELISTS",
+            "url": "https://www.facebook.com/NovelistsFR/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2252897032275143/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.06.: BEARTOOTH (usa) / HOLDING ABSENCE (uk) / NOVELISTS (fra) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "cdde2b5c56e01ee8c286",
+      "guid": "cdde2b5c56e01ee8c286:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-573ae118a959c1e6890f-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "http://www.cannibalcorpse.net/",
+            "name": "CANNIBAL CORPSE"
+          },
+          {
+            "country": "USA",
+            "link": "https://deicideofficial.com/",
+            "name": "DEICIDE"
+          },
+          {
+            "country": "CAN",
+            "link": "https://www.kataklysm.ca/",
+            "name": "KATAKLYSM"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-09-29",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "573ae118a959c1e6890f",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "CANNIBAL CORPSE",
+            "url": "http://www.cannibalcorpse.net/"
+          },
+          {
+            "label": "DEICIDE",
+            "url": "https://deicideofficial.com/"
+          },
+          {
+            "label": "KATAKLYSM",
+            "url": "https://www.kataklysm.ca/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1371519094998588/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "29.09.: CANNIBAL CORPSE (usa) / DEICIDE (usa) / KATAKLYSM (can) @ Gasometer, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Gasometer"
+      },
+      "event_id": "573ae118a959c1e6890f",
+      "guid": "573ae118a959c1e6890f:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-6813a1c7fe41f1d52f5c-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.facebook.com/tankardofficial/",
+            "name": "TANKARD"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/hjewytzjepr/",
+            "name": "HJEWY TZJEPR"
+          },
+          {
+            "country": null,
+            "link": "http://www.mortician.at/",
+            "name": "MORTICIAN"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Feldkirch",
+        "event_date": "2027-11-06",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "6813a1c7fe41f1d52f5c",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "TANKARD",
+            "url": "https://www.facebook.com/tankardofficial/"
+          },
+          {
+            "label": "HJEWY TZJEPR",
+            "url": "https://www.instagram.com/hjewytzjepr/"
+          },
+          {
+            "label": "MORTICIAN",
+            "url": "http://www.mortician.at/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1745176363746607/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "06.11.: TANKARD (d) / HJEWY TZJEPR / MORTICIAN @ Altes Hallenbad, Feldkirch [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Altes Hallenbad"
+      },
+      "event_id": "6813a1c7fe41f1d52f5c",
+      "guid": "6813a1c7fe41f1d52f5c:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-39276c7f4e7adf5c292a-1",
+      "changes": {},
+      "detected_at": "2026-12-12T16:55:20.711833+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "ITA",
+            "link": "https://www.losfastidios.net/",
+            "name": "LOS FASTIDIOS"
+          },
+          {
+            "country": "ITA",
+            "link": "https://www.thetroublemakers.it/",
+            "name": "The TROUBLEMAKERS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-12T16:55:20.711833+00:00",
+        "city": "Wien",
+        "event_date": "2027-12-03",
+        "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Street Punk"
+          ]
+        },
+        "id": "39276c7f4e7adf5c292a",
+        "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+        "links": [
+          {
+            "label": "LOS FASTIDIOS",
+            "url": "https://www.losfastidios.net/"
+          },
+          {
+            "label": "The TROUBLEMAKERS",
+            "url": "https://www.thetroublemakers.it/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1099650933126718/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.12.: LOS FASTIDIOS (ita) / The TROUBLEMAKERS (ita) @ Arena (kl. Halle), Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (kl. Halle)"
+      },
+      "event_id": "39276c7f4e7adf5c292a",
+      "guid": "39276c7f4e7adf5c292a:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-f06676ce517fb34053a6-2",
       "changes": {

@@ -5,8 +5,22 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:12:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:55:20 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: EMBRACE THE FIRE, FACEPEELER, ADVOCEM – Telfs</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-82c8760c1d583b50266a-1</link>
+      <guid isPermaLink="false">82c8760c1d583b50266a:1</guid>
+      <pubDate>Sat, 12 Dec 2026 16:55:20 +0000</pubDate>
+      <description>2026-12-12 · Kulturweberei,  Telfs · Tirol</description>
+    </item>
+    <item>
+      <title>Neu: GYFTH, TRÄGHEIT – Innsbruck</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bf1b4cbc26b9eb5c4f9f-1</link>
+      <guid isPermaLink="false">bf1b4cbc26b9eb5c4f9f:1</guid>
+      <pubDate>Sat, 12 Dec 2026 16:55:20 +0000</pubDate>
+      <description>2027-01-08 · p.m.k.,  Innsbruck · Tirol</description>
+    </item>
     <item>
       <title>Neu: BAITS – Lienz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ff69d3f2fca3334dbaeb-1</link>

@@ -5,8 +5,22 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:12:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:55:20 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-salzburg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: MISOPHONIAC, SHITZKRIEG – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5a3a760b7ae6b4644335-1</link>
+      <guid isPermaLink="false">5a3a760b7ae6b4644335:1</guid>
+      <pubDate>Sat, 12 Dec 2026 16:55:20 +0000</pubDate>
+      <description>2026-12-12 · SUB,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: INSTANT KARMA, HIGH TRANSITION – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e4dc185ca36a188b2e6d-1</link>
+      <guid isPermaLink="false">e4dc185ca36a188b2e6d:1</guid>
+      <pubDate>Sat, 12 Dec 2026 16:55:20 +0000</pubDate>
+      <description>2027-01-09 · MARK,  Salzburg · Salzburg</description>
+    </item>
     <item>
       <title>Neu: WITHIN DESTRUCTION – Salzburg</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-edb8b856da7dd66bf4ad-1</link>

@@ -3,371 +3,6 @@
     "active": true,
     "artists": [
       {
-        "country": null,
-        "link": "https://www.badidamusic.com/",
-        "name": "BAD IDA"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Wien",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Unklassifiziert",
-      "source": "unclassified",
-      "subgenres": []
-    },
-    "id": "38af9bb3894ea2224fef",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "BAD IDA",
-        "url": "https://www.badidamusic.com/"
-      },
-      {
-        "label": "[web]",
-        "url": "https://www.kultursommer.wien/"
-      }
-    ],
-    "postal_code": "1150",
-    "revision": 0,
-    "source_text": "13.08.: BAD IDA @ Reithofferpark, 1150 Wien [web]",
-    "state": "Wien",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Reithofferpark"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": "D",
-        "link": "https://baustelle3000.bandcamp.com/",
-        "name": "BAUSTELLE"
-      },
-      {
-        "country": null,
-        "link": "https://sinnthese.bandcamp.com/",
-        "name": "SINNTHESE"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Wien",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Alternative/Indie",
-      "source": "lastfm",
-      "subgenres": []
-    },
-    "id": "68a58decfca0c9a5d7f9",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "BAUSTELLE",
-        "url": "https://baustelle3000.bandcamp.com/"
-      },
-      {
-        "label": "SINNTHESE",
-        "url": "https://sinnthese.bandcamp.com/"
-      },
-      {
-        "label": "[web]",
-        "url": "https://kollektiv-kaorle.at/de/events/baustelle"
-      }
-    ],
-    "postal_code": null,
-    "revision": 0,
-    "source_text": "13.08.: BAUSTELLE (d) / SINNTHESE @ Kaorle OWA, Wien [web]",
-    "state": "Wien",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Kaorle OWA"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": "USA",
-        "link": "https://www.facebook.com/InternalBleeding/",
-        "name": "INTERNAL BLEEDING"
-      },
-      {
-        "country": null,
-        "link": "https://www.facebook.com/streettotheocean/",
-        "name": "STREET TO THE OCEAN"
-      }
-    ],
-    "baseline": true,
-    "changed_at": "2026-08-13T04:21:24.874455+00:00",
-    "city": "Wien",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Metal",
-      "source": "lastfm",
-      "subgenres": [
-        "Death Metal"
-      ]
-    },
-    "id": "143fce6718d34bcd2126",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "INTERNAL BLEEDING",
-        "url": "https://www.facebook.com/InternalBleeding/"
-      },
-      {
-        "label": "STREET TO THE OCEAN",
-        "url": "https://www.facebook.com/streettotheocean/"
-      },
-      {
-        "label": "[fb]",
-        "url": "https://www.facebook.com/events/953171477735617"
-      }
-    ],
-    "postal_code": null,
-    "revision": 1,
-    "source_text": "13.08.: INTERNAL BLEEDING (usa) / STREET TO THE OCEAN u.a. @ Weberknecht, Wien [EXT. DISMEMBERMENT cancelled.] [fb]",
-    "state": "Wien",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Weberknecht"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": null,
-        "link": "https://www.lucamalina.com/",
-        "name": "Luca Malina"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Wien",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Sonstiges",
-      "source": "lastfm",
-      "subgenres": []
-    },
-    "id": "cca18078d8f330224998",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "Luca Malina",
-        "url": "https://www.lucamalina.com/"
-      },
-      {
-        "label": "[web]",
-        "url": "https://www.kultursommer.wien/"
-      }
-    ],
-    "postal_code": "1160",
-    "revision": 0,
-    "source_text": "13.08.: Luca Malina @ Kongreßpark, 1160 Wien [web]",
-    "state": "Wien",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Kongreßpark"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": "FRA",
-        "link": "https://pales-band.bandcamp.com/",
-        "name": "PALES"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Wien",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Goth/Post-Punk",
-      "source": "lastfm",
-      "subgenres": [
-        "Post-Punk"
-      ]
-    },
-    "id": "662d3a8660dcf169cce0",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "PALES",
-        "url": "https://pales-band.bandcamp.com/"
-      },
-      {
-        "label": "[web]",
-        "url": "https://www.b72.at/program/10402/Pales_FR"
-      }
-    ],
-    "postal_code": null,
-    "revision": 0,
-    "source_text": "13.08.: PALES (fra) @ B72, Wien [web]",
-    "state": "Wien",
-    "status": "scheduled",
-    "title": null,
-    "venue": "B72"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": "USA",
-        "link": "https://www.facebook.com/vendedofficial/",
-        "name": "VENDED"
-      },
-      {
-        "country": null,
-        "link": "https://www.facebook.com/trenchermetal",
-        "name": "TRENCHER"
-      },
-      {
-        "country": null,
-        "link": "https://discopowerboxxx.bandcamp.com/",
-        "name": "DISCOPOWERBOXXX"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Feldkirch",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Metal",
-      "source": "lastfm",
-      "subgenres": [
-        "Metalcore"
-      ]
-    },
-    "id": "74496facc7ed0c3ca29b",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "VENDED",
-        "url": "https://www.facebook.com/vendedofficial/"
-      },
-      {
-        "label": "TRENCHER",
-        "url": "https://www.facebook.com/trenchermetal"
-      },
-      {
-        "label": "DISCOPOWERBOXXX",
-        "url": "https://discopowerboxxx.bandcamp.com/"
-      },
-      {
-        "label": "[web]",
-        "url": "https://www.poolbar.at/programm/of-mice-men"
-      }
-    ],
-    "postal_code": null,
-    "revision": 0,
-    "source_text": "13.08.: VENDED (usa) / TRENCHER / DISCOPOWERBOXXX @ Altes Hallenbad, Feldkirch [OF MICE & MEN cancelled.] [web]",
-    "state": "Vorarlberg",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Altes Hallenbad"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": "USA",
-        "link": "https://www.facebook.com/vioofficialpage/",
-        "name": "VIO-LENCE"
-      },
-      {
-        "country": "USA",
-        "link": "https://www.instagram.com/official_cutthroatla/",
-        "name": "CUTTHROAT"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Salzburg",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Metal",
-      "source": "lastfm",
-      "subgenres": [
-        "Thrash Metal"
-      ]
-    },
-    "id": "f75caf3917a8f5771f4d",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "VIO-LENCE",
-        "url": "https://www.facebook.com/vioofficialpage/"
-      },
-      {
-        "label": "CUTTHROAT",
-        "url": "https://www.instagram.com/official_cutthroatla/"
-      },
-      {
-        "label": "[fb]",
-        "url": "https://www.facebook.com/events/2124682018265068/"
-      }
-    ],
-    "postal_code": null,
-    "revision": 0,
-    "source_text": "13.08.: VIO-LENCE (usa) / CUTTHROAT (usa) @ Rockhouse Bar, Salzburg [fb]",
-    "state": "Salzburg",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Rockhouse Bar"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
-        "country": "AUS",
-        "link": "https://wolfmother.com/",
-        "name": "WOLFMOTHER"
-      }
-    ],
-    "baseline": true,
-    "changed_at": null,
-    "city": "Innsbruck",
-    "event_date": "2026-08-13",
-    "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
-    "genre": {
-      "family": "Rock",
-      "source": "lastfm",
-      "subgenres": []
-    },
-    "id": "9975e6054e705f70f06d",
-    "last_seen_at": "2026-08-13T04:21:24.874455+00:00",
-    "links": [
-      {
-        "label": "WOLFMOTHER",
-        "url": "https://wolfmother.com/"
-      },
-      {
-        "label": "[fb]",
-        "url": "https://www.facebook.com/events/2088741661887512/"
-      }
-    ],
-    "postal_code": null,
-    "revision": 0,
-    "source_text": "13.08.: WOLFMOTHER (aus) @ Music Hall, Innsbruck [fb]",
-    "state": "Tirol",
-    "status": "scheduled",
-    "title": null,
-    "venue": "Music Hall"
-  },
-  {
-    "active": true,
-    "artists": [
-      {
         "country": "UK",
         "link": "https://babyshambles.net/",
         "name": "BABYSHAMBLES"
@@ -60852,7 +60487,7 @@
       ]
     },
     "id": "78174be9f1439a627a5a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ATHIRIA",
@@ -60911,7 +60546,7 @@
       ]
     },
     "id": "e454a5693a9f726299e7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CHRONIC HATE",
@@ -60963,7 +60598,7 @@
       "subgenres": []
     },
     "id": "938833aeefe3191eeed3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CRUSH",
@@ -60991,6 +60626,63 @@
     "artists": [
       {
         "country": null,
+        "link": "https://www.facebook.com/EmbraceTheFireOfficial/",
+        "name": "EMBRACE THE FIRE"
+      },
+      {
+        "country": null,
+        "link": "https://www.instagram.com/facepeelerofficial/",
+        "name": "FACEPEELER"
+      },
+      {
+        "country": null,
+        "link": "https://advocem.bandcamp.com/",
+        "name": "ADVOCEM"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Telfs",
+    "event_date": "2026-12-12",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "82c8760c1d583b50266a",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "EMBRACE THE FIRE",
+        "url": "https://www.facebook.com/EmbraceTheFireOfficial/"
+      },
+      {
+        "label": "FACEPEELER",
+        "url": "https://www.instagram.com/facepeelerofficial/"
+      },
+      {
+        "label": "ADVOCEM",
+        "url": "https://advocem.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1008003035063572/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "12.12.: EMBRACE THE FIRE / FACEPEELER / ADVOCEM @ Kulturweberei, Telfs [fb]",
+    "state": "Tirol",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Kulturweberei"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
         "link": "https://www.kreisky.net/",
         "name": "KREISKY"
       }
@@ -61006,7 +60698,7 @@
       "subgenres": []
     },
     "id": "d931bf87ede3b4e5c284",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KREISKY",
@@ -61056,7 +60748,7 @@
       "subgenres": []
     },
     "id": "22d0d5f8de8f2cacb603",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "METAK",
@@ -61113,7 +60805,7 @@
       "subgenres": []
     },
     "id": "c1fd44b4bcd81ab2b0e7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MILDE SORTE",
@@ -61140,24 +60832,61 @@
     "active": true,
     "artists": [
       {
+        "country": null,
+        "link": "https://misophoniac.bandcamp.com/",
+        "name": "MISOPHONIAC"
+      },
+      {
+        "country": null,
+        "link": null,
+        "name": "SHITZKRIEG"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Salzburg",
+    "event_date": "2026-12-12",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Punk",
+      "source": "lastfm",
+      "subgenres": [
+        "Crust Punk"
+      ]
+    },
+    "id": "5a3a760b7ae6b4644335",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "MISOPHONIAC",
+        "url": "https://misophoniac.bandcamp.com/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "12.12.: MISOPHONIAC / SHITZKRIEG @ SUB, Salzburg",
+    "state": "Salzburg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "SUB"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
         "country": "D",
         "link": "https://nickelcrack.bandcamp.com/",
         "name": "NICKELCRACK"
       },
       {
-        "country": null,
-        "link": "https://harshresponse.bandcamp.com/",
-        "name": "HARSH RESPONSE"
-      },
-      {
-        "country": "D",
-        "link": "https://lhumanoise.bandcamp.com/",
-        "name": "LHUMA"
-      },
-      {
         "country": "CZE",
         "link": "https://stragedistato.bandcamp.com/",
         "name": "STRAGE DI STATO"
+      },
+      {
+        "country": "D",
+        "link": "https://degenernation.bandcamp.com/",
+        "name": "DEGENERNATION"
       },
       {
         "country": null,
@@ -61166,7 +60895,7 @@
       }
     ],
     "baseline": false,
-    "changed_at": "2026-11-09T09:48:52.481003+00:00",
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
     "city": "Wien",
     "event_date": "2026-12-12",
     "first_seen_at": "2026-09-24T07:36:55.483465+00:00",
@@ -61178,23 +60907,19 @@
       ]
     },
     "id": "e8a72d8e20ca421e82b0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NICKELCRACK",
         "url": "https://nickelcrack.bandcamp.com/"
       },
       {
-        "label": "HARSH RESPONSE",
-        "url": "https://harshresponse.bandcamp.com/"
-      },
-      {
-        "label": "LHUMA",
-        "url": "https://lhumanoise.bandcamp.com/"
-      },
-      {
         "label": "STRAGE DI STATO",
         "url": "https://stragedistato.bandcamp.com/"
+      },
+      {
+        "label": "DEGENERNATION",
+        "url": "https://degenernation.bandcamp.com/"
       },
       {
         "label": "STÄB",
@@ -61202,8 +60927,8 @@
       }
     ],
     "postal_code": null,
-    "revision": 3,
-    "source_text": "12.12.: A Punk Market feat. NICKELCRACK (d) / HARSH RESPONSE / LHUMA (d) / STRAGE DI STATO (cze) / STÄB u.a. @ SchloR, Wien",
+    "revision": 4,
+    "source_text": "12.12.: A Punk Market feat. NICKELCRACK (d) / STRAGE DI STATO (cze) / DEGENERNATION (d) / STÄB u.a. @ SchloR, Wien",
     "state": "Wien",
     "status": "scheduled",
     "title": "A Punk Market",
@@ -61229,7 +60954,7 @@
       "subgenres": []
     },
     "id": "ede37108a2da9008859c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NINAMARIE",
@@ -61278,7 +61003,7 @@
       "subgenres": []
     },
     "id": "6f4011e05db1915cb67d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PÁNICO",
@@ -61335,7 +61060,7 @@
       "subgenres": []
     },
     "id": "5230a2e616153ac2a616",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SELF DECEPTION",
@@ -61387,7 +61112,7 @@
       "subgenres": []
     },
     "id": "1dc10cc6fcec0c4c04cf",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Surfer Joe",
@@ -61442,7 +61167,7 @@
       ]
     },
     "id": "f06676ce517fb34053a6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SVNTARER",
@@ -61490,7 +61215,7 @@
       "subgenres": []
     },
     "id": "2183add210030a734285",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The Incredible STAGGERS",
@@ -61507,11 +61232,50 @@
     ],
     "postal_code": null,
     "revision": 2,
-    "source_text": "12.12.: The Incredible STAGGERS / SURFAHOLICS @ Chelsea, Wien [fb]",
+    "source_text": "12.12.: The Incredible STAGGERS / SURFAHOLICS @ Chelsea, Wien [sold out!] [fb]",
     "state": "Wien",
     "status": "scheduled",
     "title": null,
     "venue": "Chelsea"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "UK",
+        "link": "https://www.tigerlillies.com/",
+        "name": "The TIGER LILLIES"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2026-12-12",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Sonstiges",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "c6349062d7641c05dc8a",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "The TIGER LILLIES",
+        "url": "https://www.tigerlillies.com/"
+      },
+      {
+        "label": "[web]",
+        "url": "https://porgy.at/events/13223/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "12.12.: The TIGER LILLIES (uk) @ Porgy & Bess, Wien [web]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Porgy & Bess"
   },
   {
     "active": true,
@@ -61535,7 +61299,7 @@
       ]
     },
     "id": "ec65bf14fc07065c8a36",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TOUGANĪ",
@@ -61570,7 +61334,7 @@
       "subgenres": []
     },
     "id": "da78ff869e5e1d866cff",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Voodoo Jürgens",
@@ -61621,7 +61385,7 @@
       ]
     },
     "id": "78aa7a00bbf61def0a7e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [],
     "postal_code": null,
     "revision": 2,
@@ -61651,7 +61415,7 @@
       "subgenres": []
     },
     "id": "a2e33503804b5f87ea08",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Die ÄNDERUNG",
@@ -61698,7 +61462,7 @@
       ]
     },
     "id": "b058ff4a38bc23276ed1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FRUST",
@@ -61726,13 +61490,13 @@
         "name": "OUT OF PHASE"
       },
       {
-        "country": "D",
-        "link": "https://lhumanoise.bandcamp.com/",
-        "name": "LHUMA"
+        "country": null,
+        "link": "https://stickymoloch161.bandcamp.com/",
+        "name": "STICKY MOLOCH"
       }
     ],
     "baseline": false,
-    "changed_at": "2026-10-14T07:39:35.163385+00:00",
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
     "city": "Linz",
     "event_date": "2026-12-13",
     "first_seen_at": "2026-10-14T07:39:35.163385+00:00",
@@ -61742,15 +61506,15 @@
       "subgenres": []
     },
     "id": "8223207396dcdf52a0dc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OUT OF PHASE",
         "url": "https://outofphase.bandcamp.com/"
       },
       {
-        "label": "LHUMA",
-        "url": "https://lhumanoise.bandcamp.com/"
+        "label": "STICKY MOLOCH",
+        "url": "https://stickymoloch161.bandcamp.com/"
       },
       {
         "label": "[fb]",
@@ -61758,12 +61522,51 @@
       }
     ],
     "postal_code": null,
-    "revision": 1,
-    "source_text": "13.12.: OUT OF PHASE (d) / LHUMA (d) @ Secret Location, Linz [fb]",
+    "revision": 2,
+    "source_text": "13.12.: OUT OF PHASE (d) / STICKY MOLOCH @ Secret Location, Linz [16:00!] [fb]",
     "state": "Oberösterreich",
     "status": "scheduled",
     "title": null,
     "venue": "Secret Location"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "UK",
+        "link": "https://www.tigerlillies.com/",
+        "name": "The TIGER LILLIES"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2026-12-13",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Sonstiges",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "38661ad77e53246408bd",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "The TIGER LILLIES",
+        "url": "https://www.tigerlillies.com/"
+      },
+      {
+        "label": "[web]",
+        "url": "https://porgy.at/events/13224/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "13.12.: The TIGER LILLIES (uk) @ Porgy & Bess, Wien [20:30] [web]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Porgy & Bess"
   },
   {
     "active": true,
@@ -61787,7 +61590,7 @@
       ]
     },
     "id": "fdd5342ecfc452b8cfd7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PURPLE",
@@ -61831,7 +61634,7 @@
       "subgenres": []
     },
     "id": "ad074eead522573bfc11",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KADAVAR",
@@ -61881,7 +61684,7 @@
       ]
     },
     "id": "12691cc6a9d87a0ff694",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The TUBS",
@@ -61931,7 +61734,7 @@
       ]
     },
     "id": "af023f3ae45e77f47958",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BALANS",
@@ -61974,7 +61777,7 @@
       "subgenres": []
     },
     "id": "0dc89a2980979de77616",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FAREWELL DEAR GHOST",
@@ -62018,7 +61821,7 @@
       "subgenres": []
     },
     "id": "a4a10f63b4e22c9de1c3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KADAVAR",
@@ -62061,7 +61864,7 @@
       "subgenres": []
     },
     "id": "466227f876fe8c8394a5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Lukas Lauermann",
@@ -62100,7 +61903,7 @@
       "subgenres": []
     },
     "id": "027b97814db6e75e8fe8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mambo Kurt",
@@ -62139,7 +61942,7 @@
       "subgenres": []
     },
     "id": "ef2a0cb4331f97639ff3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MAUSTETYTÖT",
@@ -62178,7 +61981,7 @@
       "subgenres": []
     },
     "id": "d482dd5d784959774116",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mira Lu Kovacs",
@@ -62221,7 +62024,7 @@
       "subgenres": []
     },
     "id": "fb97de764195391103b2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The BASE",
@@ -62244,6 +62047,63 @@
     "active": true,
     "artists": [
       {
+        "country": null,
+        "link": "https://soundcloud.com/aljhonphan",
+        "name": "A_PHAN"
+      },
+      {
+        "country": "NED",
+        "link": "https://archetype1994.bandcamp.com/",
+        "name": "ARCHETYPE"
+      },
+      {
+        "country": null,
+        "link": "https://sannaluuna.bandcamp.com/",
+        "name": "Sanna Lu Una"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2026-12-17",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "8ef0db0ea290be5b38b6",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "A_PHAN",
+        "url": "https://soundcloud.com/aljhonphan"
+      },
+      {
+        "label": "ARCHETYPE",
+        "url": "https://archetype1994.bandcamp.com/"
+      },
+      {
+        "label": "Sanna Lu Una",
+        "url": "https://sannaluuna.bandcamp.com/"
+      },
+      {
+        "label": "[web]",
+        "url": "https://kupfticket.com/events/heavy-listening-season-closing"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "17.12.: A_PHAN / ARCHETYPE (ned) / Sanna Lu Una @ Coco Bar, Wien [web]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Coco Bar"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
         "country": "D",
         "link": "https://mambokurt.de/",
         "name": "Mambo Kurt"
@@ -62260,7 +62120,7 @@
       "subgenres": []
     },
     "id": "89a5adea7d669f0dd285",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mambo Kurt",
@@ -62301,7 +62161,7 @@
       ]
     },
     "id": "027da6b0f591d62ba8fc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NEGATIVE FRAME",
@@ -62341,7 +62201,7 @@
       "subgenres": []
     },
     "id": "602c9011c38dc0269ac9",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OPIUM MASALA",
@@ -62389,7 +62249,7 @@
       "subgenres": []
     },
     "id": "ba0ef7317c2967211e16",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ACIDIC JUICE",
@@ -62442,7 +62302,7 @@
       "subgenres": []
     },
     "id": "9b1819cde20f73715200",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AGE OF STRANGE CULTS",
@@ -62499,7 +62359,7 @@
       ]
     },
     "id": "0b88cf8e72c03e35e59b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AUSZAAT",
@@ -62567,7 +62427,7 @@
       ]
     },
     "id": "f9e5465793bbec83b19d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BEZWERING",
@@ -62630,7 +62490,7 @@
       ]
     },
     "id": "a74e0383cb91ef8fa1ab",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CIOS",
@@ -62673,7 +62533,7 @@
       "subgenres": []
     },
     "id": "79b254a7fb3b93f0ec7e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "COUSINES LIKE SHIT",
@@ -62730,7 +62590,7 @@
       ]
     },
     "id": "6150c5bcbfc79387cdaa",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DISHARMONIC ORCHESTRA",
@@ -62786,7 +62646,7 @@
       "subgenres": []
     },
     "id": "4de27a55730ea94b2c17",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GRAND HOTEL SCHILLING",
@@ -62839,7 +62699,7 @@
       "subgenres": []
     },
     "id": "7790a420f8e019878e04",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "INSOLAZE",
@@ -62896,7 +62756,7 @@
       "subgenres": []
     },
     "id": "f6f3bb4854c4c25795d5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "IRON SNAG JOE",
@@ -62949,7 +62809,7 @@
       "subgenres": []
     },
     "id": "1cb71f68b159c2aea518",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KRUST HUNY",
@@ -62992,7 +62852,7 @@
       "subgenres": []
     },
     "id": "9de7959b7edb3c26e246",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mambo Kurt",
@@ -63048,7 +62908,7 @@
       ]
     },
     "id": "1e14dbd229c23708ac52",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NEGATIVE FRAME",
@@ -63084,6 +62944,63 @@
     "artists": [
       {
         "country": null,
+        "link": "https://www.instagram.com/osirismetal/",
+        "name": "OSIRIS"
+      },
+      {
+        "country": null,
+        "link": "https://discopowerboxxx.bandcamp.com/",
+        "name": "DISCOPOWERBOXXX"
+      },
+      {
+        "country": null,
+        "link": "https://www.instagram.com/blood_meadow/",
+        "name": "BLOOD MEADOW"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2026-12-18",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "d35bfaaade2d5a6f2428",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "OSIRIS",
+        "url": "https://www.instagram.com/osirismetal/"
+      },
+      {
+        "label": "DISCOPOWERBOXXX",
+        "url": "https://discopowerboxxx.bandcamp.com/"
+      },
+      {
+        "label": "BLOOD MEADOW",
+        "url": "https://www.instagram.com/blood_meadow/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/2258681974729173/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "18.12.: OSIRIS / DISCOPOWERBOXXX / BLOOD MEADOW @ Kulturcafé Schlachthaus, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Kulturcafé Schlachthaus"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
         "link": "https://www.facebook.com/PalmBeachDrive/",
         "name": "PALM BEACH DRIVE"
       },
@@ -63104,7 +63021,7 @@
       "subgenres": []
     },
     "id": "5f095afc127291e576cb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PALM BEACH DRIVE",
@@ -63158,7 +63075,7 @@
       "subgenres": []
     },
     "id": "c0ced4f676fa55553115",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SOULPRISON",
@@ -63219,7 +63136,7 @@
       "subgenres": []
     },
     "id": "46d0132cb8efd5205ce6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WOKE",
@@ -63276,7 +63193,7 @@
       "subgenres": []
     },
     "id": "9b22f4fa5ba44c1b7608",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ZxUxA",
@@ -63333,7 +63250,7 @@
       ]
     },
     "id": "d2583a0fb27682c75bfc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AEONS OF ASHES",
@@ -63394,7 +63311,7 @@
       "subgenres": []
     },
     "id": "9a05ed16d7af61227bbd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BIPOLAR PENGUINS",
@@ -63511,7 +63428,7 @@
       "subgenres": []
     },
     "id": "b218e0d033e801270b5a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DORA FLOB",
@@ -63556,7 +63473,7 @@
       ]
     },
     "id": "c375003de017e00d7159",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GLAZED CURTAINS",
@@ -63570,6 +63487,54 @@
     "status": "scheduled",
     "title": null,
     "venue": "Chelsea"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://www.instagram.com/grelkaonline/",
+        "name": "GRELKA"
+      },
+      {
+        "country": null,
+        "link": "https://samarecordings.bandcamp.com/album/georg-st-germayer-valley-of-mirrors-samatape020",
+        "name": "Georg Stögermayer"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2026-12-19",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "b02b5c8b0ead0baaf0e3",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "GRELKA",
+        "url": "https://www.instagram.com/grelkaonline/"
+      },
+      {
+        "label": "Georg Stögermayer",
+        "url": "https://samarecordings.bandcamp.com/album/georg-st-germayer-valley-of-mirrors-samatape020"
+      },
+      {
+        "label": "[web]",
+        "url": "https://kupfticket.com/events/s-c-h-w-e-b-e-n-19-12-26-celeste"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "19.12.: GRELKA / Georg Stögermayer @ Celeste, Wien [web]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Celeste"
   },
   {
     "active": true,
@@ -63601,7 +63566,7 @@
       "subgenres": []
     },
     "id": "5f8f18443f10a4742aa6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "IRON SNAG JOE",
@@ -63648,7 +63613,7 @@
       "subgenres": []
     },
     "id": "0ce09ee26f8bf86be3e4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mira Lu Kovacs",
@@ -63696,7 +63661,7 @@
       "subgenres": []
     },
     "id": "c103e8da43ca0962a7da",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PHAL:ANGST",
@@ -63714,6 +63679,51 @@
     "status": "scheduled",
     "title": null,
     "venue": "Arena-Beisl"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": null,
+        "name": "RUIN RISING"
+      },
+      {
+        "country": null,
+        "link": null,
+        "name": "DECIUS"
+      },
+      {
+        "country": null,
+        "link": null,
+        "name": "BENEATH CURSED SANDS"
+      },
+      {
+        "country": null,
+        "link": null,
+        "name": "FACE THE DOWNFALL"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Feldkirch",
+    "event_date": "2026-12-19",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "3cb50674e43cdff98827",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "19.12.: RUIN RISING / DECIUS / BENEATH CURSED SANDS / FACE THE DOWNFALL @ Graf Hugo, Feldkirch [cancelled.]",
+    "state": "Vorarlberg",
+    "status": "cancelled",
+    "title": null,
+    "venue": "Graf Hugo"
   },
   {
     "active": true,
@@ -63757,7 +63767,7 @@
       ]
     },
     "id": "2b7080391d5016888792",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPIRITUAL LAW",
@@ -63822,7 +63832,7 @@
       "subgenres": []
     },
     "id": "ca8af817e30938b1babc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "YBsole",
@@ -63869,7 +63879,7 @@
       "subgenres": []
     },
     "id": "c41842c1fb1ed34a6029",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Lukas Lauermann",
@@ -63908,7 +63918,7 @@
       "subgenres": []
     },
     "id": "2e73b0dbd9e578732c35",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "POPSCH",
@@ -63948,7 +63958,7 @@
       "subgenres": []
     },
     "id": "a24567ecaf84c7e75c19",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BIPOLAR PENGUINS",
@@ -63996,7 +64006,7 @@
       "subgenres": []
     },
     "id": "e29a789107c106d9ecdb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BLOODSUCKING ZOMBIES FROM OUTER SPACE",
@@ -64059,7 +64069,7 @@
       "subgenres": []
     },
     "id": "703248491780430983e7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KALLIOTA",
@@ -64112,7 +64122,7 @@
       ]
     },
     "id": "8e052b87e55af8dde203",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TA GA DA",
@@ -64157,7 +64167,7 @@
       "subgenres": []
     },
     "id": "38c3526a2ddee5183e8e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The ROYAL HANGMEN",
@@ -64166,11 +64176,15 @@
       {
         "label": "LORD DIABOLIK",
         "url": "https://lorddiabolik.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1267382725585247"
       }
     ],
     "postal_code": null,
     "revision": 1,
-    "source_text": "26.12.: The ROYAL HANGMEN (ch) / LORD DIABOLIK (fra) / BOSS BRAIN TWISTERS u.a. @ Between, Bregenz",
+    "source_text": "26.12.: The ROYAL HANGMEN (ch) / LORD DIABOLIK (fra) / BOSS BRAIN TWISTERS u.a. @ Between, Bregenz [fb]",
     "state": "Vorarlberg",
     "status": "scheduled",
     "title": null,
@@ -64206,7 +64220,7 @@
       "subgenres": []
     },
     "id": "7dd8b39cec8dc7cae1bd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BULL NAKANO",
@@ -64257,7 +64271,7 @@
       ]
     },
     "id": "a6233b35f9974f4eeafb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Schirenc plays PUNGENT STENCH",
@@ -64317,7 +64331,7 @@
       ]
     },
     "id": "3578ce63d858938e745b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WELTENASCHE",
@@ -64376,7 +64390,7 @@
       ]
     },
     "id": "cd207bc8639906a840e9",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Schirenc plays PUNGENT STENCH",
@@ -64424,7 +64438,7 @@
       "subgenres": []
     },
     "id": "f778472cc95adf4cdccf",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GUYOÐ",
@@ -64485,7 +64499,7 @@
       ]
     },
     "id": "27c565ac0182053a429a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NEKRODEUS",
@@ -64538,7 +64552,7 @@
       "subgenres": []
     },
     "id": "6505992e14a42f0c945e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HEROES'N GHOSTS",
@@ -64591,7 +64605,7 @@
       "subgenres": []
     },
     "id": "2c08f479766ddab5d8dc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "INCRIMINATE",
@@ -64634,7 +64648,7 @@
       "subgenres": []
     },
     "id": "2e51402372d9f2aa0eab",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EUROTEURO",
@@ -64652,6 +64666,56 @@
     "status": "scheduled",
     "title": null,
     "venue": "ARGEkultur"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://gyfth.bandcamp.com/",
+        "name": "GYFTH"
+      },
+      {
+        "country": null,
+        "link": "https://traegheit.bandcamp.com/",
+        "name": "TRÄGHEIT"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Innsbruck",
+    "event_date": "2027-01-08",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Punk",
+      "source": "lastfm",
+      "subgenres": [
+        "Crust Punk"
+      ]
+    },
+    "id": "bf1b4cbc26b9eb5c4f9f",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "GYFTH",
+        "url": "https://gyfth.bandcamp.com/"
+      },
+      {
+        "label": "TRÄGHEIT",
+        "url": "https://traegheit.bandcamp.com/"
+      },
+      {
+        "label": "[web]",
+        "url": "https://kupfticket.com/events/gyfthsupport-traegheit"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "08.01.: GYFTH / TRÄGHEIT @ p.m.k., Innsbruck [web]",
+    "state": "Tirol",
+    "status": "scheduled",
+    "title": null,
+    "venue": "p.m.k."
   },
   {
     "active": true,
@@ -64685,7 +64749,7 @@
       ]
     },
     "id": "806eda9fb9a4085ea7fe",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "STYRIAN BOOTBOYS",
@@ -64732,7 +64796,7 @@
       "subgenres": []
     },
     "id": "08f495ba4cf88517d4e5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "UH! BATMAN",
@@ -64777,7 +64841,7 @@
       "subgenres": []
     },
     "id": "fc6439cf7057855b7215",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BL!MEY",
@@ -64822,7 +64886,7 @@
       ]
     },
     "id": "4575c6f3cfe2167027e3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GYFTH",
@@ -64836,6 +64900,54 @@
     "status": "scheduled",
     "title": null,
     "venue": "Antiquariat Chybulski"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://www.facebook.com/InstantKarmaAustria/",
+        "name": "INSTANT KARMA"
+      },
+      {
+        "country": null,
+        "link": "https://www.facebook.com/hightransition",
+        "name": "HIGH TRANSITION"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Salzburg",
+    "event_date": "2027-01-09",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "e4dc185ca36a188b2e6d",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "INSTANT KARMA",
+        "url": "https://www.facebook.com/InstantKarmaAustria/"
+      },
+      {
+        "label": "HIGH TRANSITION",
+        "url": "https://www.facebook.com/hightransition"
+      },
+      {
+        "label": "[web]",
+        "url": "https://kupfticket.com/events/instant-karma-album-release-show"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "09.01.: INSTANT KARMA / HIGH TRANSITION @ MARK, Salzburg [web]",
+    "state": "Salzburg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "MARK"
   },
   {
     "active": true,
@@ -64867,7 +64979,7 @@
       "subgenres": []
     },
     "id": "e451e74de95dab7fc0ca",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MARIGOLD",
@@ -64917,7 +65029,7 @@
       ]
     },
     "id": "107d9d0bceec1f35354b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FIGHT FROM WITHIN",
@@ -64967,7 +65079,7 @@
       ]
     },
     "id": "0ceb99187b557e78c2b5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FIGHT FROM WITHIN",
@@ -65015,7 +65127,7 @@
       "subgenres": []
     },
     "id": "25973a41984035e0f601",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Kristof Hahn",
@@ -65056,7 +65168,7 @@
       ]
     },
     "id": "04248742e08aa14b2a3a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LIKE ELEPHANTS",
@@ -65095,7 +65207,7 @@
       "subgenres": []
     },
     "id": "b9d0a340140ec4916658",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Lukas Lauermann",
@@ -65139,7 +65251,7 @@
       "subgenres": []
     },
     "id": "94ee313e6528743afd7e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Moritz Molnar & The NECESSARY EVIL",
@@ -65194,7 +65306,7 @@
       ]
     },
     "id": "18bcd102497dfb3d6a8f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SIX-SCORE",
@@ -65237,7 +65349,7 @@
       "subgenres": []
     },
     "id": "1d708a796102f9b56474",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Anda Morts",
@@ -65281,7 +65393,7 @@
       "subgenres": []
     },
     "id": "4f06100ed386538a7628",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BUSTER SHUFFLE",
@@ -65336,7 +65448,7 @@
       ]
     },
     "id": "323689db0282e9770a4d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NO HALF MEASURES",
@@ -65383,7 +65495,7 @@
       "subgenres": []
     },
     "id": "b26496d748f6420aed85",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRANSMISSION",
@@ -65432,7 +65544,7 @@
       "subgenres": []
     },
     "id": "86ebbeb1d540845b6a2b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TEETH OUT",
@@ -65471,7 +65583,7 @@
       "subgenres": []
     },
     "id": "4e6ec19333a8c83c4ac8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VELVET TWO STRIPES",
@@ -65526,7 +65638,7 @@
       "subgenres": []
     },
     "id": "3b3be4f3f74fe404af60",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HENGE",
@@ -65591,7 +65703,7 @@
       "subgenres": []
     },
     "id": "03dfeb31fb0932ae04a7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HEROES'N GHOSTS",
@@ -65622,18 +65734,66 @@
     "active": true,
     "artists": [
       {
-        "country": null,
-        "link": "https://oh-fi.bandcamp.com/",
-        "name": "OH-FI"
+        "country": "ITA",
+        "link": "https://sacrisuonidoom.bandcamp.com/",
+        "name": "SACRI SUONI"
       },
+      {
+        "country": "ITA",
+        "link": "https://witheredriffs.bandcamp.com/",
+        "name": "WITHERED"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-01-22",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "16dd4bf96dc13277193b",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "SACRI SUONI",
+        "url": "https://sacrisuonidoom.bandcamp.com/"
+      },
+      {
+        "label": "WITHERED",
+        "url": "https://witheredriffs.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1212628971327742/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "22.01.: SACRI SUONI (ita) / WITHERED (ita) @ Kulturcafé Schlachthaus, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Kulturcafé Schlachthaus"
+  },
+  {
+    "active": true,
+    "artists": [
       {
         "country": null,
         "link": "https://www.facebook.com/profile.php?id=100063490013740",
         "name": "SPARKWOOD AND 21"
+      },
+      {
+        "country": null,
+        "link": "https://oh-fi.bandcamp.com/",
+        "name": "OH-FI"
       }
     ],
     "baseline": false,
-    "changed_at": "2026-10-24T07:18:17.087401+00:00",
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
     "city": "Wien",
     "event_date": "2027-01-22",
     "first_seen_at": "2026-10-24T07:18:17.087401+00:00",
@@ -65643,20 +65803,24 @@
       "subgenres": []
     },
     "id": "3a20f6ae8d6fafa23d7a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
+      {
+        "label": "SPARKWOOD AND 21",
+        "url": "https://www.facebook.com/profile.php?id=100063490013740"
+      },
       {
         "label": "OH-FI",
         "url": "https://oh-fi.bandcamp.com/"
       },
       {
-        "label": "SPARKWOOD AND 21",
-        "url": "https://www.facebook.com/profile.php?id=100063490013740"
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/2114450085874255/"
       }
     ],
     "postal_code": null,
-    "revision": 1,
-    "source_text": "22.01.: OH-FI / SPARKWOOD AND 21 @ Arena-Beisl, Wien",
+    "revision": 2,
+    "source_text": "22.01.: SPARKWOOD AND 21 / OH-FI @ Arena-Beisl, Wien [fb]",
     "state": "Wien",
     "status": "scheduled",
     "title": null,
@@ -65692,7 +65856,7 @@
       "subgenres": []
     },
     "id": "9e9251c8073fc2b5dbdd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TEXTA",
@@ -65735,7 +65899,7 @@
       "subgenres": []
     },
     "id": "22df66f7bbb2ddfd5c35",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VELVET TWO STRIPES",
@@ -65789,7 +65953,7 @@
       "subgenres": []
     },
     "id": "f2697c7094969afa5570",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "7 SIOUX",
@@ -65852,7 +66016,7 @@
       ]
     },
     "id": "6a4f6799446371c706f9",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DEFOCUS",
@@ -65900,7 +66064,7 @@
       "subgenres": []
     },
     "id": "0a32b6bf19fa9b29ac47",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "H.P. ZINKER",
@@ -65943,7 +66107,7 @@
       "subgenres": []
     },
     "id": "20c61a3412e3e286854a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HENGE",
@@ -65993,7 +66157,7 @@
       "subgenres": []
     },
     "id": "01a3f3883caf60bf0093",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PREDICTION",
@@ -66059,7 +66223,7 @@
       "subgenres": []
     },
     "id": "c37f31e929ce3901eeb2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The BLACK WIZARDS",
@@ -66117,7 +66281,7 @@
       ]
     },
     "id": "2afebdd2805085550e59",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRISTE",
@@ -66165,7 +66329,7 @@
       "subgenres": []
     },
     "id": "da32c6ffa5f2ac84cc59",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VELVET TWO STRIPES",
@@ -66208,7 +66372,7 @@
       "subgenres": []
     },
     "id": "1e99786435c43e88eb5b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WISHBONE ASH",
@@ -66254,7 +66418,7 @@
       ]
     },
     "id": "690205f02d1ee893a767",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "IMMINENCE",
@@ -66309,7 +66473,7 @@
       ]
     },
     "id": "a31ed5654d7062d4a921",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CATCH YOUR BREATH",
@@ -66356,7 +66520,7 @@
       "subgenres": []
     },
     "id": "e08bde5cf26114326b9f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NOTHING BUT THIEVES",
@@ -66412,7 +66576,7 @@
       ]
     },
     "id": "f860d3aca8f40fdfe78f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CASTIEL",
@@ -66481,7 +66645,7 @@
       ]
     },
     "id": "8d50a393d5fa7080294f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "INGESTED",
@@ -66537,7 +66701,7 @@
       "subgenres": []
     },
     "id": "631b413c24552fc24365",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TAKIDA",
@@ -66585,7 +66749,7 @@
       "subgenres": []
     },
     "id": "77c861065326307a08dc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Dave Hause & The MERMAID",
@@ -66650,7 +66814,7 @@
       ]
     },
     "id": "3411efa0f21909f86a18",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OBSCURA",
@@ -66710,7 +66874,7 @@
       "subgenres": []
     },
     "id": "f7f3f707ce5ed3ecae73",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Peter & The TEST TUBE BABIES",
@@ -66766,7 +66930,7 @@
       ]
     },
     "id": "5e4c45c2ba1362f50f32",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AMORPHIS",
@@ -66818,7 +66982,7 @@
       "subgenres": []
     },
     "id": "bc75ac03f683262ab0a5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BACON PIGLETS",
@@ -66836,6 +67000,46 @@
     "status": "scheduled",
     "title": null,
     "venue": "Chelsea"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "D",
+        "link": "https://www.instagram.com/christianeroesinger/",
+        "name": "Christiane Rösinger"
+      },
+      {
+        "country": null,
+        "link": null,
+        "name": "Die REVUE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2027-01-28",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Sonstiges",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "97ee90ce7dbffd47898e",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "Christiane Rösinger",
+        "url": "https://www.instagram.com/christianeroesinger/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "28.01.: Christiane Rösinger (d) / Die REVUE @ Kaorle OWA, Wien",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Kaorle OWA"
   },
   {
     "active": true,
@@ -66879,7 +67083,7 @@
       ]
     },
     "id": "fa05a988869d0bd6cf51",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OBSCURA",
@@ -66919,6 +67123,45 @@
     "artists": [
       {
         "country": null,
+        "link": "https://orangegone.bandcamp.com/",
+        "name": "ORANGE GONE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Graz",
+    "event_date": "2027-01-28",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "794e9d1026607c2d67dd",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "ORANGE GONE",
+        "url": "https://orangegone.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/4589241277887018"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "28.01.: ORANGE GONE @ Café Wolf, Graz [fb]",
+    "state": "Steiermark",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Café Wolf"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
         "link": "https://www.facebook.com/ozymandiasrocks/",
         "name": "OZYMANDIAS"
       },
@@ -66939,7 +67182,7 @@
       "subgenres": []
     },
     "id": "d2d3bebae93dcc076c15",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OZYMANDIAS",
@@ -66999,7 +67242,7 @@
       ]
     },
     "id": "9ca273e82d1df8411381",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CASTIEL",
@@ -67050,7 +67293,7 @@
       "subgenres": []
     },
     "id": "a7ca1170218a39df10ab",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DELINQUENT HABITS",
@@ -67099,7 +67342,7 @@
       "subgenres": []
     },
     "id": "3c7ade876fe8b7ba1df4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GLUT",
@@ -67142,7 +67385,7 @@
       "subgenres": []
     },
     "id": "3881df5801430d44cda0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LOW LIFE RICH KIDS",
@@ -67185,7 +67428,7 @@
       ]
     },
     "id": "e09a6e2c20140c67d94f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The BLACK DAHLIA MURDER",
@@ -67224,7 +67467,7 @@
       "subgenres": []
     },
     "id": "cee83fa15464071ded6a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SPILL IN DREAMS",
@@ -67282,7 +67525,7 @@
       ]
     },
     "id": "ed864da7595dbc1e3750",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ABBIE FALLS",
@@ -67345,7 +67588,7 @@
       ]
     },
     "id": "d770eccefc15f3f7b13c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AFRAID OF DESTINY",
@@ -67394,7 +67637,7 @@
       ]
     },
     "id": "148a23c44e609ecc18c8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BELT",
@@ -67451,7 +67694,7 @@
       ]
     },
     "id": "89b126663eff36a82266",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "COMEBACK KID",
@@ -67507,7 +67750,7 @@
       "subgenres": []
     },
     "id": "5b461739a0af1052826e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DAMAGE RECALL",
@@ -67546,7 +67789,7 @@
       "subgenres": []
     },
     "id": "cf9243c77d3e3fc6549f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DELINQUENT HABITS",
@@ -67590,7 +67833,7 @@
       "subgenres": []
     },
     "id": "1b4a2cbb3d877d43995b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MARMOTO",
@@ -67612,6 +67855,54 @@
     "status": "scheduled",
     "title": "Voodoo Hop",
     "venue": "B72"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://www.facebook.com/ozymandiasrocks/",
+        "name": "OZYMANDIAS"
+      },
+      {
+        "country": null,
+        "link": "https://www.facebook.com/profile.php?id=61574987199272",
+        "name": "The SPILL IN DREAMS"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Steyr",
+    "event_date": "2027-01-30",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Sonstiges",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "029ed8a9fd8611f9075d",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "OZYMANDIAS",
+        "url": "https://www.facebook.com/ozymandiasrocks/"
+      },
+      {
+        "label": "The SPILL IN DREAMS",
+        "url": "https://www.facebook.com/profile.php?id=61574987199272"
+      },
+      {
+        "label": "[web]",
+        "url": "https://kupfticket.com/events/ozymandias-the-spill-in-dreams"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "30.01.: OZYMANDIAS / The SPILL IN DREAMS @ röda, Steyr [web]",
+    "state": "Oberösterreich",
+    "status": "scheduled",
+    "title": null,
+    "venue": "röda"
   },
   {
     "active": true,
@@ -67643,7 +67934,7 @@
       "subgenres": []
     },
     "id": "3fdb6963306f9462c1fa",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PTR LZRS",
@@ -67694,7 +67985,7 @@
       ]
     },
     "id": "26802f06e535a081a884",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The BLACK DAHLIA MURDER",
@@ -67733,7 +68024,7 @@
       "subgenres": []
     },
     "id": "e3b9b7d3d11afef5bc83",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mary Ocher",
@@ -67782,7 +68073,7 @@
       "subgenres": []
     },
     "id": "ef0fc770f78649a12701",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPANISH LOVE SONGS",
@@ -67839,7 +68130,7 @@
       "subgenres": []
     },
     "id": "aa821cfc13f16eac0b2a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HONEY TRIGGER",
@@ -67892,7 +68183,7 @@
       "subgenres": []
     },
     "id": "91af588f0328b673453c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FAKE NAMES",
@@ -67939,7 +68230,7 @@
       "subgenres": []
     },
     "id": "fdd56cad8a17143ddc53",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GET WELL SOON",
@@ -67980,7 +68271,7 @@
       ]
     },
     "id": "4d6dffce632c216ac8b0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GILLA BAND",
@@ -68028,7 +68319,7 @@
       "subgenres": []
     },
     "id": "bb3e335969e8dae256ab",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HORSE LORDS",
@@ -68067,7 +68358,7 @@
       "subgenres": []
     },
     "id": "71ac0123b265e2d3a3ab",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BITE TO BREAK",
@@ -68102,7 +68393,7 @@
       "subgenres": []
     },
     "id": "df3d0c70c6cc9b1e0359",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KYTES",
@@ -68164,7 +68455,7 @@
       ]
     },
     "id": "bf221605560946148255",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NAPALM DEATH",
@@ -68219,7 +68510,7 @@
       "subgenres": []
     },
     "id": "04871fa22ebe88b2e57e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The INTERSPHERE",
@@ -68268,7 +68559,7 @@
       "subgenres": []
     },
     "id": "8261ad1890063dabd46e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "COMASTATIC",
@@ -68315,7 +68606,7 @@
       "subgenres": []
     },
     "id": "0f758678acc4c923962c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ELEKTRO GUZZI",
@@ -68359,7 +68650,7 @@
       "subgenres": []
     },
     "id": "680c274224955b8e1c6e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "H.P. ZINKER",
@@ -68402,7 +68693,7 @@
       "subgenres": []
     },
     "id": "3b94110a5245295ac6c0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HACKEDEPICCIOTTO",
@@ -68443,7 +68734,7 @@
       ]
     },
     "id": "a32388cb3412d505cadb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HOLY MOTORS",
@@ -68482,7 +68773,7 @@
       "subgenres": []
     },
     "id": "20762d4558d4dc2f27f6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KYTES",
@@ -68528,7 +68819,7 @@
       ]
     },
     "id": "47b667e34176ea4a171e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TALCO",
@@ -68571,7 +68862,7 @@
       "subgenres": []
     },
     "id": "c551c49bf4807240c9c6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DAS TROJANISCHE PFERD",
@@ -68606,7 +68897,7 @@
       "subgenres": []
     },
     "id": "050ae632fa430440f645",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HACKEDEPICCIOTTO",
@@ -68645,7 +68936,7 @@
       "subgenres": []
     },
     "id": "a69b2b896df4c16d78c7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HORSE LORDS",
@@ -68671,10 +68962,15 @@
         "country": "UK",
         "link": "https://www.facebook.com/editorsmusic",
         "name": "EDITORS"
+      },
+      {
+        "country": "IRL",
+        "link": "https://bigsleepsounds.bandcamp.com/",
+        "name": "BIG SLEEP"
       }
     ],
     "baseline": true,
-    "changed_at": null,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
     "city": "Wien",
     "event_date": "2027-02-08",
     "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
@@ -68684,11 +68980,15 @@
       "subgenres": []
     },
     "id": "23f71b5c482795450ed5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EDITORS",
         "url": "https://www.facebook.com/editorsmusic"
+      },
+      {
+        "label": "BIG SLEEP",
+        "url": "https://bigsleepsounds.bandcamp.com/"
       },
       {
         "label": "[fb]",
@@ -68696,8 +68996,8 @@
       }
     ],
     "postal_code": null,
-    "revision": 0,
-    "source_text": "08.02.: EDITORS (uk) @ Gasometer, Wien [fb]",
+    "revision": 1,
+    "source_text": "08.02.: EDITORS (uk) / BIG SLEEP (irl) @ Gasometer, Wien [fb]",
     "state": "Wien",
     "status": "scheduled",
     "title": null,
@@ -68723,7 +69023,7 @@
       "subgenres": []
     },
     "id": "28fc1284df6c79304e85",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Hannah Glavor",
@@ -68772,7 +69072,7 @@
       "subgenres": []
     },
     "id": "32b64b8c721728711992",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PILORI",
@@ -68798,6 +69098,45 @@
     "status": "scheduled",
     "title": null,
     "venue": "Venster"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "FRA",
+        "link": "https://pilori.bandcamp.com/",
+        "name": "PILORI"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Linz",
+    "event_date": "2027-02-09",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "f138644d6151f87cff1b",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "PILORI",
+        "url": "https://pilori.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1442409587615530"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "09.02.: PILORI (fra) @ Secret Location, Linz [fb]",
+    "state": "Oberösterreich",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Secret Location"
   },
   {
     "active": true,
@@ -68836,7 +69175,7 @@
       ]
     },
     "id": "923865d37affad562cae",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BURY TOMORROW",
@@ -68887,7 +69226,7 @@
       "subgenres": []
     },
     "id": "562643e6573bbc726fde",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Dagny",
@@ -68936,7 +69275,7 @@
       "subgenres": []
     },
     "id": "69d7de0b6c21eb48e53f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PAIN OF TRUTH",
@@ -69001,7 +69340,7 @@
       ]
     },
     "id": "cda61baef0d1ecc32a39",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPITE",
@@ -69054,7 +69393,7 @@
       ]
     },
     "id": "f7d99982ef03ecac37ed",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "UGLY",
@@ -69093,7 +69432,7 @@
       "subgenres": []
     },
     "id": "58fcf4ea6bc499aa0f0c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FARVEBLIND",
@@ -69149,7 +69488,7 @@
       ]
     },
     "id": "a0ccc5f0e42077101bf0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KANINE",
@@ -69200,7 +69539,7 @@
       "subgenres": []
     },
     "id": "cd1e8c5653c070e7db60",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MOTHER'S CAKE",
@@ -69239,7 +69578,7 @@
       "subgenres": []
     },
     "id": "7b167f6f0ebd80578a00",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NAKED LUNCH",
@@ -69274,7 +69613,7 @@
       "subgenres": []
     },
     "id": "60fb4a3730d84567a83f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ODYSSEUS",
@@ -69309,7 +69648,7 @@
       "subgenres": []
     },
     "id": "9a06a84cbc0c0f860ac4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -69348,7 +69687,7 @@
       "subgenres": []
     },
     "id": "f153341bfdca609b285e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ALMOST MONDAY",
@@ -69401,7 +69740,7 @@
       ]
     },
     "id": "dcf3674f6d596d9068e3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BLEED FROM WITHIN",
@@ -69460,7 +69799,7 @@
       ]
     },
     "id": "e86890acdf73be6248d6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BULLET FOR MY VALENTINE",
@@ -69517,7 +69856,7 @@
       "subgenres": []
     },
     "id": "ad54a67c76105c38a7b2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DOPE PURPLE",
@@ -69564,7 +69903,7 @@
       "subgenres": []
     },
     "id": "7e0fc11d120ee070bf75",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FARVEBLIND",
@@ -69606,7 +69945,7 @@
       ]
     },
     "id": "8705bde4e81d99358962",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KANINE",
@@ -69649,7 +69988,7 @@
       "subgenres": []
     },
     "id": "ffcf50388080c06ff8fb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NAKED LUNCH",
@@ -69698,7 +70037,7 @@
       "subgenres": []
     },
     "id": "39e8e3cd77883d54c234",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OXO86",
@@ -69745,7 +70084,7 @@
       "subgenres": []
     },
     "id": "4cfbd852a290de4f726a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -69784,7 +70123,7 @@
       "subgenres": []
     },
     "id": "12a2ec0f144050603437",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SADO MASO GUITAR CLUB",
@@ -69832,7 +70171,7 @@
       ]
     },
     "id": "5ad53d0379ff9737e3e5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FIVE FINGER DEATH PUNCH",
@@ -69859,6 +70198,68 @@
     "active": true,
     "artists": [
       {
+        "country": "USA",
+        "link": "https://www.instagram.com/shutdownnyhc/",
+        "name": "SHUTDOWN"
+      },
+      {
+        "country": null,
+        "link": "https://www.instagram.com/livelifehc/",
+        "name": "LIVE LIFE"
+      },
+      {
+        "country": null,
+        "link": "https://makeachange.bandcamp.com/",
+        "name": "MAKE A CHANGE"
+      },
+      {
+        "country": null,
+        "link": "https://ratkinggone.bandcamp.com/",
+        "name": "RAT KING GONE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2027-02-14",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "8bd277ee6504dbb460f7",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "SHUTDOWN",
+        "url": "https://www.instagram.com/shutdownnyhc/"
+      },
+      {
+        "label": "LIVE LIFE",
+        "url": "https://www.instagram.com/livelifehc/"
+      },
+      {
+        "label": "MAKE A CHANGE",
+        "url": "https://makeachange.bandcamp.com/"
+      },
+      {
+        "label": "RAT KING GONE",
+        "url": "https://ratkinggone.bandcamp.com/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "14.02.: SHUTDOWN (usa) / LIVE LIFE / MAKE A CHANGE / RAT KING GONE @ Venster, Wien [16:00!] [fb]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Venster"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
         "country": "NED",
         "link": "https://charlottewessels.bandcamp.com/",
         "name": "Charlotte Wessels"
@@ -69880,7 +70281,7 @@
       "subgenres": []
     },
     "id": "04644951dcb7acb44546",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Charlotte Wessels",
@@ -69923,7 +70324,7 @@
       "subgenres": []
     },
     "id": "32eac686c6122fdaed86",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AMBLE",
@@ -69962,7 +70363,7 @@
       "subgenres": []
     },
     "id": "363187f19ba26ab95051",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FARVEBLIND",
@@ -70014,7 +70415,7 @@
       ]
     },
     "id": "a61d519cc3fe69584d05",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FROZEN SOUL",
@@ -70065,7 +70466,7 @@
       "subgenres": []
     },
     "id": "8a7d3141f5fecbc53892",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LAMBCHOP",
@@ -70109,7 +70510,7 @@
       "subgenres": []
     },
     "id": "75531fdc41248394122b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MAD FOXES",
@@ -70152,7 +70553,7 @@
       "subgenres": []
     },
     "id": "751fd8b52ad45a190af6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPAIN",
@@ -70191,7 +70592,7 @@
       "subgenres": []
     },
     "id": "74efe1f2b2e12e295a99",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The LEGENDARY PINK DOTS",
@@ -70235,7 +70636,7 @@
       "subgenres": []
     },
     "id": "33f265d70ab5f0420bf5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BLIND CHANNEL",
@@ -70286,7 +70687,7 @@
       ]
     },
     "id": "55cb02021a09fcaa7263",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ELDER",
@@ -70337,7 +70738,7 @@
       ]
     },
     "id": "fa4573a2480965a2428d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "JAGANNATHA",
@@ -70399,7 +70800,7 @@
       ]
     },
     "id": "160a274257147c1be988",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WHITECHAPEL",
@@ -70455,7 +70856,7 @@
       "subgenres": []
     },
     "id": "4ad8b9d5f337437e40f4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WOLF",
@@ -70498,7 +70899,7 @@
       "subgenres": []
     },
     "id": "721c29111f24bf7c4780",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HENGE",
@@ -70535,7 +70936,7 @@
       ]
     },
     "id": "6ca047ac60fec99e0df6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LAIBACH",
@@ -70574,7 +70975,7 @@
       "subgenres": []
     },
     "id": "d0fe6b3fb253520f3208",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NIGHT TEACHER",
@@ -70613,7 +71014,7 @@
       "subgenres": []
     },
     "id": "5f9cb4141e283719fc56",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -70653,7 +71054,7 @@
       "subgenres": []
     },
     "id": "c887fedc89eb7503263d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Reino Glutberg",
@@ -70714,7 +71115,7 @@
       ]
     },
     "id": "af1481c87f979fd368b1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SIGNS OF THE SWARM",
@@ -70765,7 +71166,7 @@
       "subgenres": []
     },
     "id": "40e1b9fa4f2149110f14",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SILOS",
@@ -70800,7 +71201,7 @@
       "subgenres": []
     },
     "id": "339c40a26e3adab205be",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DIRTY HONEY",
@@ -70824,6 +71225,54 @@
     "artists": [
       {
         "country": "D",
+        "link": "https://drittewahl.de/",
+        "name": "DRITTE WAHL"
+      },
+      {
+        "country": "D",
+        "link": "https://www.facebook.com/rawsideofficial/",
+        "name": "RAWSIDE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Feldkirch",
+    "event_date": "2027-02-19",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "be2c7e1f258581166277",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "DRITTE WAHL",
+        "url": "https://drittewahl.de/"
+      },
+      {
+        "label": "RAWSIDE",
+        "url": "https://www.facebook.com/rawsideofficial/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1389518366346407"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "19.02.: DRITTE WAHL (d) / RAWSIDE (d) @ Altes Hallenbad, Feldkirch [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Altes Hallenbad"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "D",
         "link": "https://keshavara.bandcamp.com/",
         "name": "KESHVARA"
       }
@@ -70839,7 +71288,7 @@
       "subgenres": []
     },
     "id": "c6a6d5f56eede63796e0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KESHVARA",
@@ -70878,7 +71327,7 @@
       "subgenres": []
     },
     "id": "1b843d5075f82e924040",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -70922,7 +71371,7 @@
       "subgenres": []
     },
     "id": "bd56e40b989d277a035b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SILOS",
@@ -70965,7 +71414,7 @@
       "subgenres": []
     },
     "id": "235656bf61057a78da0f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The TALLEST MAN ON EARTH",
@@ -71009,7 +71458,7 @@
       "subgenres": []
     },
     "id": "eaece1b4a009298dc32b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Adam Green",
@@ -71064,7 +71513,7 @@
       ]
     },
     "id": "3399266d0475bb0b63b0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BUZZ KULL",
@@ -71115,7 +71564,7 @@
       ]
     },
     "id": "a63c2443e6214372cda6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CH'AHOM",
@@ -71158,7 +71607,7 @@
       "subgenres": []
     },
     "id": "eacf84ef9585bc9f4d28",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DANA",
@@ -71207,7 +71656,7 @@
       "subgenres": []
     },
     "id": "1c72b839ad0b4a666422",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HARMS",
@@ -71261,7 +71710,7 @@
       ]
     },
     "id": "793c5356794b53351b4d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NACHTKINDER",
@@ -71300,7 +71749,7 @@
       "subgenres": []
     },
     "id": "fb91a255b816d6a1848c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -71344,7 +71793,7 @@
       "subgenres": []
     },
     "id": "cb141fba690087165db2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The HEADLINES",
@@ -71395,7 +71844,7 @@
       ]
     },
     "id": "02ee2e86fdb45397eb94",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CH'AHOM",
@@ -71440,7 +71889,7 @@
       ]
     },
     "id": "51e4506c8744d422997c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DREAM STATE",
@@ -71475,7 +71924,7 @@
       "subgenres": []
     },
     "id": "383eef8d1147d60a0cf9",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LOS BITCHOS",
@@ -71545,7 +71994,7 @@
       "subgenres": []
     },
     "id": "43f98487ed8c39507438",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Sies",
@@ -71586,7 +72035,7 @@
       ]
     },
     "id": "0f8e74816da46a86841a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "СОЮЗ (SOYUZ)",
@@ -71635,7 +72084,7 @@
       "subgenres": []
     },
     "id": "6ffc6b94f4bb792a388e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BÄRCHEN UND DIE MILCHBUBIS",
@@ -71689,7 +72138,7 @@
       ]
     },
     "id": "b7c2659d3055d8d933d8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LOST SOCIETY",
@@ -71737,7 +72186,7 @@
       "subgenres": []
     },
     "id": "ccf401c17ecc116c9c88",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TX2",
@@ -71780,7 +72229,7 @@
       "subgenres": []
     },
     "id": "53bacaa50ae088626ffa",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BABY OF THE BUNCH",
@@ -71827,7 +72276,7 @@
       ]
     },
     "id": "cafc6e8a342470126e6f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DRACONIAN",
@@ -71879,7 +72328,7 @@
       "subgenres": []
     },
     "id": "3be147d55de37e4525ed",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DRAMATIST",
@@ -71920,7 +72369,7 @@
       ]
     },
     "id": "d92afa29a3370c104d9e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FISCHER-Z",
@@ -71964,7 +72413,7 @@
       "subgenres": []
     },
     "id": "e8716e3aed4ae343c8f5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KILLED BY YOUTH",
@@ -72019,7 +72468,7 @@
       ]
     },
     "id": "051748bd5765b419c035",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MELROSE AVENUE",
@@ -72066,7 +72515,7 @@
       "subgenres": []
     },
     "id": "e7dc92a4b97b816ae0a6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -72117,7 +72566,7 @@
       ]
     },
     "id": "f37ec215e47a68e34b05",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SÓLSTAFIR",
@@ -72166,7 +72615,7 @@
       ]
     },
     "id": "3859c1021bf173b33fa6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The HIRSCH EFFEKT",
@@ -72212,7 +72661,7 @@
       ]
     },
     "id": "f51b9df40bcb01bff48d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRAITRS",
@@ -72255,7 +72704,7 @@
       "subgenres": []
     },
     "id": "74763c9fb53c9a1b818b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Die ÄNDERUNG",
@@ -72296,7 +72745,7 @@
       ]
     },
     "id": "ef3de2a79616ad15cfda",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FISCHER-Z",
@@ -72345,7 +72794,7 @@
       "subgenres": []
     },
     "id": "2f40b369e65912d44659",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HANGOVER IN MINSK",
@@ -72392,7 +72841,7 @@
       "subgenres": []
     },
     "id": "2073fc7e41a49128d7d9",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -72438,7 +72887,7 @@
       ]
     },
     "id": "edcd4833e0c11101ca26",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRAITRS",
@@ -72493,7 +72942,7 @@
       ]
     },
     "id": "ffc831b3a0ecdb5b8a4f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "UNCLE ACID AND THE DEADBEATS",
@@ -72542,7 +72991,7 @@
       ]
     },
     "id": "fdbb805df4151bb3ce15",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FISCHER-Z",
@@ -72591,7 +73040,7 @@
       "subgenres": []
     },
     "id": "a3bd8898eb134c7d162b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FURIOSA",
@@ -72647,7 +73096,7 @@
       ]
     },
     "id": "1f39c1d070a8cdfe79e1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "INDECENT BEHAVIOR",
@@ -72694,7 +73143,7 @@
       "subgenres": []
     },
     "id": "21109d566cdb604ab116",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LAGWAGON",
@@ -72733,7 +73182,7 @@
       "subgenres": []
     },
     "id": "06aa05c334b5f8442853",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Paul Plut",
@@ -72775,7 +73224,7 @@
       ]
     },
     "id": "ab2e9010799009bbd011",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SUICIDE COMMANDO",
@@ -72823,7 +73272,7 @@
       "subgenres": []
     },
     "id": "a8cd40db6ef36eba5c64",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The MENZINGERS",
@@ -72866,7 +73315,7 @@
       "subgenres": []
     },
     "id": "fd01b600ae9d4c03e266",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BOMBARGO",
@@ -72901,7 +73350,7 @@
       "subgenres": []
     },
     "id": "48bcf226af4c1de3f148",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CHÉRI CHÉRI",
@@ -72942,7 +73391,7 @@
       ]
     },
     "id": "23408f31924ed7f59264",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FISCHER-Z",
@@ -72981,7 +73430,7 @@
       "subgenres": []
     },
     "id": "4705b041f20dc474e183",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "H-BLOCKX",
@@ -73020,7 +73469,7 @@
       "subgenres": []
     },
     "id": "211894f8642bc264b36d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "YONAKA",
@@ -73059,7 +73508,7 @@
       "subgenres": []
     },
     "id": "2861d6996c9ea3ee2210",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BOMBARGO",
@@ -73094,7 +73543,7 @@
       "subgenres": []
     },
     "id": "2112e862423383627cd7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THREE FOR SILVER",
@@ -73129,7 +73578,7 @@
       "subgenres": []
     },
     "id": "d07a2a2e8d1367113fbb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BOMBARGO",
@@ -73166,7 +73615,7 @@
       ]
     },
     "id": "64514c13825514d0e40a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LEBANON HANOVER",
@@ -73205,7 +73654,7 @@
       "subgenres": []
     },
     "id": "4a22e59d2edadadce640",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Peaches",
@@ -73244,7 +73693,7 @@
       "subgenres": []
     },
     "id": "745e58a9d207d80c2d04",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MY UGLY CLEMENTINE",
@@ -73283,7 +73732,7 @@
       "subgenres": []
     },
     "id": "1c69281fca46b7ebd6a4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Ora Cogan",
@@ -73334,7 +73783,7 @@
       ]
     },
     "id": "099a9ddd41743430a251",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PISS",
@@ -73360,6 +73809,45 @@
     "status": "scheduled",
     "title": null,
     "venue": "Arena (gr. Halle)"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://www.facebook.com/myuglyclementine/",
+        "name": "MY UGLY CLEMENTINE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-03-05",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Alternative/Indie",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "2c1b3ce063dcaa850cc1",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "MY UGLY CLEMENTINE",
+        "url": "https://www.facebook.com/myuglyclementine/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/744369005438408/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "05.03.: MY UGLY CLEMENTINE @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
   },
   {
     "active": true,
@@ -73393,7 +73881,7 @@
       ]
     },
     "id": "022734f0068057938a84",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OCEAN GROVE",
@@ -73440,7 +73928,7 @@
       "subgenres": []
     },
     "id": "ff0449279fe7e4a761dc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VLKN",
@@ -73475,7 +73963,7 @@
       "subgenres": []
     },
     "id": "f51c2b6e0da656a18d94",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "COLOUR HAZE",
@@ -73514,7 +74002,7 @@
       "subgenres": []
     },
     "id": "d986eff6c4ef21726e65",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NAKED LUNCH",
@@ -73553,7 +74041,7 @@
       "subgenres": []
     },
     "id": "42f337e3a1d709166c18",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The METEORS",
@@ -73571,6 +74059,54 @@
     "status": "scheduled",
     "title": null,
     "venue": "röda"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "ITA",
+        "link": "https://tombal.bandcamp.com/",
+        "name": "TOMBAL"
+      },
+      {
+        "country": "ITA",
+        "link": "https://exequiaesacro.bandcamp.com/",
+        "name": "EXEQUIAE SACRO"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-03-06",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "f5333915c3200cb7146e",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "TOMBAL",
+        "url": "https://tombal.bandcamp.com/"
+      },
+      {
+        "label": "EXEQUIAE SACRO",
+        "url": "https://exequiaesacro.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1636521030670115/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "06.03.: TOMBAL (ita) / EXEQUIAE SACRO (ita) @ Kulturcafé Schlachthaus, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Kulturcafé Schlachthaus"
   },
   {
     "active": true,
@@ -73609,7 +74145,7 @@
       ]
     },
     "id": "0411a8268af19a53be8b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VINEGAR HILL",
@@ -73670,7 +74206,7 @@
       "subgenres": []
     },
     "id": "9388e1567c086339caea",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "СКУБУТ",
@@ -73717,7 +74253,7 @@
       "subgenres": []
     },
     "id": "de3f8cbad3acb0892b01",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DEA MATRONA",
@@ -73756,7 +74292,7 @@
       "subgenres": []
     },
     "id": "e8881ff4f658d97ff135",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DAISYCHAIN",
@@ -73795,7 +74331,7 @@
       "subgenres": []
     },
     "id": "4c26ceecb60f53095d24",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SOUTH ARCADE",
@@ -73838,7 +74374,7 @@
       ]
     },
     "id": "66b045d5334ca9040175",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SUMA",
@@ -73884,7 +74420,7 @@
       ]
     },
     "id": "f4321c0e7ac1d3cd2908",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FRANZ FUEXE",
@@ -73935,7 +74471,7 @@
       ]
     },
     "id": "613b3bb897bb9240a52d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "REZN",
@@ -73987,7 +74523,7 @@
       ]
     },
     "id": "ea59d171296f2355e85c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SUMA",
@@ -74042,7 +74578,7 @@
       ]
     },
     "id": "dbfab19d31a291d5f207",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The HALO EFFECT",
@@ -74089,7 +74625,7 @@
       "subgenres": []
     },
     "id": "0f9fb2d62349457f3c73",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BLACKOUT PROBLEMS",
@@ -74128,7 +74664,7 @@
       "subgenres": []
     },
     "id": "866a97587d08f3d57384",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DEAD BUTTERFLIES",
@@ -74177,7 +74713,7 @@
       "subgenres": []
     },
     "id": "4ef8a59beadb775da84b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SAVAGE MASTER",
@@ -74224,7 +74760,7 @@
       "subgenres": []
     },
     "id": "eea247df513dab90c373",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WAVING THE GUNS",
@@ -74263,7 +74799,7 @@
       "subgenres": []
     },
     "id": "e7b9603f4973ab501bef",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BLACKOUT PROBLEMS",
@@ -74305,7 +74841,7 @@
       ]
     },
     "id": "1d7360d808c34f8e37e6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CASTLE",
@@ -74354,7 +74890,7 @@
       "subgenres": []
     },
     "id": "cb439e033e7ba1324b5c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MALTHUSIAN",
@@ -74416,7 +74952,7 @@
       "subgenres": []
     },
     "id": "66baa129212785426d32",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NO TURNING BACK",
@@ -74467,7 +75003,7 @@
       "subgenres": []
     },
     "id": "ba61087dcb979467e251",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SMILE",
@@ -74506,7 +75042,7 @@
       "subgenres": []
     },
     "id": "8a5fc74525d49b4e7780",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SYLMAR",
@@ -74550,7 +75086,7 @@
       "subgenres": []
     },
     "id": "7ae3fa7713c7b7358f11",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The NEW MOURNING",
@@ -74593,7 +75129,7 @@
       "subgenres": []
     },
     "id": "12140cc2ebf265e5e1b6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WAVING THE GUNS",
@@ -74649,7 +75185,7 @@
       ]
     },
     "id": "19042b8f108842c655d3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EVIL INVADERS",
@@ -74708,7 +75244,7 @@
       ]
     },
     "id": "c54d5c4d527cd2835060",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EYEMASTER",
@@ -74755,7 +75291,7 @@
       ]
     },
     "id": "914c3577f6a924f0c5db",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PESTPOCKEN",
@@ -74802,7 +75338,7 @@
       "subgenres": []
     },
     "id": "edae032237f7d740bde8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WAVING THE GUNS",
@@ -74841,7 +75377,7 @@
       "subgenres": []
     },
     "id": "7c694f2128a1ddae4c07",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SAINT ETIENNE",
@@ -74880,7 +75416,7 @@
       "subgenres": []
     },
     "id": "2c6a5074712a5d40c9d6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SYLMAR",
@@ -74932,7 +75468,7 @@
       ]
     },
     "id": "4605db7b7c38f877a69e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THULCANDRA",
@@ -74979,7 +75515,7 @@
       "subgenres": []
     },
     "id": "c7663e848925e3c4508d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WAVING THE GUNS",
@@ -75020,7 +75556,7 @@
       ]
     },
     "id": "0b92aedfcdfb74b74a95",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AU PAIRS",
@@ -75059,7 +75595,7 @@
       "subgenres": []
     },
     "id": "b12c8d1b600c9ca509d2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DE STAAT",
@@ -75098,7 +75634,7 @@
       "subgenres": []
     },
     "id": "f35645e24909eb934e67",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Eivør",
@@ -75139,7 +75675,7 @@
       ]
     },
     "id": "1fd9ef5674eee725de0b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GRADE 2",
@@ -75178,7 +75714,7 @@
       "subgenres": []
     },
     "id": "df99b3b4b6601afb3a34",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The WARNING",
@@ -75217,7 +75753,7 @@
       "subgenres": []
     },
     "id": "2374d48eacc22c87b8e1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BOMBARGO",
@@ -75260,7 +75796,7 @@
       ]
     },
     "id": "d9b96e7495c5fd292b2b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BRUJERIA",
@@ -75313,7 +75849,7 @@
       "subgenres": []
     },
     "id": "ee6923e80c05f4005ca4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "GRAVEYARD",
@@ -75360,7 +75896,7 @@
       "subgenres": []
     },
     "id": "46262d1a9d842c420c26",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SNAILMATE",
@@ -75399,7 +75935,7 @@
       "subgenres": []
     },
     "id": "3519c306b8369b0e71b6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EVERYONE'S DARLING",
@@ -75455,7 +75991,7 @@
       ]
     },
     "id": "ad496a9b482dd739bd8b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EVIL INVADERS",
@@ -75508,7 +76044,7 @@
       ]
     },
     "id": "57eb3c27cf65b6823338",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ICE NINE KILLS",
@@ -75549,7 +76085,7 @@
       ]
     },
     "id": "e8a34a79e7a093758812",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FAT DOG",
@@ -75588,7 +76124,7 @@
       "subgenres": []
     },
     "id": "837a62e37d4246763405",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "STEAMING SATELLITES",
@@ -75644,7 +76180,7 @@
       ]
     },
     "id": "f8685d007b69efe11cb0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TUXEDOO",
@@ -75695,7 +76231,7 @@
       "subgenres": []
     },
     "id": "fd8dd7dcc5265bdeba49",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VELVET WASTED",
@@ -75758,7 +76294,7 @@
       ]
     },
     "id": "cc50b247f26aa300db43",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ABBIE FALLS",
@@ -75815,7 +76351,7 @@
       ]
     },
     "id": "afcc469680ea9bb0ffda",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NIČITEĽ",
@@ -75850,7 +76386,7 @@
       "subgenres": []
     },
     "id": "9d4e0480dada9332fec8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PALINSTAR",
@@ -75889,7 +76425,7 @@
       "subgenres": []
     },
     "id": "af27bf92089d42be5c0c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "STEAMING SATELLITES",
@@ -75928,7 +76464,7 @@
       "subgenres": []
     },
     "id": "cd2d87052afbf499102b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SHAFTONS",
@@ -75967,7 +76503,7 @@
       "subgenres": []
     },
     "id": "a2111f48ac573255bcf5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRÄNEN",
@@ -76006,7 +76542,7 @@
       ]
     },
     "id": "edb8b856da7dd66bf4ad",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WITHIN DESTRUCTION",
@@ -76024,6 +76560,63 @@
     "status": "scheduled",
     "title": null,
     "venue": "Rockhouse Bar"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://www.facebook.com/ellende.official",
+        "name": "ELLENDE"
+      },
+      {
+        "country": "DEN",
+        "link": "https://sunkendenmark.bandcamp.com/",
+        "name": "SUNKEN"
+      },
+      {
+        "country": "ITA",
+        "link": "https://duir.bandcamp.com/",
+        "name": "DUIR"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-03-21",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "c95280cf2bd1488a8ad4",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "ELLENDE",
+        "url": "https://www.facebook.com/ellende.official"
+      },
+      {
+        "label": "SUNKEN",
+        "url": "https://sunkendenmark.bandcamp.com/"
+      },
+      {
+        "label": "DUIR",
+        "url": "https://duir.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/4622276574765862/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "21.03.: ELLENDE / SUNKEN (den) / DUIR (ita) @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
   },
   {
     "active": true,
@@ -76047,7 +76640,7 @@
       ]
     },
     "id": "3e1453b340aad30e9aab",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "RUBY HAUNT",
@@ -76091,7 +76684,7 @@
       "subgenres": []
     },
     "id": "cf5fc7202e1a6d4133dd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THUNDERMOTHER",
@@ -76141,7 +76734,7 @@
       ]
     },
     "id": "51bbc4068958a3d859ca",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NO FACE NO CASE",
@@ -76184,7 +76777,7 @@
       "subgenres": []
     },
     "id": "3f3cea674cce1c23a87d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THREE FOR SILVER",
@@ -76232,7 +76825,7 @@
       ]
     },
     "id": "37e418da03bd41c14869",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MOONSPELL",
@@ -76279,7 +76872,7 @@
       "subgenres": []
     },
     "id": "521e7064b3b7a5ea44d0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THREE FOR SILVER",
@@ -76332,7 +76925,7 @@
       ]
     },
     "id": "ee9c4a6b1f96691bd2d8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPIRIT POSSESSION",
@@ -76383,7 +76976,7 @@
       "subgenres": []
     },
     "id": "d7b471b4176dde54bfc7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THREE FOR SILVER",
@@ -76423,7 +77016,7 @@
       "subgenres": []
     },
     "id": "7e6934dcaf0f660bb1ac",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THUNDERMOTHER",
@@ -76473,7 +77066,7 @@
       ]
     },
     "id": "d5344d4a6666e01a0c43",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ALCEST",
@@ -76538,7 +77131,7 @@
       ]
     },
     "id": "5584b1c3f74f30f18d4d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EXHAUSTER",
@@ -76593,7 +77186,7 @@
       "subgenres": []
     },
     "id": "0a765f784082fafcd637",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Kendall Lujan",
@@ -76637,7 +77230,7 @@
       "subgenres": []
     },
     "id": "77e7c39d79ee4599f9a2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MUUSKE",
@@ -76688,7 +77281,7 @@
       ]
     },
     "id": "91ec01b682ddff0fa4e4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPIRIT POSSESSION",
@@ -76731,7 +77324,7 @@
       "subgenres": []
     },
     "id": "100233e78d7a94900809",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THREE FOR SILVER",
@@ -76775,7 +77368,7 @@
       "subgenres": []
     },
     "id": "ae8191a2f10bf99575a8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Emma Ruth Rundle",
@@ -76823,7 +77416,7 @@
       "subgenres": []
     },
     "id": "ee2fad8e7e89c8d0295c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NORMALBÖSE",
@@ -76862,7 +77455,7 @@
       "subgenres": []
     },
     "id": "96d17d78544a820ea4ae",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LEONIDEN",
@@ -76908,7 +77501,7 @@
       ]
     },
     "id": "fc12ad1682e3daf75615",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ROME",
@@ -76953,7 +77546,7 @@
       ]
     },
     "id": "d2450b981c9942f05e41",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CHAOSBAY",
@@ -76999,7 +77592,7 @@
       ]
     },
     "id": "a2706541a15dda9baaf2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SINIZTER",
@@ -77042,7 +77635,7 @@
       "subgenres": []
     },
     "id": "e2a507780d21b0ef5533",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SOEN",
@@ -77081,7 +77674,7 @@
       "subgenres": []
     },
     "id": "8b173cc5584494edc3cd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VIOLENCIA",
@@ -77125,7 +77718,7 @@
       "subgenres": []
     },
     "id": "9177b5b122974fffd811",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FM RAW",
@@ -77173,7 +77766,7 @@
       "subgenres": []
     },
     "id": "ed1a6b938d510031aff2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ACHT EIMER HÜHNERHERZEN",
@@ -77216,7 +77809,7 @@
       "subgenres": []
     },
     "id": "6e160d627881e83cb167",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ACHT EIMER HÜHNERHERZEN",
@@ -77255,7 +77848,7 @@
       "subgenres": []
     },
     "id": "e2f377936368569f3b90",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FRIGHT YEARS",
@@ -77294,7 +77887,7 @@
       "subgenres": []
     },
     "id": "74a5defb7268ff0bbec5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SLOW SHOW",
@@ -77331,7 +77924,7 @@
       ]
     },
     "id": "fe307daee13df4b5e51a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRAMHAUS",
@@ -77375,7 +77968,7 @@
       "subgenres": []
     },
     "id": "c9b74bafc684db337786",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WARGASM",
@@ -77418,7 +78011,7 @@
       "subgenres": []
     },
     "id": "3ca635d24492ddb17dde",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ALBERTA CROSS",
@@ -77459,7 +78052,7 @@
       ]
     },
     "id": "61bef854f2f6c5f7a7f7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FLYING MOON IN SPACE",
@@ -77498,7 +78091,7 @@
       "subgenres": []
     },
     "id": "f3f5f66fe67e95b5baee",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "REBELL BAGATELL",
@@ -77537,7 +78130,7 @@
       "subgenres": []
     },
     "id": "ce439ced00ec280a61ec",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TEAM SCHEISSE",
@@ -77591,7 +78184,7 @@
       "subgenres": []
     },
     "id": "ebd9566dbfb84471a0b8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HERE FOR A REASON",
@@ -77642,7 +78235,7 @@
       "subgenres": []
     },
     "id": "9c69d1598db708b96758",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "IROKÄSE",
@@ -77677,7 +78270,7 @@
       "subgenres": []
     },
     "id": "c68ade26d7ce90651891",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mira Lu Kovacs",
@@ -77716,7 +78309,7 @@
       "subgenres": []
     },
     "id": "8295044b9eb47324174d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SAY YES DOG",
@@ -77755,7 +78348,7 @@
       "subgenres": []
     },
     "id": "e2c3ba78c35b59a9d2ae",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TEAM SCHEISSE",
@@ -77796,7 +78389,7 @@
       ]
     },
     "id": "d2d808b00e22f606439d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TEMMIS",
@@ -77831,7 +78424,7 @@
       "subgenres": []
     },
     "id": "192c7797ffe3873c6558",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The MEFFS",
@@ -77878,7 +78471,7 @@
       ]
     },
     "id": "887f48e26913d4980a33",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MASTODON",
@@ -77921,7 +78514,7 @@
       "subgenres": []
     },
     "id": "e66a72d68948b947ec13",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mira Lu Kovacs",
@@ -77960,7 +78553,7 @@
       "subgenres": []
     },
     "id": "85690a33ba59ab03ee88",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Mira Lu Kovacs",
@@ -77999,7 +78592,7 @@
       "subgenres": []
     },
     "id": "634855a5f6b92c6267db",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SPERLING",
@@ -78038,7 +78631,7 @@
       "subgenres": []
     },
     "id": "790bd4ad4a4bbe2418a3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KEO",
@@ -78082,7 +78675,7 @@
       "subgenres": []
     },
     "id": "bf2728f42c1f13b6e3a3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Muck & The MIRES",
@@ -78125,7 +78718,7 @@
       "subgenres": []
     },
     "id": "dd20518188598359621a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The PINEAPPLE THIEF",
@@ -78143,6 +78736,48 @@
     "status": "scheduled",
     "title": null,
     "venue": "WUK"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "USA",
+        "link": "https://blacksabbitch.bandcamp.com/",
+        "name": "BLACK SABBITCH"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-04-14",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Metal",
+      "source": "lastfm",
+      "subgenres": [
+        "Doom Metal",
+        "Stoner Metal"
+      ]
+    },
+    "id": "315e4a9e884ba3b69a6a",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "BLACK SABBITCH",
+        "url": "https://blacksabbitch.bandcamp.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/2021436621781125/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "14.04.: BLACK SABBITCH (usa) @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
   },
   {
     "active": true,
@@ -78166,7 +78801,7 @@
       ]
     },
     "id": "8c81d224c9d6bba76c78",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Die HEITERKEIT",
@@ -78205,7 +78840,7 @@
       "subgenres": []
     },
     "id": "1da19963b5b6bb3b0444",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DRESSED LIKE BOYS",
@@ -78244,7 +78879,7 @@
       "subgenres": []
     },
     "id": "78526807e605dde5dbec",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Muck & The MIRES",
@@ -78283,7 +78918,7 @@
       "subgenres": []
     },
     "id": "1f50d72c16a5ad574ffa",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PLEASE MADAME",
@@ -78327,7 +78962,7 @@
       "subgenres": []
     },
     "id": "5211c314e1c3af55d8c0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PUBLIC ACID",
@@ -78366,7 +79001,7 @@
       "subgenres": []
     },
     "id": "568394711fae8c0244ca",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ANTIMATTER",
@@ -78405,7 +79040,7 @@
       "subgenres": []
     },
     "id": "ac480f28424872a7a2b5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PLEASE MADAME",
@@ -78449,7 +79084,7 @@
       "subgenres": []
     },
     "id": "217c1b4c4211c0464357",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The VULCAN ITCH",
@@ -78492,7 +79127,7 @@
       "subgenres": []
     },
     "id": "8f3789ec50f6b78e1ec0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VELVET DAYDREAM",
@@ -78531,7 +79166,7 @@
       "subgenres": []
     },
     "id": "f3cc2d9cb28c3d302f61",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "COMPADRES RECERDOS",
@@ -78570,7 +79205,7 @@
       "subgenres": []
     },
     "id": "752aa6bbd91dfc42e090",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "IDER",
@@ -78626,7 +79261,7 @@
       ]
     },
     "id": "a59043875c1c4c84274e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KINGDOM OF GIANTS",
@@ -78677,7 +79312,7 @@
       "subgenres": []
     },
     "id": "9f8e99c3d324ecdfd813",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VELVET DAYDREAM",
@@ -78716,7 +79351,7 @@
       "subgenres": []
     },
     "id": "c030c4dd1c8c49ec40e8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "16 HORSEPOWER",
@@ -78757,7 +79392,7 @@
       ]
     },
     "id": "6cf7fd937c116a636c79",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BLACK MARBLE",
@@ -78803,7 +79438,7 @@
       ]
     },
     "id": "e8770954daaad86780af",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HOT WATER MUSIC",
@@ -78849,7 +79484,7 @@
       ]
     },
     "id": "75459ec4eab0855d4c7a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MINISTRY",
@@ -78899,7 +79534,7 @@
       ]
     },
     "id": "3348d44adb48096a08d3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "THE GOOD THE BAD AND THE ZUGLY",
@@ -78942,7 +79577,7 @@
       "subgenres": []
     },
     "id": "79f0fd86964c0a3d4860",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KING FALCON",
@@ -78999,7 +79634,7 @@
       ]
     },
     "id": "7df9fecd8e06ae93ae97",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "REVOCATION",
@@ -79050,7 +79685,7 @@
       "subgenres": []
     },
     "id": "b290b742b4ab513b4e17",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Ansa Sauermann",
@@ -79089,7 +79724,7 @@
       "subgenres": []
     },
     "id": "bd35020f1791f1d6fab1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CURRENT SWELL",
@@ -79146,7 +79781,7 @@
       ]
     },
     "id": "8c80291d2f729ff8c96a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "TRIVIUM",
@@ -79199,7 +79834,7 @@
       ]
     },
     "id": "cd1a8eb5fd6fbbccb936",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BOUNDARIES",
@@ -79240,7 +79875,7 @@
       ]
     },
     "id": "322d54743e700b583c00",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LIVE SKULL",
@@ -79279,7 +79914,7 @@
       "subgenres": []
     },
     "id": "426519980f57cd991135",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PLEASE MADAME",
@@ -79318,7 +79953,7 @@
       "subgenres": []
     },
     "id": "dc46fdc17156f297d727",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "H.P. ZINKER",
@@ -79357,7 +79992,7 @@
       "subgenres": []
     },
     "id": "cdc16d2770b0a0b6998a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "JACK POTT",
@@ -79375,6 +80010,45 @@
     "status": "scheduled",
     "title": null,
     "venue": "Arena (kl. Halle)"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://www.facebook.com/pleasemadame",
+        "name": "PLEASE MADAME"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-04-23",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Alternative/Indie",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "0f612618f6ef4a3d52d8",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "PLEASE MADAME",
+        "url": "https://www.facebook.com/pleasemadame"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/29459114837108508/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "23.04.: PLEASE MADAME @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
   },
   {
     "active": true,
@@ -79401,7 +80075,7 @@
       "subgenres": []
     },
     "id": "78c38964a3fec16fc734",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Ansa Sauermann",
@@ -79444,7 +80118,7 @@
       "subgenres": []
     },
     "id": "be79038c5a15abd7065d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BAITS",
@@ -79483,7 +80157,7 @@
       "subgenres": []
     },
     "id": "04a3fe641959dd057728",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SHOUT OUT LOUDS",
@@ -79522,7 +80196,7 @@
       "subgenres": []
     },
     "id": "c2fcaa767bb105481fae",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The TIGER LILLIES",
@@ -79548,10 +80222,15 @@
         "country": "CH",
         "link": "https://www.facebook.com/breakdownofsanity/",
         "name": "BREAKDOWN OF SANITY"
+      },
+      {
+        "country": "FRA",
+        "link": "https://thedalithunderingconcept.bandcamp.com/",
+        "name": "DALI"
       }
     ],
     "baseline": false,
-    "changed_at": "2026-10-28T08:34:19.517870+00:00",
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
     "city": "Wien",
     "event_date": "2027-04-27",
     "first_seen_at": "2026-10-28T08:34:19.517870+00:00",
@@ -79564,11 +80243,15 @@
       ]
     },
     "id": "1048f36fdf2e5a2293ca",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BREAKDOWN OF SANITY",
         "url": "https://www.facebook.com/breakdownofsanity/"
+      },
+      {
+        "label": "DALI",
+        "url": "https://thedalithunderingconcept.bandcamp.com/"
       },
       {
         "label": "[fb]",
@@ -79576,8 +80259,8 @@
       }
     ],
     "postal_code": null,
-    "revision": 1,
-    "source_text": "27.04.: BREAKDOWN OF SANITY (ch) @ Arena (kl. Halle), Wien [fb]",
+    "revision": 2,
+    "source_text": "27.04.: BREAKDOWN OF SANITY (ch) / DALI (fra) @ Arena (kl. Halle), Wien [fb]",
     "state": "Wien",
     "status": "scheduled",
     "title": null,
@@ -79605,7 +80288,7 @@
       ]
     },
     "id": "fe24d14e2f7860413e6b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CROOKS",
@@ -79654,7 +80337,7 @@
       "subgenres": []
     },
     "id": "2b91d6c2b7c12fb10a67",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NIC ŚMIESZNEGO",
@@ -79699,7 +80382,7 @@
       ]
     },
     "id": "a02a095c624264b8eb7b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "QUICKSAND",
@@ -79738,7 +80421,7 @@
       "subgenres": []
     },
     "id": "ff69d3f2fca3334dbaeb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BAITS",
@@ -79773,7 +80456,7 @@
       "subgenres": []
     },
     "id": "e3e0df8d9b750b39d93f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KREISKY",
@@ -79830,7 +80513,7 @@
       ]
     },
     "id": "6b4a85a2e5b0db3bd192",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LAST HOUNDS",
@@ -79881,7 +80564,7 @@
       "subgenres": []
     },
     "id": "a8d8f93e8b1d08925d4b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PLEASE MADAME",
@@ -79920,7 +80603,7 @@
       "subgenres": []
     },
     "id": "37a9deb3eae9b159003e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SABATON",
@@ -79959,7 +80642,7 @@
       "subgenres": []
     },
     "id": "1c6a88d5ed4acd28c828",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BAITS",
@@ -80000,7 +80683,7 @@
       ]
     },
     "id": "32fdd8363ea2e07e1079",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LIVE SKULL",
@@ -80047,7 +80730,7 @@
       ]
     },
     "id": "623cf6950bd78beced00",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SADNESS",
@@ -80104,7 +80787,7 @@
       ]
     },
     "id": "761ef1745104713ea52e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DRAGGED INTO SUNLIGHT",
@@ -80153,7 +80836,7 @@
       ]
     },
     "id": "a27ed427c733483e6291",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The MISSION",
@@ -80202,7 +80885,7 @@
       "subgenres": []
     },
     "id": "a16baee41b404b59843c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CRANEFIRE",
@@ -80263,7 +80946,7 @@
       ]
     },
     "id": "3b4e48ebdff031eb6193",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DRAGGED INTO SUNLIGHT",
@@ -80315,7 +80998,7 @@
       "subgenres": []
     },
     "id": "ff3f1bb869c21c0178ad",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FRANTX",
@@ -80383,7 +81066,7 @@
       "subgenres": []
     },
     "id": "d157a37274044c40939e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SZENE PUTZN",
@@ -80467,7 +81150,7 @@
       "subgenres": []
     },
     "id": "eef67fef8ab7a0e28cb0",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KAPUT KRAUTS",
@@ -80538,7 +81221,7 @@
       ]
     },
     "id": "e015684ed8a028da797e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SENNTUS",
@@ -80585,7 +81268,7 @@
       "subgenres": []
     },
     "id": "b29ae5b4a5088a807840",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FRANTX",
@@ -80624,7 +81307,7 @@
       "subgenres": []
     },
     "id": "dbc08658bc546973808d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LEFTOVERS",
@@ -80671,7 +81354,7 @@
       ]
     },
     "id": "ba86a6b4901c16cc85cd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MEMPHIS MAY FIRE",
@@ -80718,7 +81401,7 @@
       "subgenres": []
     },
     "id": "1ff91c3d04c6e610bf2b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The GODFATHERS",
@@ -80762,7 +81445,7 @@
       "subgenres": []
     },
     "id": "6a3dd5049e764bf067bb",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "1000MODS",
@@ -80805,7 +81488,7 @@
       "subgenres": []
     },
     "id": "2b96e2b567f9d2f80e21",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The GODFATHERS",
@@ -80844,7 +81527,7 @@
       "subgenres": []
     },
     "id": "0df03fc92b040e5e699f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Johnny Delaware",
@@ -80883,7 +81566,7 @@
       "subgenres": []
     },
     "id": "d7a9686ad9f2d7a36db5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Die ÄRZTE",
@@ -80936,7 +81619,7 @@
       ]
     },
     "id": "be9f5efd6c82f62af3fc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SUICIDE SILENCE",
@@ -80983,7 +81666,7 @@
       "subgenres": []
     },
     "id": "207568e5f5c20eb30b78",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Die ÄRZTE",
@@ -81027,7 +81710,7 @@
       "subgenres": []
     },
     "id": "528219464f07737de68f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "H.P. ZINKER",
@@ -81070,7 +81753,7 @@
       "subgenres": []
     },
     "id": "d2f8011763509b6293e5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "JOAN AS POLICE WOMAN",
@@ -81124,7 +81807,7 @@
       "subgenres": []
     },
     "id": "a455b22429466dfd2812",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PENNYWISE",
@@ -81175,7 +81858,7 @@
       "subgenres": []
     },
     "id": "f1e5ef14a09907864119",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LEFTOVERS",
@@ -81212,7 +81895,7 @@
       ]
     },
     "id": "fb62536869570c0c10c7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PURE OBSESSIONS & RED NIGHTS",
@@ -81253,7 +81936,7 @@
       ]
     },
     "id": "639e609f83f854429409",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SNAYX",
@@ -81292,7 +81975,7 @@
       "subgenres": []
     },
     "id": "c627ec4943d4a48f8fa9",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "JETHRO TULL",
@@ -81331,7 +82014,7 @@
       "subgenres": []
     },
     "id": "f16025594618654d69af",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LEFTOVERS",
@@ -81380,7 +82063,7 @@
       "subgenres": []
     },
     "id": "bbdd3d03a50ce14f3645",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SAVANAH",
@@ -81406,6 +82089,54 @@
     "status": "scheduled",
     "title": null,
     "venue": "Dom im Berg"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://vulvarine.band/",
+        "name": "VULVARINE"
+      },
+      {
+        "country": "DEN",
+        "link": "https://junkyarddrive.bandcamp.com/music",
+        "name": "JUNKYARD DRIVE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-05-15",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "c34b41fbd600e95eb652",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "VULVARINE",
+        "url": "https://vulvarine.band/"
+      },
+      {
+        "label": "JUNKYARD DRIVE",
+        "url": "https://junkyarddrive.bandcamp.com/music"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1881310419565837/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "15.05.: VULVARINE / JUNKYARD DRIVE (den) @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
   },
   {
     "active": true,
@@ -81440,7 +82171,7 @@
       ]
     },
     "id": "20884feae56265cdb3e2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WORMED",
@@ -81462,6 +82193,65 @@
     "status": "scheduled",
     "title": null,
     "venue": "Replugged"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "CZE",
+        "link": "https://epicardiectomy.bandcamp.com/",
+        "name": "EPICARDIECTOMY"
+      },
+      {
+        "country": "THA",
+        "link": "https://ecchymosis.bandcamp.com/",
+        "name": "ECCHYMOSIS"
+      },
+      {
+        "country": "USA",
+        "link": "https://virologist.bandcamp.com/music",
+        "name": "VIROLOGIST"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2027-05-16",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Metal",
+      "source": "lastfm",
+      "subgenres": [
+        "Death Metal"
+      ]
+    },
+    "id": "651cafbf5b1ddd6a111b",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "EPICARDIECTOMY",
+        "url": "https://epicardiectomy.bandcamp.com/"
+      },
+      {
+        "label": "ECCHYMOSIS",
+        "url": "https://ecchymosis.bandcamp.com/"
+      },
+      {
+        "label": "VIROLOGIST",
+        "url": "https://virologist.bandcamp.com/music"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1081974948196353"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "16.05.: EPICARDIECTOMY (cze) / ECCHYMOSIS (tha) / VIROLOGIST (usa) u.a. @ Viper Room, Wien [fb]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Viper Room"
   },
   {
     "active": true,
@@ -81501,7 +82291,7 @@
       ]
     },
     "id": "42b97c84f68ac1424c5b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MASTER",
@@ -81552,7 +82342,7 @@
       "subgenres": []
     },
     "id": "34e5f93e2e51dd446cd2",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BIRDPEN",
@@ -81566,6 +82356,45 @@
     "status": "scheduled",
     "title": null,
     "venue": "Chelsea"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "UK",
+        "link": "https://jethrotull.com/",
+        "name": "JETHRO TULL"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Bregenz",
+    "event_date": "2027-05-17",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Rock",
+      "source": "lastfm",
+      "subgenres": []
+    },
+    "id": "071f38400cb95867d89d",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "JETHRO TULL",
+        "url": "https://jethrotull.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1090536429704820/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "17.05.: JETHRO TULL (uk) @ Festspielhaus, Bregenz [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Festspielhaus"
   },
   {
     "active": true,
@@ -81594,7 +82423,7 @@
       ]
     },
     "id": "9b5739b508baddf04e91",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LAMBRINI GIRLS",
@@ -81637,7 +82466,7 @@
       "subgenres": []
     },
     "id": "a64831a0c78c80d83286",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FRENZEE",
@@ -81683,7 +82512,7 @@
       ]
     },
     "id": "da92d475f03a8be4a805",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NEPTUNE",
@@ -81726,7 +82555,7 @@
       "subgenres": []
     },
     "id": "aa9ad5241fa714a51918",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CARI CARI",
@@ -81765,7 +82594,7 @@
       "subgenres": []
     },
     "id": "63110dacf10412a7d796",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "KOMMANDO ELEFANT",
@@ -81821,7 +82650,7 @@
       ]
     },
     "id": "5c6e131fb8e1c378f6ee",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "VERMOCRACY",
@@ -81885,7 +82714,7 @@
       ]
     },
     "id": "945fa3d7915e9c95aef8",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WORMED",
@@ -81907,6 +82736,54 @@
     "status": "scheduled",
     "title": null,
     "venue": "Explosiv"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": null,
+        "link": "https://vulvarine.band/",
+        "name": "VULVARINE"
+      },
+      {
+        "country": "DEN",
+        "link": "https://junkyarddrive.bandcamp.com/music",
+        "name": "JUNKYARD DRIVE"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2027-05-22",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "c50f8977dac2242ab58c",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "VULVARINE",
+        "url": "https://vulvarine.band/"
+      },
+      {
+        "label": "JUNKYARD DRIVE",
+        "url": "https://junkyarddrive.bandcamp.com/music"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/4505277176388446/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "22.05.: VULVARINE / JUNKYARD DRIVE (den) @ Flex, Wien [fb]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Flex"
   },
   {
     "active": false,
@@ -81969,7 +82846,7 @@
       "subgenres": []
     },
     "id": "d29deaacee4b9f9e0b0e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "H.P. ZINKER",
@@ -82004,7 +82881,7 @@
       "subgenres": []
     },
     "id": "e167d9626f4b1b396ae7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MY UGLY CLEMENTINE",
@@ -82043,7 +82920,7 @@
       "subgenres": []
     },
     "id": "a1adf9293754a8fbeb4a",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BAITS",
@@ -82096,7 +82973,7 @@
       ]
     },
     "id": "ddb5271f24d5c164ef57",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PARENTAL ADVISORY",
@@ -82152,7 +83029,7 @@
       "subgenres": []
     },
     "id": "9f3b8462e9b54c70f4e3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HARAKIRI FOR THE SKY",
@@ -82197,7 +83074,7 @@
       ]
     },
     "id": "34d0da0515733fa36d2b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "POINT NORTH",
@@ -82220,6 +83097,63 @@
     "active": true,
     "artists": [
       {
+        "country": "D",
+        "link": "https://www.kreator-terrorzone.de/",
+        "name": "KREATOR"
+      },
+      {
+        "country": "USA",
+        "link": "https://gwar.net/",
+        "name": "GWAR"
+      },
+      {
+        "country": "UK",
+        "link": "https://www.hellripper.com/",
+        "name": "HELLRIPPER"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-06-10",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "0367a4c4b04f885bf495",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "KREATOR",
+        "url": "https://www.kreator-terrorzone.de/"
+      },
+      {
+        "label": "GWAR",
+        "url": "https://gwar.net/"
+      },
+      {
+        "label": "HELLRIPPER",
+        "url": "https://www.hellripper.com/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/2047540979271155/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "10.06.: KREATOR (d) / GWAR (usa) / HELLRIPPER (uk) @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
         "country": "AUS",
         "link": "https://robertforster.bandcamp.com/",
         "name": "Robert Forster"
@@ -82236,7 +83170,7 @@
       "subgenres": []
     },
     "id": "bbb2314296353791a5a4",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Robert Forster",
@@ -82254,6 +83188,65 @@
     "status": "scheduled",
     "title": null,
     "venue": "Kino"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "USA",
+        "link": "https://www.facebook.com/BEARTOOTHband/",
+        "name": "BEARTOOTH"
+      },
+      {
+        "country": "UK",
+        "link": "https://www.holdingabsence.com/",
+        "name": "HOLDING ABSENCE"
+      },
+      {
+        "country": "FRA",
+        "link": "https://www.facebook.com/NovelistsFR/",
+        "name": "NOVELISTS"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Dornbirn",
+    "event_date": "2027-06-15",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Metal",
+      "source": "lastfm",
+      "subgenres": [
+        "Metalcore"
+      ]
+    },
+    "id": "cdde2b5c56e01ee8c286",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "BEARTOOTH",
+        "url": "https://www.facebook.com/BEARTOOTHband/"
+      },
+      {
+        "label": "HOLDING ABSENCE",
+        "url": "https://www.holdingabsence.com/"
+      },
+      {
+        "label": "NOVELISTS",
+        "url": "https://www.facebook.com/NovelistsFR/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/2252897032275143/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "15.06.: BEARTOOTH (usa) / HOLDING ABSENCE (uk) / NOVELISTS (fra) @ Conrad Sohm, Dornbirn [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Conrad Sohm"
   },
   {
     "active": true,
@@ -82280,7 +83273,7 @@
       "subgenres": []
     },
     "id": "1c5eb77461f21e7da39f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SCORPIONS",
@@ -82325,7 +83318,7 @@
       ]
     },
     "id": "eb6e213efc82529373fd",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DIIV",
@@ -82376,7 +83369,7 @@
       ]
     },
     "id": "1d698cefc7bbf3efba5c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HAPPY DAYS",
@@ -82423,7 +83416,7 @@
       "subgenres": []
     },
     "id": "06481c9bf189823c4795",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The STROKES",
@@ -82462,7 +83455,7 @@
       "subgenres": []
     },
     "id": "c2a0d87288ce27768787",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OSEES & Brigid Dawson",
@@ -82501,7 +83494,7 @@
       "subgenres": []
     },
     "id": "2fff5245f827d200498b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "OSEES & Brigid Dawson",
@@ -82540,7 +83533,7 @@
       "subgenres": []
     },
     "id": "039daf8f84250ad172e1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BEIRUT",
@@ -82579,7 +83572,7 @@
       "subgenres": []
     },
     "id": "31ab3379169062d26992",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SOCIAL DISTORTION",
@@ -82623,7 +83616,7 @@
       "subgenres": []
     },
     "id": "1ee049c9bff2b8fc318b",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "WIZO",
@@ -82666,7 +83659,7 @@
       "subgenres": []
     },
     "id": "64c61cb722c36936187e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PISSSNIFFERS",
@@ -82701,7 +83694,7 @@
       "subgenres": []
     },
     "id": "0afbb275769d42bc24bc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FLORENCE ROAD",
@@ -82740,7 +83733,7 @@
       "subgenres": []
     },
     "id": "e3d98ecdb6160813c7c1",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Beth Gibbons",
@@ -82779,7 +83772,7 @@
       "subgenres": []
     },
     "id": "373bc672a9d0f211ec89",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "David Kushner",
@@ -82833,7 +83826,7 @@
       "subgenres": []
     },
     "id": "b3499337ac2d5edbe6fa",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "LIMP BIZKIT",
@@ -82880,7 +83873,7 @@
       "subgenres": []
     },
     "id": "ced5b4e43c4283dfbb20",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ALT-J",
@@ -82919,7 +83912,7 @@
       "subgenres": []
     },
     "id": "bef0c22e05e3954aecf3",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PRONG",
@@ -82961,7 +83954,7 @@
       ]
     },
     "id": "6a24acd07d10ecd8d42e",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "FIVE FINGER DEATH PUNCH",
@@ -82996,7 +83989,7 @@
       "subgenres": []
     },
     "id": "7ddb132a50f0968bf81d",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BROILERS",
@@ -83035,7 +84028,7 @@
       "subgenres": []
     },
     "id": "a295525a4a42510371f6",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "PRONG",
@@ -83074,7 +84067,7 @@
       "subgenres": []
     },
     "id": "ec2be779d0e98c810c76",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "BROILERS",
@@ -83115,7 +84108,7 @@
       ]
     },
     "id": "18ddec1cb84d0100ab29",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "John Bush",
@@ -83173,7 +84166,7 @@
       ]
     },
     "id": "907c81f2fcde11c9e547",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "HEAVEN SHALL BURN",
@@ -83227,7 +84220,7 @@
       ]
     },
     "id": "244fc30ec46941a0a9ac",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "NEUROSIS",
@@ -83271,7 +84264,7 @@
       "subgenres": []
     },
     "id": "0d318951c6c1d22f5f9c",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The SATELLITERS",
@@ -83319,7 +84312,7 @@
       "subgenres": []
     },
     "id": "401dabcf6a37fd483f6f",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "Anda Morts",
@@ -83364,7 +84357,7 @@
       ]
     },
     "id": "1f6dcce65bf1200843cf",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EXIT VOID",
@@ -83405,7 +84398,7 @@
       ]
     },
     "id": "ad371ebcc041f9180e01",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EXIT VOID",
@@ -83444,7 +84437,7 @@
       "subgenres": []
     },
     "id": "1434b1359fff8ba498c7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "The CHATS",
@@ -83485,7 +84478,7 @@
       ]
     },
     "id": "7528c51ce694043f8d33",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ANY GIVEN DAY",
@@ -83499,6 +84492,63 @@
     "status": "scheduled",
     "title": null,
     "venue": "Rockhouse"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
+        "country": "USA",
+        "link": "http://www.cannibalcorpse.net/",
+        "name": "CANNIBAL CORPSE"
+      },
+      {
+        "country": "USA",
+        "link": "https://deicideofficial.com/",
+        "name": "DEICIDE"
+      },
+      {
+        "country": "CAN",
+        "link": "https://www.kataklysm.ca/",
+        "name": "KATAKLYSM"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2027-09-29",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "573ae118a959c1e6890f",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "CANNIBAL CORPSE",
+        "url": "http://www.cannibalcorpse.net/"
+      },
+      {
+        "label": "DEICIDE",
+        "url": "https://deicideofficial.com/"
+      },
+      {
+        "label": "KATAKLYSM",
+        "url": "https://www.kataklysm.ca/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1371519094998588/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "29.09.: CANNIBAL CORPSE (usa) / DEICIDE (usa) / KATAKLYSM (can) @ Gasometer, Wien [fb]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Gasometer"
   },
   {
     "active": true,
@@ -83520,7 +84570,7 @@
       "subgenres": []
     },
     "id": "28a6cb69da1fd2b4ed33",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ARCHIVE",
@@ -83564,7 +84614,7 @@
       "subgenres": []
     },
     "id": "a78b54399132cfb92315",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "EULOGY",
@@ -83605,7 +84655,7 @@
       ]
     },
     "id": "1e3768d4a8eeef59ca61",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ANY GIVEN DAY",
@@ -83646,7 +84696,7 @@
       ]
     },
     "id": "1581605c9504072ce0d5",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MASS OF THE FERMENTING DREGS",
@@ -83685,7 +84735,7 @@
       "subgenres": []
     },
     "id": "18bb01313d568e920007",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "CAMEL POWER CLUB",
@@ -83726,7 +84776,7 @@
       ]
     },
     "id": "95b0fe5c5b6acd1d3a90",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DUCTAPE",
@@ -83777,7 +84827,7 @@
       ]
     },
     "id": "fe670594a8a2b1624746",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "MESHUGGAH",
@@ -83824,7 +84874,7 @@
       "subgenres": []
     },
     "id": "31d9f48827e3f6e18243",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "STRANGE KIND OF WOMEN",
@@ -83865,7 +84915,7 @@
       ]
     },
     "id": "707f5ac8f5a5675e5735",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "K-Man & The 45s",
@@ -83906,7 +84956,7 @@
       ]
     },
     "id": "89630c99d986a3ac1bc7",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AS EVERYTHING UNFOLDS",
@@ -83947,7 +84997,7 @@
       ]
     },
     "id": "ea203cf21834f98d0672",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "SHE PAST AWAY",
@@ -83970,6 +85020,63 @@
     "active": true,
     "artists": [
       {
+        "country": "D",
+        "link": "https://www.facebook.com/tankardofficial/",
+        "name": "TANKARD"
+      },
+      {
+        "country": null,
+        "link": "https://www.instagram.com/hjewytzjepr/",
+        "name": "HJEWY TZJEPR"
+      },
+      {
+        "country": null,
+        "link": "http://www.mortician.at/",
+        "name": "MORTICIAN"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Feldkirch",
+    "event_date": "2027-11-06",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Unklassifiziert",
+      "source": "unclassified",
+      "subgenres": []
+    },
+    "id": "6813a1c7fe41f1d52f5c",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "TANKARD",
+        "url": "https://www.facebook.com/tankardofficial/"
+      },
+      {
+        "label": "HJEWY TZJEPR",
+        "url": "https://www.instagram.com/hjewytzjepr/"
+      },
+      {
+        "label": "MORTICIAN",
+        "url": "http://www.mortician.at/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1745176363746607/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "06.11.: TANKARD (d) / HJEWY TZJEPR / MORTICIAN @ Altes Hallenbad, Feldkirch [fb]",
+    "state": "Vorarlberg",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Altes Hallenbad"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
         "country": "USA",
         "link": "https://dreamtheater.net/",
         "name": "DREAM THEATER"
@@ -83986,7 +85093,7 @@
       "subgenres": []
     },
     "id": "8ea8ebe16ed46c62c1cc",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "DREAM THEATER",
@@ -84035,7 +85142,7 @@
       "subgenres": []
     },
     "id": "40fffaa9fc7b7941fc49",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "ANNISOKAY",
@@ -84066,6 +85173,56 @@
     "active": true,
     "artists": [
       {
+        "country": "ITA",
+        "link": "https://www.losfastidios.net/",
+        "name": "LOS FASTIDIOS"
+      },
+      {
+        "country": "ITA",
+        "link": "https://www.thetroublemakers.it/",
+        "name": "The TROUBLEMAKERS"
+      }
+    ],
+    "baseline": false,
+    "changed_at": "2026-12-12T16:55:20.711833+00:00",
+    "city": "Wien",
+    "event_date": "2027-12-03",
+    "first_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "genre": {
+      "family": "Punk",
+      "source": "lastfm",
+      "subgenres": [
+        "Street Punk"
+      ]
+    },
+    "id": "39276c7f4e7adf5c292a",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
+    "links": [
+      {
+        "label": "LOS FASTIDIOS",
+        "url": "https://www.losfastidios.net/"
+      },
+      {
+        "label": "The TROUBLEMAKERS",
+        "url": "https://www.thetroublemakers.it/"
+      },
+      {
+        "label": "[fb]",
+        "url": "https://www.facebook.com/events/1099650933126718/"
+      }
+    ],
+    "postal_code": null,
+    "revision": 1,
+    "source_text": "03.12.: LOS FASTIDIOS (ita) / The TROUBLEMAKERS (ita) @ Arena (kl. Halle), Wien [fb]",
+    "state": "Wien",
+    "status": "scheduled",
+    "title": null,
+    "venue": "Arena (kl. Halle)"
+  },
+  {
+    "active": true,
+    "artists": [
+      {
         "country": "D",
         "link": "https://avralize.com/",
         "name": "AVRALIZE"
@@ -84084,7 +85241,7 @@
       ]
     },
     "id": "48cebcd394d2be299785",
-    "last_seen_at": "2026-12-11T18:12:32.867004+00:00",
+    "last_seen_at": "2026-12-12T16:55:20.711833+00:00",
     "links": [
       {
         "label": "AVRALIZE",
