@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:27:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:42:45 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-karnten.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: NIRVANA-SI, TRAUMA CENTRUM SÜD, ECHO, JPT – Klagenfurt</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-09fdd5c7564533093e48-1</link>
+      <guid isPermaLink="false">09fdd5c7564533093e48:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2026-12-26 · Zoo Club,  Klagenfurt · Kärnten</description>
+    </item>
     <item>
       <title>Neu: BAITS – Villach</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a1adf9293754a8fbeb4a-1</link>
@@ -104,20 +111,6 @@
       <guid isPermaLink="false">784b1c3f4b8cacf8b45c:1</guid>
       <pubDate>Wed, 23 Sep 2026 07:46:24 +0000</pubDate>
       <description>2026-11-07 · JUZ,  Wolfsberg · Kärnten · Line-up: Schirenc plays PUNGENT STENCH · NECROSOPHY → Schirenc plays PUNGENT STENCH · NECROSOPHY · The DEVASTATION</description>
-    </item>
-    <item>
-      <title>Geändert: GUYOÐ, BLIGHTBRINGER, WAR.GOAT.RITES – St. Veit an der Glan</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5e22d86db0670f4e0fc4-2</link>
-      <guid isPermaLink="false">5e22d86db0670f4e0fc4:2</guid>
-      <pubDate>Wed, 16 Sep 2026 07:42:17 +0000</pubDate>
-      <description>2026-10-17 · Mühle,  St. Veit an der Glan · Kärnten · Line-up: GUYOÐ · BLIGHTBRINGER → GUYOÐ · BLIGHTBRINGER · WAR.GOAT.RITES</description>
-    </item>
-    <item>
-      <title>Neu: ENSANGUINATE, BALBERSKULT, DRAUGR, EXHUMINATED – Klagenfurt</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8d252734fe11280d1273-1</link>
-      <guid isPermaLink="false">8d252734fe11280d1273:1</guid>
-      <pubDate>Wed, 16 Sep 2026 07:42:17 +0000</pubDate>
-      <description>2026-10-24 · Kwadrat,  Klagenfurt · Kärnten</description>
     </item>
   </channel>
 </rss>

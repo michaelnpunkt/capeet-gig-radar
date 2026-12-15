@@ -5,8 +5,22 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:27:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:42:45 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: YAROSTAN, MALIŠA BAHAT, MOTHER, RIVERS RUN DRY, FARBENBLIND, MEZOKAYN – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a2e540054a2d3e1d47c5-1</link>
+      <guid isPermaLink="false">a2e540054a2d3e1d47c5:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2027-02-12 · Explosiv,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: FURIOSA, TOMORROW FIRST, CURSED AND CALLING – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3ae5e7470b895cacc53d-1</link>
+      <guid isPermaLink="false">3ae5e7470b895cacc53d:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2027-02-26 · Music-House,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Neu: ORANGE GONE – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-794e9d1026607c2d67dd-1</link>
@@ -692,20 +706,6 @@
       <guid isPermaLink="false">363187f19ba26ab95051:1</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:02 +0000</pubDate>
       <description>2027-02-16 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: DUCTAPE – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-95b0fe5c5b6acd1d3a90-1</link>
-      <guid isPermaLink="false">95b0fe5c5b6acd1d3a90:1</guid>
-      <pubDate>Tue, 06 Oct 2026 09:00:02 +0000</pubDate>
-      <description>2027-10-09 · p.p.c.,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: LA CASA FANTOM – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-857b39735bb7dc40a17c-1</link>
-      <guid isPermaLink="false">857b39735bb7dc40a17c:1</guid>
-      <pubDate>Sat, 03 Oct 2026 08:07:24 +0000</pubDate>
-      <description>2026-11-01 · SUb,  Graz · Steiermark</description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:27:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:42:45 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-salzburg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: CALORIS IMPACT, REIGN OF VERMIN, BRUTE SIREN – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a935dd2af6a80a45f493-1</link>
+      <guid isPermaLink="false">a935dd2af6a80a45f493:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2027-01-09 · Rockhouse Bar,  Salzburg · Salzburg</description>
+    </item>
     <item>
       <title>Neu: MISOPHONIAC, SHITZKRIEG – Salzburg</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5a3a760b7ae6b4644335-1</link>

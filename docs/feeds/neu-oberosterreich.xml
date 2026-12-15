@@ -5,8 +5,29 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:27:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:42:45 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-oberosterreich.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: REST IN PUNK, MISOPHONIAC – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1a0a9b869c23559ddaaf-1</link>
+      <guid isPermaLink="false">1a0a9b869c23559ddaaf:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2026-12-19 · Musikschafferei, Am Winterhafen 1, 4040 Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: HEIDNIR, VERBA SERPENTIS, WESEN – Enns</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f29aa01380ab8b104e92-1</link>
+      <guid isPermaLink="false">f29aa01380ab8b104e92:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2027-02-19 · d'Zuckerfabrik,  Enns · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: END OF GREEN – Enns</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5254d051a30198d1d160-1</link>
+      <guid isPermaLink="false">5254d051a30198d1d160:1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
+      <description>2027-04-03 · d'Zuckerfabrik,  Enns · Oberösterreich</description>
+    </item>
     <item>
       <title>Geändert: OUT OF PHASE, STICKY MOLOCH – Linz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8223207396dcdf52a0dc-2</link>
@@ -685,27 +706,6 @@
       <guid isPermaLink="false">d4be05fbdb5d22241a69:1</guid>
       <pubDate>Sat, 10 Oct 2026 08:30:36 +0000</pubDate>
       <description>2026-11-14 · RAWS-Diner,  Attnang-Puchheim · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Neu: THUNDERMOTHER, The KARMA EFFECT – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-cf5fc7202e1a6d4133dd-1</link>
-      <guid isPermaLink="false">cf5fc7202e1a6d4133dd:1</guid>
-      <pubDate>Sat, 10 Oct 2026 08:30:36 +0000</pubDate>
-      <description>2027-03-23 · Posthof,  Linz · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Geändert: NADSAT, FAJANC – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ca24e243703a20d80527-2</link>
-      <guid isPermaLink="false">ca24e243703a20d80527:2</guid>
-      <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
-      <description>2026-10-09 · Kapu,  Linz · Oberösterreich · Line-up: NADSAT · AMÖBE KÖRKL → NADSAT · FAJANC</description>
-    </item>
-    <item>
-      <title>Abgesagt: AMANDA – Kirchdorf an der Krems</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c0e74746e8284b7e5a88-1</link>
-      <guid isPermaLink="false">c0e74746e8284b7e5a88:1</guid>
-      <pubDate>Fri, 09 Oct 2026 09:05:59 +0000</pubDate>
-      <description>2026-10-09 · Bar-Café Hildegard,  Kirchdorf an der Krems · Oberösterreich · Status: angekündigt → abgesagt</description>
     </item>
   </channel>
 </rss>
