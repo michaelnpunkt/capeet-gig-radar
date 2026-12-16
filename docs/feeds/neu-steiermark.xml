@@ -5,8 +5,29 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:29:57 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: LIKE ELEPHANTS, Junes Ivy – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-95c5a2b9cad8a8564d94-1</link>
+      <guid isPermaLink="false">95c5a2b9cad8a8564d94:1</guid>
+      <pubDate>Wed, 16 Dec 2026 13:29:57 +0000</pubDate>
+      <description>2027-01-16 · Wakuum B-Side,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: OUTRAGE, TOMORROW FIRST – Feldbach</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-eb5f3bd0c2271bca9b8d-1</link>
+      <guid isPermaLink="false">eb5f3bd0c2271bca9b8d:1</guid>
+      <pubDate>Wed, 16 Dec 2026 13:29:57 +0000</pubDate>
+      <description>2027-01-30 · Glam,  Feldbach · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: The SUICIDE MACHINES – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-46590d0e076014c6e366-1</link>
+      <guid isPermaLink="false">46590d0e076014c6e366:1</guid>
+      <pubDate>Wed, 16 Dec 2026 13:29:57 +0000</pubDate>
+      <description>2027-06-12 · Music-House,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Neu: YAROSTAN, MALIŠA BAHAT, MOTHER, RIVERS RUN DRY, FARBENBLIND, MEZOKAYN – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a2e540054a2d3e1d47c5-1</link>
@@ -685,27 +706,6 @@
       <guid isPermaLink="false">0f2042388c55c6045644:1</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:02 +0000</pubDate>
       <description>2026-10-21 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Abgesagt: FARVEBLIND – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d6a445cd54be8be307fe-1</link>
-      <guid isPermaLink="false">d6a445cd54be8be307fe:1</guid>
-      <pubDate>Tue, 06 Oct 2026 09:00:02 +0000</pubDate>
-      <description>2026-11-14 · Music-House,  Graz · Steiermark · Status: angekündigt → abgesagt</description>
-    </item>
-    <item>
-      <title>Neu: The MULLET MONSTER MAFIA – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2883370082486eb2f889-1</link>
-      <guid isPermaLink="false">2883370082486eb2f889:1</guid>
-      <pubDate>Tue, 06 Oct 2026 09:00:02 +0000</pubDate>
-      <description>2026-11-26 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: FARVEBLIND – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-363187f19ba26ab95051-1</link>
-      <guid isPermaLink="false">363187f19ba26ab95051:1</guid>
-      <pubDate>Tue, 06 Oct 2026 09:00:02 +0000</pubDate>
-      <description>2027-02-16 · Music-House,  Graz · Steiermark</description>
     </item>
   </channel>
 </rss>

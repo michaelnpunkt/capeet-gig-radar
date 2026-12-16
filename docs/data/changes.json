@@ -1,6 +1,1330 @@
 {
-  "generated_at": "2026-12-15T21:42:45.665523+00:00",
+  "generated_at": "2026-12-16T13:29:57.475455+00:00",
   "revisions": [
+    {
+      "anchor": "change-aa821cfc13f16eac0b2a-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "HONEY TRIGGER"
+            },
+            {
+              "name": "SOME DAYS YOU LOSE"
+            },
+            {
+              "name": "STAY BOUND"
+            }
+          ],
+          "to": [
+            {
+              "name": "SOME DAYS YOU LOSE"
+            },
+            {
+              "name": "STAY BOUND"
+            },
+            {
+              "name": "HONEY TRIGGER"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/sdylofficial",
+            "name": "SOME DAYS YOU LOSE"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/_staybound/",
+            "name": "STAY BOUND"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/honeytriggerofficial/",
+            "name": "HONEY TRIGGER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-01",
+        "first_seen_at": "2026-11-11T09:27:10.087005+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "aa821cfc13f16eac0b2a",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "SOME DAYS YOU LOSE",
+            "url": "https://www.instagram.com/sdylofficial"
+          },
+          {
+            "label": "STAY BOUND",
+            "url": "https://www.instagram.com/_staybound/"
+          },
+          {
+            "label": "HONEY TRIGGER",
+            "url": "https://www.instagram.com/honeytriggerofficial/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1612824687529297/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "01.02.: SOME DAYS YOU LOSE / STAY BOUND / HONEY TRIGGER @ Arena-Beisl, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena-Beisl"
+      },
+      "event_id": "aa821cfc13f16eac0b2a",
+      "guid": "aa821cfc13f16eac0b2a:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-baa4dfb04eb3031eccd2-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/Tulsadoom",
+            "name": "TULSADOOM"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/deathfuckoaschzipfi/",
+            "name": "DEATHFUCKOASCHZIPFI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-01-08",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Thrash Metal"
+          ]
+        },
+        "id": "baa4dfb04eb3031eccd2",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "TULSADOOM",
+            "url": "https://www.facebook.com/Tulsadoom"
+          },
+          {
+            "label": "DEATHFUCKOASCHZIPFI",
+            "url": "https://www.instagram.com/deathfuckoaschzipfi/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/974163625312792"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "08.01.: TULSADOOM / DEATHFUCKOASCHZIPFI @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "baa4dfb04eb3031eccd2",
+      "guid": "baa4dfb04eb3031eccd2:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-1fe32cd8c15ccf5161d7-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/coperniquo",
+            "name": "COPERNIQUO"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/HereForAReasonOfficial",
+            "name": "HERE FOR A REASON"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-01-16",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Rock",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "1fe32cd8c15ccf5161d7",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "COPERNIQUO",
+            "url": "https://www.facebook.com/coperniquo"
+          },
+          {
+            "label": "HERE FOR A REASON",
+            "url": "https://www.facebook.com/HereForAReasonOfficial"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/coperniquo-at-km8sog"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "16.01.: COPERNIQUO / HERE FOR A REASON @ Rockhouse, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "1fe32cd8c15ccf5161d7",
+      "guid": "1fe32cd8c15ccf5161d7:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-95c5a2b9cad8a8564d94-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/likeelephants_music/",
+            "name": "LIKE ELEPHANTS"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/junesivy/",
+            "name": "Junes Ivy"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Graz",
+        "event_date": "2027-01-16",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": [
+            "Shoegaze"
+          ]
+        },
+        "id": "95c5a2b9cad8a8564d94",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "LIKE ELEPHANTS",
+            "url": "https://www.instagram.com/likeelephants_music/"
+          },
+          {
+            "label": "Junes Ivy",
+            "url": "https://www.instagram.com/junesivy/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1887968235959157/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "16.01.: LIKE ELEPHANTS / Junes Ivy @ Wakuum B-Side, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Wakuum B-Side"
+      },
+      "event_id": "95c5a2b9cad8a8564d94",
+      "guid": "95c5a2b9cad8a8564d94:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e09a6e2c20140c67d94f-1",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "The BLACK DAHLIA MURDER"
+            }
+          ],
+          "to": [
+            {
+              "name": "The BLACK DAHLIA MURDER"
+            },
+            {
+              "name": "FUMING MOUTH"
+            },
+            {
+              "name": "CELESTIAL SANCTUARY"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.tbdmofficial.com/",
+            "name": "The BLACK DAHLIA MURDER"
+          },
+          {
+            "country": "USA",
+            "link": "https://fumingmouth.bandcamp.com/music",
+            "name": "FUMING MOUTH"
+          },
+          {
+            "country": "UK",
+            "link": "https://celestialsanctuary.bandcamp.com/",
+            "name": "CELESTIAL SANCTUARY"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-29",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Deathcore",
+            "Metalcore",
+            "Death Metal"
+          ]
+        },
+        "id": "e09a6e2c20140c67d94f",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "The BLACK DAHLIA MURDER",
+            "url": "https://www.tbdmofficial.com/"
+          },
+          {
+            "label": "FUMING MOUTH",
+            "url": "https://fumingmouth.bandcamp.com/music"
+          },
+          {
+            "label": "CELESTIAL SANCTUARY",
+            "url": "https://celestialsanctuary.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2036256967766746/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "29.01.: The BLACK DAHLIA MURDER (usa) / FUMING MOUTH (usa) / CELESTIAL SANCTUARY (uk) @ Flex, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Flex"
+      },
+      "event_id": "e09a6e2c20140c67d94f",
+      "guid": "e09a6e2c20140c67d94f:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-eb5f3bd0c2271bca9b8d-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/profile.php?id=61556212714160",
+            "name": "OUTRAGE"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/tomorrowfirsthardcore",
+            "name": "TOMORROW FIRST"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Feldbach",
+        "event_date": "2027-01-30",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal",
+            "Thrash Metal"
+          ]
+        },
+        "id": "eb5f3bd0c2271bca9b8d",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "OUTRAGE",
+            "url": "https://www.facebook.com/profile.php?id=61556212714160"
+          },
+          {
+            "label": "TOMORROW FIRST",
+            "url": "https://www.facebook.com/tomorrowfirsthardcore"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1087116674353190/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.01.: OUTRAGE / TOMORROW FIRST @ Glam, Feldbach [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Glam"
+      },
+      "event_id": "eb5f3bd0c2271bca9b8d",
+      "guid": "eb5f3bd0c2271bca9b8d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-26802f06e535a081a884-1",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "The BLACK DAHLIA MURDER"
+            }
+          ],
+          "to": [
+            {
+              "name": "The BLACK DAHLIA MURDER"
+            },
+            {
+              "name": "FUMING MOUTH"
+            },
+            {
+              "name": "CELESTIAL SANCTUARY"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.tbdmofficial.com/",
+            "name": "The BLACK DAHLIA MURDER"
+          },
+          {
+            "country": "USA",
+            "link": "https://fumingmouth.bandcamp.com/music",
+            "name": "FUMING MOUTH"
+          },
+          {
+            "country": "UK",
+            "link": "https://celestialsanctuary.bandcamp.com/",
+            "name": "CELESTIAL SANCTUARY"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-01-30",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Deathcore",
+            "Metalcore",
+            "Death Metal"
+          ]
+        },
+        "id": "26802f06e535a081a884",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "The BLACK DAHLIA MURDER",
+            "url": "https://www.tbdmofficial.com/"
+          },
+          {
+            "label": "FUMING MOUTH",
+            "url": "https://fumingmouth.bandcamp.com/music"
+          },
+          {
+            "label": "CELESTIAL SANCTUARY",
+            "url": "https://celestialsanctuary.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/997450699810100"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.01.: The BLACK DAHLIA MURDER (usa) / FUMING MOUTH (usa) / CELESTIAL SANCTUARY (uk) @ Rockhouse, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "26802f06e535a081a884",
+      "guid": "26802f06e535a081a884:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-c14b03026e9b0e6ffeb8-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://daishi-official.bandcamp.com/",
+            "name": "DAISHI"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/greyskiesahead",
+            "name": "GREY SKIES AHEAD"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/defbcmusic/",
+            "name": "DEF BC"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-05",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Stoner Metal"
+          ]
+        },
+        "id": "c14b03026e9b0e6ffeb8",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "DAISHI",
+            "url": "https://daishi-official.bandcamp.com/"
+          },
+          {
+            "label": "GREY SKIES AHEAD",
+            "url": "https://www.facebook.com/greyskiesahead"
+          },
+          {
+            "label": "DEF BC",
+            "url": "https://www.instagram.com/defbcmusic/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/daishi-grey-skies-ahead-def-bc-qakie6"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.02.: DAISHI / GREY SKIES AHEAD / DEF BC @ Rockhouse, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "c14b03026e9b0e6ffeb8",
+      "guid": "c14b03026e9b0e6ffeb8:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-ea0c1d57b23cb63a584d-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "AUS",
+            "link": null,
+            "name": "THY ART IS MURDER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-14",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "ea0c1d57b23cb63a584d",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.02.: THY ART IS MURDER (aus) @ Rockhouse, Salzburg [cancelled.]",
+        "state": "Salzburg",
+        "status": "cancelled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "ea0c1d57b23cb63a584d",
+      "guid": "ea0c1d57b23cb63a584d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-39dab182736ae19079f7-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.spaintheband.com/",
+            "name": "SPAIN"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-15",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "39dab182736ae19079f7",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "SPAIN",
+            "url": "https://www.spaintheband.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/spain-us-hpjhkc"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.02.: SPAIN (usa) @ Rockhouse Bar, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "39dab182736ae19079f7",
+      "guid": "39dab182736ae19079f7:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-efe92728fc7afb4336cf-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://romesband.bandcamp.com/",
+            "name": "ROMES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-25",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "efe92728fc7afb4336cf",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "ROMES",
+            "url": "https://romesband.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/romes-ca-0efi8t"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "25.02.: ROMES (can) @ Rockhouse Bar, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "efe92728fc7afb4336cf",
+      "guid": "efe92728fc7afb4336cf:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-a7e6cb8d42845f2ee699-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://dustbolt.bandcamp.com/music",
+            "name": "DUST BOLT"
+          },
+          {
+            "country": "D",
+            "link": "https://battlecreek.bandcamp.com/music",
+            "name": "BATTLECREEK"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-26",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "a7e6cb8d42845f2ee699",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "DUST BOLT",
+            "url": "https://dustbolt.bandcamp.com/music"
+          },
+          {
+            "label": "BATTLECREEK",
+            "url": "https://battlecreek.bandcamp.com/music"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/dust-bolt-de-battlecreek-de-k6v30h"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "26.02.: DUST BOLT (d) / BATTLECREEK (d) @ Rockhouse Bar, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "a7e6cb8d42845f2ee699",
+      "guid": "a7e6cb8d42845f2ee699:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-d0d8b05f651ac3587ca9-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.franzfuexe.at/",
+            "name": "FRANZ FUEXE"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/theaeth",
+            "name": "The ÄTH"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/gnaed_punx/",
+            "name": "GNÆD"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-03-06",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Hardcore",
+          "source": "lastfm",
+          "subgenres": [
+            "Hardcore Punk"
+          ]
+        },
+        "id": "d0d8b05f651ac3587ca9",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "FRANZ FUEXE",
+            "url": "https://www.franzfuexe.at/"
+          },
+          {
+            "label": "The ÄTH",
+            "url": "https://www.facebook.com/theaeth"
+          },
+          {
+            "label": "GNÆD",
+            "url": "https://www.instagram.com/gnaed_punx/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2216991052358797/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "06.03.: FRANZ FUEXE / The ÄTH / GNÆD @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "d0d8b05f651ac3587ca9",
+      "guid": "d0d8b05f651ac3587ca9:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-831db67db32c19f0095f-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/DownsetLA",
+            "name": "DOWNSET"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-09",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "831db67db32c19f0095f",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "DOWNSET",
+            "url": "https://www.facebook.com/DownsetLA"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4532987796844806"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.03.: DOWNSET (usa) @ Weberknecht, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Weberknecht"
+      },
+      "event_id": "831db67db32c19f0095f",
+      "guid": "831db67db32c19f0095f:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-08832192b3b717145062-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/steamingsatellites/",
+            "name": "STEAMING SATELLITES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-03-17",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Rock",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "08832192b3b717145062",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "STEAMING SATELLITES",
+            "url": "https://www.facebook.com/steamingsatellites/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/steaming-satellites-at-tulhgk"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "17.03.: STEAMING SATELLITES @ Rockhouse, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "08832192b3b717145062",
+      "guid": "08832192b3b717145062:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-37b170bc18493f3c7817-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CZE",
+            "link": "https://www.facebook.com/profile.php?id=61579413964752",
+            "name": "ELECTROMAGNETIC MANTRA"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/thefabulousdanes",
+            "name": "The Fabulous DANES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-14",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "37b170bc18493f3c7817",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "ELECTROMAGNETIC MANTRA",
+            "url": "https://www.facebook.com/profile.php?id=61579413964752"
+          },
+          {
+            "label": "The Fabulous DANES",
+            "url": "https://www.facebook.com/thefabulousdanes"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/911407308696507"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.04.: ELECTROMAGNETIC MANTRA (cze) / The Fabulous DANES @ Café Carina, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Café Carina"
+      },
+      "event_id": "37b170bc18493f3c7817",
+      "guid": "37b170bc18493f3c7817:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-50976afb30d1872b9bc3-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "NED",
+            "link": "https://goddethroned.com/",
+            "name": "GOD DETHRONED"
+          },
+          {
+            "country": "BEL",
+            "link": "https://carnation.bandcamp.com/",
+            "name": "CARNATION"
+          },
+          {
+            "country": "USA",
+            "link": "https://hirax.bandcamp.com/music",
+            "name": "HIRAX"
+          },
+          {
+            "country": null,
+            "link": "https://reekofdeath.bandcamp.com/",
+            "name": "REEK IS DEAD"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Vöcklabruck",
+        "event_date": "2027-04-17",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "50976afb30d1872b9bc3",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "GOD DETHRONED",
+            "url": "https://goddethroned.com/"
+          },
+          {
+            "label": "CARNATION",
+            "url": "https://carnation.bandcamp.com/"
+          },
+          {
+            "label": "HIRAX",
+            "url": "https://hirax.bandcamp.com/music"
+          },
+          {
+            "label": "REEK IS DEAD",
+            "url": "https://reekofdeath.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.abt-events.at/otg"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "17.04.: GOD DETHRONED (ned) / CARNATION (bel) / HIRAX (usa) / REEK IS DEAD u.a. @ OKH, Vöcklabruck [web]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "OKH"
+      },
+      "event_id": "50976afb30d1872b9bc3",
+      "guid": "50976afb30d1872b9bc3:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-50e16280d975670c7c3a-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.nikkihillrocks.com/",
+            "name": "Nikki Hill"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-05-03",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "50e16280d975670c7c3a",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "Nikki Hill",
+            "url": "https://www.nikkihillrocks.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/nikki-hill-dh5g0h"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.05.: Nikki Hill (usa) @ Rockhouse Bar, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "50e16280d975670c7c3a",
+      "guid": "50e16280d975670c7c3a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3478fd16754054e02aa7-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "JPN",
+            "link": "https://shonenknife.net/",
+            "name": "SHONEN KNIFE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Wien",
+        "event_date": "2027-05-11",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3478fd16754054e02aa7",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "SHONEN KNIFE",
+            "url": "https://shonenknife.net/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1094369310289119/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "11.05.: SHONEN KNIFE (jpn) @ Arena (kl. Halle), Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (kl. Halle)"
+      },
+      "event_id": "3478fd16754054e02aa7",
+      "guid": "3478fd16754054e02aa7:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e1534e2874f4b030d8f9-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/anda_morts/",
+            "name": "Anda Morts"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-05-13",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "e1534e2874f4b030d8f9",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "Anda Morts",
+            "url": "https://www.instagram.com/anda_morts/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/anda-morts-at-rsaggr"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "13.05.: Anda Morts @ Rockhouse, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "e1534e2874f4b030d8f9",
+      "guid": "e1534e2874f4b030d8f9:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3db08a6136881b2c68cb-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.facebook.com/CBP444/",
+            "name": "CRIPPLED BLACK PHOENIX"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-05-18",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3db08a6136881b2c68cb",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "CRIPPLED BLACK PHOENIX",
+            "url": "https://www.facebook.com/CBP444/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.rockhouse.at/de/events/crippled-black-phoenix-uk-yf5tgu"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "18.05.: CRIPPLED BLACK PHOENIX (uk) @ Rockhouse, Salzburg [web]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "3db08a6136881b2c68cb",
+      "guid": "3db08a6136881b2c68cb:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-46590d0e076014c6e366-1",
+      "changes": {},
+      "detected_at": "2026-12-16T13:29:57.475455+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/suicidemachinesdetroit/",
+            "name": "The SUICIDE MACHINES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-16T13:29:57.475455+00:00",
+        "city": "Graz",
+        "event_date": "2027-06-12",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Ska Punk"
+          ]
+        },
+        "id": "46590d0e076014c6e366",
+        "last_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "links": [
+          {
+            "label": "The SUICIDE MACHINES",
+            "url": "https://www.facebook.com/suicidemachinesdetroit/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1159951327070472/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.06.: The SUICIDE MACHINES (usa) @ Music-House, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Music-House"
+      },
+      "event_id": "46590d0e076014c6e366",
+      "guid": "46590d0e076014c6e366:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-c54d5c4d527cd2835060-2",
       "changes": {
