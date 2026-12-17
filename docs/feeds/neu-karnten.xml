@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:29:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:28:40 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-karnten.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: GUYOÐ, VxPxOxAxAxWxAxMxC, KARDROZ – Klagenfurt</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f778472cc95adf4cdccf-2</link>
+      <guid isPermaLink="false">f778472cc95adf4cdccf:2</guid>
+      <pubDate>Thu, 17 Dec 2026 08:28:40 +0000</pubDate>
+      <description>2027-01-02 · Ventil,  Klagenfurt · Kärnten · Line-up: GUYOÐ · VxPxOxAxAxWxAxMxC KARDROZ → GUYOÐ · VxPxOxAxAxWxAxMxC · KARDROZ</description>
+    </item>
     <item>
       <title>Neu: NIRVANA-SI, TRAUMA CENTRUM SÜD, ECHO, JPT – Klagenfurt</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-09fdd5c7564533093e48-1</link>

@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:29:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:28:40 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-oberosterreich.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: PILORI, BIM – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f138644d6151f87cff1b-2</link>
+      <guid isPermaLink="false">f138644d6151f87cff1b:2</guid>
+      <pubDate>Thu, 17 Dec 2026 08:28:40 +0000</pubDate>
+      <description>2027-02-09 · Secret Location,  Linz · Oberösterreich · Line-up: PILORI → PILORI · BIM</description>
+    </item>
     <item>
       <title>Neu: GOD DETHRONED, CARNATION, HIRAX, REEK IS DEAD – Vöcklabruck</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-50976afb30d1872b9bc3-1</link>
@@ -699,13 +706,6 @@
       <guid isPermaLink="false">ab154daa476bbcf05812:1</guid>
       <pubDate>Sat, 10 Oct 2026 08:30:36 +0000</pubDate>
       <description>2026-10-28 · Posthof,  Linz · Oberösterreich · Line-up: MY UGLY CLEMENTINE → MY UGLY CLEMENTINE · DE VU · MONOPLASTIC</description>
-    </item>
-    <item>
-      <title>Neu: ETERNITY AGAIN, OH NON, Daniel B, COUSCOUS A COLAZIONE – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-71660e1ce323a59c22e9-1</link>
-      <guid isPermaLink="false">71660e1ce323a59c22e9:1</guid>
-      <pubDate>Sat, 10 Oct 2026 08:30:36 +0000</pubDate>
-      <description>2026-10-29 · Posthof,  Linz · Oberösterreich</description>
     </item>
   </channel>
 </rss>
