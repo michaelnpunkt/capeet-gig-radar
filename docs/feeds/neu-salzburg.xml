@@ -5,7 +5,7 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:18:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:13:01 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-salzburg.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Neu: TULSADOOM, DEATHFUCKOASCHZIPFI – Salzburg</title>
@@ -405,13 +405,6 @@
       <guid isPermaLink="false">44a1b39d91a92c22221b:1</guid>
       <pubDate>Wed, 23 Sep 2026 07:46:24 +0000</pubDate>
       <description>2026-11-25 · Rockhouse Bar,  Salzburg · Salzburg · Line-up: WIDOWSPEAK → WIDOWSPEAK · John Andrews &amp; The YAWNS</description>
-    </item>
-    <item>
-      <title>Geändert: KENNY KENNY OH OH, BILCH – Salzburg</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1fb612394672f15037b3-2</link>
-      <guid isPermaLink="false">1fb612394672f15037b3:2</guid>
-      <pubDate>Sun, 20 Sep 2026 07:44:57 +0000</pubDate>
-      <description>2026-10-24 · Galerie 5020,  Salzburg · Salzburg · Line-up: KENNY KENNY OH OH → KENNY KENNY OH OH · BILCH</description>
     </item>
   </channel>
 </rss>
