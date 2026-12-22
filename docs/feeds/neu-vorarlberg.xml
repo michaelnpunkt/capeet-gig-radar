@@ -5,8 +5,36 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-vorarlberg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Abgesagt: FISCHER-Z – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-23408f31924ed7f59264-1</link>
+      <guid isPermaLink="false">23408f31924ed7f59264:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-02-28 · Conrad Sohm,  Dornbirn · Vorarlberg · Status: angekündigt → abgesagt</description>
+    </item>
+    <item>
+      <title>Neu: HIGH FADE – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7b516c3519f909b5bbc0-1</link>
+      <guid isPermaLink="false">7b516c3519f909b5bbc0:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-04-03 · Conrad Sohm,  Dornbirn · Vorarlberg</description>
+    </item>
+    <item>
+      <title>Neu: SILVERSTEIN, CURRENTS – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7d6d9525d6b255ea9883-1</link>
+      <guid isPermaLink="false">7d6d9525d6b255ea9883:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-06-09 · Conrad Sohm,  Dornbirn · Vorarlberg</description>
+    </item>
+    <item>
+      <title>Neu: FISCHER-Z – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-777542edc1e86805c351-1</link>
+      <guid isPermaLink="false">777542edc1e86805c351:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-11-18 · Conrad Sohm,  Dornbirn · Vorarlberg</description>
+    </item>
     <item>
       <title>Neu: The AMITY AFFLICTION, FIT FOR A KING, GIDEON – Dornbirn</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-45cd31150f2983ca55ef-1</link>

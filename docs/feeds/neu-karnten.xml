@@ -5,7 +5,7 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-karnten.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Geändert: GUYOÐ, VxPxOxAxAxWxAxMxC, KARDROZ – Klagenfurt</title>
@@ -111,13 +111,6 @@
       <guid isPermaLink="false">0a1a5154932fd96c6be8:1</guid>
       <pubDate>Sat, 10 Oct 2026 08:30:36 +0000</pubDate>
       <description>2026-11-21 · Kwadrat,  Klagenfurt · Kärnten</description>
-    </item>
-    <item>
-      <title>Geändert: Schirenc plays PUNGENT STENCH, NECROSOPHY, The DEVASTATION – Wolfsberg</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-784b1c3f4b8cacf8b45c-1</link>
-      <guid isPermaLink="false">784b1c3f4b8cacf8b45c:1</guid>
-      <pubDate>Wed, 23 Sep 2026 07:46:24 +0000</pubDate>
-      <description>2026-11-07 · JUZ,  Wolfsberg · Kärnten · Line-up: Schirenc plays PUNGENT STENCH · NECROSOPHY → Schirenc plays PUNGENT STENCH · NECROSOPHY · The DEVASTATION</description>
     </item>
   </channel>
 </rss>

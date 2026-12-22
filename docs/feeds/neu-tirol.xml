@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: HIGH FADE – Imst</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2f85826719303ed77016-1</link>
+      <guid isPermaLink="false">2f85826719303ed77016:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-04-02 · Stadtbühne,  Imst · Tirol</description>
+    </item>
     <item>
       <title>Neu: DAISYCHAIN – Innsbruck</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f13ae69253dbce2845b5-1</link>

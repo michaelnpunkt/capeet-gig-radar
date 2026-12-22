@@ -5,8 +5,218 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: TULSADOOM, HELLRAZORS, DEATHFUCKOASCHZIPFI – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-baa4dfb04eb3031eccd2-2</link>
+      <guid isPermaLink="false">baa4dfb04eb3031eccd2:2</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-01-08 · Rockhouse Bar,  Salzburg · Salzburg · Line-up: TULSADOOM · DEATHFUCKOASCHZIPFI → TULSADOOM · HELLRAZORS · DEATHFUCKOASCHZIPFI</description>
+    </item>
+    <item>
+      <title>Neu: TEETH OUT, NO HALF MEASURES, YIELD POINT – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-399d58abbf0b9fb505ec-1</link>
+      <guid isPermaLink="false">399d58abbf0b9fb505ec:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-01-19 · Secret Location,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: PARC DE TRIOMPHE, LAUT FRAGEN – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e4000e94927f25cddb5d-1</link>
+      <guid isPermaLink="false">e4000e94927f25cddb5d:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-01-21 · WienMuseum,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: ORANGE GONE, Lisa Pulsatilla – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a58efeff764d6587be7a-1</link>
+      <guid isPermaLink="false">a58efeff764d6587be7a:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-01-23 · Lucia,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: WILMNA, PÁNICO, BUNSKI – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-963426f5d8b6306eb75b-1</link>
+      <guid isPermaLink="false">963426f5d8b6306eb75b:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-01-29 · Loop,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Abgesagt: FISCHER-Z – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d92afa29a3370c104d9e-1</link>
+      <guid isPermaLink="false">d92afa29a3370c104d9e:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-02-25 · Arena (gr. Halle),  Wien · Wien · Status: angekündigt → abgesagt</description>
+    </item>
+    <item>
+      <title>Abgesagt: FISCHER-Z – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-ef3de2a79616ad15cfda-1</link>
+      <guid isPermaLink="false">ef3de2a79616ad15cfda:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-02-26 · Orpheum,  Graz · Steiermark · Status: angekündigt → abgesagt</description>
+    </item>
+    <item>
+      <title>Abgesagt: FISCHER-Z – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-fdbb805df4151bb3ce15-1</link>
+      <guid isPermaLink="false">fdbb805df4151bb3ce15:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-02-27 · Rockhouse,  Salzburg · Salzburg · Status: angekündigt → abgesagt</description>
+    </item>
+    <item>
+      <title>Abgesagt: FISCHER-Z – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-23408f31924ed7f59264-1</link>
+      <guid isPermaLink="false">23408f31924ed7f59264:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-02-28 · Conrad Sohm,  Dornbirn · Vorarlberg · Status: angekündigt → abgesagt</description>
+    </item>
+    <item>
+      <title>Neu: Ted Milton – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a40460576abeee936382-1</link>
+      <guid isPermaLink="false">a40460576abeee936382:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-03-10 · rhiz,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: GRIMMING – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-37d57c09382d3f847220-1</link>
+      <guid isPermaLink="false">37d57c09382d3f847220:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-03-26 · Rockhouse Bar,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: Die PARTIE, BLANK OUT, NO BRAIDS, STUMBLING POLITELY – Wels</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7f0d7d5a71ca008828f9-1</link>
+      <guid isPermaLink="false">7f0d7d5a71ca008828f9:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-03-27 · A. Schl8hof,  Wels · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: HIGH FADE – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-331248b340395578dc54-1</link>
+      <guid isPermaLink="false">331248b340395578dc54:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-03-31 · Stadtwerkstatt,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: HIGH FADE – Imst</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2f85826719303ed77016-1</link>
+      <guid isPermaLink="false">2f85826719303ed77016:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-04-02 · Stadtbühne,  Imst · Tirol</description>
+    </item>
+    <item>
+      <title>Neu: HIGH FADE – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7b516c3519f909b5bbc0-1</link>
+      <guid isPermaLink="false">7b516c3519f909b5bbc0:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-04-03 · Conrad Sohm,  Dornbirn · Vorarlberg</description>
+    </item>
+    <item>
+      <title>Neu: PSYCHLONA, STONETREE – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3002bc93d6076f4cf5e6-1</link>
+      <guid isPermaLink="false">3002bc93d6076f4cf5e6:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-04-23 · Stadtwerkstatt,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: ENDE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bed446dbd3a78fa937c1-1</link>
+      <guid isPermaLink="false">bed446dbd3a78fa937c1:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-05-14 · B72,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: ENDE – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-845b78b1a222b16a1399-1</link>
+      <guid isPermaLink="false">845b78b1a222b16a1399:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-05-15 · Stadtwerkstatt,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: Dion Lunadon, SMIRK – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b86dd843415190dd61e9-1</link>
+      <guid isPermaLink="false">b86dd843415190dd61e9:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-05-18 · Chelsea,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: BATTLE RUINS – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e2e9d7238a24cb76ebf4-1</link>
+      <guid isPermaLink="false">e2e9d7238a24cb76ebf4:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-05-21 · Kapu,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: STEAMING SATELLITES – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-31bfb2a31456a67fd08a-1</link>
+      <guid isPermaLink="false">31bfb2a31456a67fd08a:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-06-03 · Metropol,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: SILVERSTEIN, CURRENTS – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7d6d9525d6b255ea9883-1</link>
+      <guid isPermaLink="false">7d6d9525d6b255ea9883:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-06-09 · Conrad Sohm,  Dornbirn · Vorarlberg</description>
+    </item>
+    <item>
+      <title>Neu: AVENGERS – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-efb4b0a5def830e29950-1</link>
+      <guid isPermaLink="false">efb4b0a5def830e29950:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-07-01 · Chelsea,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: TEER – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5b6984cea9b802bbd01a-1</link>
+      <guid isPermaLink="false">5b6984cea9b802bbd01a:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-10-01 · Lucia,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: BLOODBATH, ROTTING CHRIST, PERCHTA, SUNKEN, VENATOR – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3d794c64ddf7f574cf97-1</link>
+      <guid isPermaLink="false">3d794c64ddf7f574cf97:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-10-09 · Arena,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: ENDLESS WELLNESS – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a7df812e702285235e29-1</link>
+      <guid isPermaLink="false">a7df812e702285235e29:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-10-25 · Konzerthaus,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: FISCHER-Z – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-eeaf45db15063f7dbba1-1</link>
+      <guid isPermaLink="false">eeaf45db15063f7dbba1:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-11-15 · Arena (gr. Halle),  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: FISCHER-Z – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-50b15bf3e02b047d85ab-1</link>
+      <guid isPermaLink="false">50b15bf3e02b047d85ab:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-11-16 · Orpheum,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: FISCHER-Z – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-efd83099f0465baabee2-1</link>
+      <guid isPermaLink="false">efd83099f0465baabee2:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-11-17 · Rockhouse,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: FISCHER-Z – Dornbirn</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-777542edc1e86805c351-1</link>
+      <guid isPermaLink="false">777542edc1e86805c351:1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:40 +0000</pubDate>
+      <description>2027-11-18 · Conrad Sohm,  Dornbirn · Vorarlberg</description>
+    </item>
     <item>
       <title>Geändert: CIOS, SPUCKSTRUDEL, 90 – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a74e0383cb91ef8fa1ab-4</link>
@@ -496,216 +706,6 @@
       <guid isPermaLink="false">46590d0e076014c6e366:1</guid>
       <pubDate>Wed, 16 Dec 2026 13:29:57 +0000</pubDate>
       <description>2027-06-12 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Geändert: EYEMASTER, SHA'AR, DESEASED – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c54d5c4d527cd2835060-2</link>
-      <guid isPermaLink="false">c54d5c4d527cd2835060:2</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-03-13 · Arena-Beisl,  Wien · Wien · Line-up: EYEMASTER · SHA'AR → EYEMASTER · SHA'AR · DESEASED</description>
-    </item>
-    <item>
-      <title>Neu: GRAND HOTEL SCHILLING, Sacs &amp; The BRUSSEL SPROUTS, Maxi Nagl – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b6577ac8ede9f0886064-1</link>
-      <guid isPermaLink="false">b6577ac8ede9f0886064:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2026-12-17 · Lucia,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: MAIRA, The ELEPHANT TRACKS – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-03a9ba3ba39155e99782-1</link>
-      <guid isPermaLink="false">03a9ba3ba39155e99782:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2026-12-17 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: REST IN PUNK, MISOPHONIAC – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1a0a9b869c23559ddaaf-1</link>
-      <guid isPermaLink="false">1a0a9b869c23559ddaaf:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2026-12-19 · Musikschafferei, Am Winterhafen 1, 4040 Linz · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Neu: NIRVANA-SI, TRAUMA CENTRUM SÜD, ECHO, JPT – Klagenfurt</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-09fdd5c7564533093e48-1</link>
-      <guid isPermaLink="false">09fdd5c7564533093e48:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2026-12-26 · Zoo Club,  Klagenfurt · Kärnten</description>
-    </item>
-    <item>
-      <title>Neu: LELEE – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-11c1ee4380920acd24db-1</link>
-      <guid isPermaLink="false">11c1ee4380920acd24db:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-07 · Lucia,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: CALORIS IMPACT, REIGN OF VERMIN, BRUTE SIREN – Salzburg</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a935dd2af6a80a45f493-1</link>
-      <guid isPermaLink="false">a935dd2af6a80a45f493:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-09 · Rockhouse Bar,  Salzburg · Salzburg</description>
-    </item>
-    <item>
-      <title>Geändert: LIKE ELEPHANTS, LE_MOL – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-04248742e08aa14b2a3a-1</link>
-      <guid isPermaLink="false">04248742e08aa14b2a3a:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-15 · Kramladen,  Wien · Wien · Line-up: LIKE ELEPHANTS → LIKE ELEPHANTS · LE_MOL</description>
-    </item>
-    <item>
-      <title>Neu: Das FREIE ENERGIE BAND, ORA ET LABORA, PEACE VAULTS – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-028a3c21e1034ab20cbe-1</link>
-      <guid isPermaLink="false">028a3c21e1034ab20cbe:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-16 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: DIRTYWINK, CORNFLEX – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-30ffbf2adc9735e5d423-1</link>
-      <guid isPermaLink="false">30ffbf2adc9735e5d423:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-16 · Arena-Beisl,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: MANIC DAYS, GUSH VALLEY, SATORI DEVILS – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-12e16411fb376a17a660-1</link>
-      <guid isPermaLink="false">12e16411fb376a17a660:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-16 · Lucia,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: SARCASM SYNDROME, BLACK REVELATION – Innsbruck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9e1c16f8f7d439989d31-1</link>
-      <guid isPermaLink="false">9e1c16f8f7d439989d31:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-16 · p.m.k.,  Innsbruck · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: Christian Fetish, Medina – Kufstein</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-49260a8e83a79a0523f2-1</link>
-      <guid isPermaLink="false">49260a8e83a79a0523f2:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-22 · Kulturfabrik,  Kufstein · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: MINDCURSE – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d8271043df4922060dd0-1</link>
-      <guid isPermaLink="false">d8271043df4922060dd0:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-30 · Arena-Beisl,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: UNVIÂR, DRAUGR, VERBA SERPENTIS, DISMAL LUMENTIS – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d8d1929dedaaf32ce213-1</link>
-      <guid isPermaLink="false">d8d1929dedaaf32ce213:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-01-30 · Escape,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: KUTE, VIOLET BLOOM, SWELLE – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f0f3ba865a772a4c466c-1</link>
-      <guid isPermaLink="false">f0f3ba865a772a4c466c:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-03 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: WESEN, TIRED. – St. Johann in Tirol</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b6fb6bc0093c72447c47-1</link>
-      <guid isPermaLink="false">b6fb6bc0093c72447c47:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-06 · Alte Gerberei,  St. Johann in Tirol · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: YAROSTAN, MALIŠA BAHAT, MOTHER, RIVERS RUN DRY, FARBENBLIND, MEZOKAYN – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a2e540054a2d3e1d47c5-1</link>
-      <guid isPermaLink="false">a2e540054a2d3e1d47c5:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-12 · Explosiv,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: HEIDNIR, VERBA SERPENTIS, WESEN – Enns</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f29aa01380ab8b104e92-1</link>
-      <guid isPermaLink="false">f29aa01380ab8b104e92:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-19 · d'Zuckerfabrik,  Enns · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Neu: FURIOSA, TOMORROW FIRST, CURSED AND CALLING – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3ae5e7470b895cacc53d-1</link>
-      <guid isPermaLink="false">3ae5e7470b895cacc53d:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-26 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: ASAGRAUM, HANGOVER IN MINSK, SCHWARZES EDELWEISS – Landeck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9248a9f1137fe0da4e33-1</link>
-      <guid isPermaLink="false">9248a9f1137fe0da4e33:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-27 · Altes Kino,  Landeck · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: GOULAG, STUHLKREIS, The OBSESSIONS, APÉRO – Innsbruck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-70afec667e73da7929bc-1</link>
-      <guid isPermaLink="false">70afec667e73da7929bc:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-02-27 · p.m.k.,  Innsbruck · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: GIANT SAND &amp; The DESOTO CAUCUS – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-556ffbfc48170fc3332c-1</link>
-      <guid isPermaLink="false">556ffbfc48170fc3332c:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-03-02 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: KUHN FU – Kufstein</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-beb7887e0987d146b8cd-1</link>
-      <guid isPermaLink="false">beb7887e0987d146b8cd:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-03-12 · Kulturfabrik Bar,  Kufstein · Tirol</description>
-    </item>
-    <item>
-      <title>Neu: ANTAGONIZERS ATL, REMDIK – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7d9bf24eab696f55d365-1</link>
-      <guid isPermaLink="false">7d9bf24eab696f55d365:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-03-19 · Arena-Beisl,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: MATERAZI FUTURE CLUB – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8c27276afa57c5df668f-1</link>
-      <guid isPermaLink="false">8c27276afa57c5df668f:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-03-31 · Kramladen,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: VIOLENCIA, STRAFPLANET, GRANTIG – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-490aaacb6913b3d5234a-1</link>
-      <guid isPermaLink="false">490aaacb6913b3d5234a:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-04-01 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: JUICEBOX, INDOCTRINATE, VIOLET BLOOM – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-028c2f2df697624a0caf-1</link>
-      <guid isPermaLink="false">028c2f2df697624a0caf:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-04-02 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: END OF GREEN – Enns</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5254d051a30198d1d160-1</link>
-      <guid isPermaLink="false">5254d051a30198d1d160:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-04-03 · d'Zuckerfabrik,  Enns · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Neu: DO NOTHING – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c34fb0b0567fdef04998-1</link>
-      <guid isPermaLink="false">c34fb0b0567fdef04998:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-04-20 · Chelsea,  Wien · Wien</description>
     </item>
   </channel>
 </rss>

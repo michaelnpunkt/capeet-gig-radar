@@ -1,6 +1,1642 @@
 {
-  "generated_at": "2026-12-21T08:57:24.201080+00:00",
+  "generated_at": "2026-12-22T08:56:40.123564+00:00",
   "revisions": [
+    {
+      "anchor": "change-baa4dfb04eb3031eccd2-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "TULSADOOM"
+            },
+            {
+              "name": "DEATHFUCKOASCHZIPFI"
+            }
+          ],
+          "to": [
+            {
+              "name": "TULSADOOM"
+            },
+            {
+              "name": "HELLRAZORS"
+            },
+            {
+              "name": "DEATHFUCKOASCHZIPFI"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/Tulsadoom",
+            "name": "TULSADOOM"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/metalbastards",
+            "name": "HELLRAZORS"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/deathfuckoaschzipfi/",
+            "name": "DEATHFUCKOASCHZIPFI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-01-08",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Thrash Metal"
+          ]
+        },
+        "id": "baa4dfb04eb3031eccd2",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "TULSADOOM",
+            "url": "https://www.facebook.com/Tulsadoom"
+          },
+          {
+            "label": "HELLRAZORS",
+            "url": "https://www.facebook.com/metalbastards"
+          },
+          {
+            "label": "DEATHFUCKOASCHZIPFI",
+            "url": "https://www.instagram.com/deathfuckoaschzipfi/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/974163625312792"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "08.01.: TULSADOOM / HELLRAZORS / DEATHFUCKOASCHZIPFI @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "baa4dfb04eb3031eccd2",
+      "guid": "baa4dfb04eb3031eccd2:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-399d58abbf0b9fb505ec-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://teethout.bandcamp.com/",
+            "name": "TEETH OUT"
+          },
+          {
+            "country": "BUL",
+            "link": "https://nohalfmeasureshc.bandcamp.com/",
+            "name": "NO HALF MEASURES"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/yieldpointband/",
+            "name": "YIELD POINT"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Linz",
+        "event_date": "2027-01-19",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Hardcore",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "399d58abbf0b9fb505ec",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "TEETH OUT",
+            "url": "https://teethout.bandcamp.com/"
+          },
+          {
+            "label": "NO HALF MEASURES",
+            "url": "https://nohalfmeasureshc.bandcamp.com/"
+          },
+          {
+            "label": "YIELD POINT",
+            "url": "https://www.instagram.com/yieldpointband/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "19.01.: TEETH OUT (d) / NO HALF MEASURES (bul) / YIELD POINT @ Secret Location, Linz",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Secret Location"
+      },
+      "event_id": "399d58abbf0b9fb505ec",
+      "guid": "399d58abbf0b9fb505ec:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e4000e94927f25cddb5d-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.triomphe.at/",
+            "name": "PARC DE TRIOMPHE"
+          },
+          {
+            "country": null,
+            "link": "https://lautfragen.bandcamp.com/",
+            "name": "LAUT FRAGEN"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-21",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "e4000e94927f25cddb5d",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "PARC DE TRIOMPHE",
+            "url": "https://www.triomphe.at/"
+          },
+          {
+            "label": "LAUT FRAGEN",
+            "url": "https://lautfragen.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.wienmuseum.at/event/3769"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "21.01.: 50 Jahre Chuzpe feat. PARC DE TRIOMPHE / LAUT FRAGEN @ WienMuseum, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": "50 Jahre Chuzpe",
+        "venue": "WienMuseum"
+      },
+      "event_id": "e4000e94927f25cddb5d",
+      "guid": "e4000e94927f25cddb5d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-a58efeff764d6587be7a-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://orangegone.bandcamp.com/",
+            "name": "ORANGE GONE"
+          },
+          {
+            "country": null,
+            "link": "https://pulsatillalisa.bandcamp.com/",
+            "name": "Lisa Pulsatilla"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-23",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "a58efeff764d6587be7a",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "ORANGE GONE",
+            "url": "https://orangegone.bandcamp.com/"
+          },
+          {
+            "label": "Lisa Pulsatilla",
+            "url": "https://pulsatillalisa.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "23.01.: ORANGE GONE / Lisa Pulsatilla @ Lucia, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Lucia"
+      },
+      "event_id": "a58efeff764d6587be7a",
+      "guid": "a58efeff764d6587be7a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-963426f5d8b6306eb75b-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/wilmna_band/",
+            "name": "WILMNA"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/panico.official/",
+            "name": "PÁNICO"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/bunski_music",
+            "name": "BUNSKI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-29",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "963426f5d8b6306eb75b",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "WILMNA",
+            "url": "https://www.instagram.com/wilmna_band/"
+          },
+          {
+            "label": "PÁNICO",
+            "url": "https://www.instagram.com/panico.official/"
+          },
+          {
+            "label": "BUNSKI",
+            "url": "https://www.instagram.com/bunski_music"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "29.01.: WILMNA / PÁNICO / BUNSKI @ Loop, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Loop"
+      },
+      "event_id": "963426f5d8b6306eb75b",
+      "guid": "963426f5d8b6306eb75b:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-d92afa29a3370c104d9e-1",
+      "changes": {
+        "status": {
+          "from": "scheduled",
+          "to": "cancelled"
+        }
+      },
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "cancelled",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": null,
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-25",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "d92afa29a3370c104d9e",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "25.02.: FISCHER-Z (uk) @ Arena (gr. Halle), Wien [cancelled.] [neu: 15.11.]",
+        "state": "Wien",
+        "status": "cancelled",
+        "title": null,
+        "venue": "Arena (gr. Halle)"
+      },
+      "event_id": "d92afa29a3370c104d9e",
+      "guid": "d92afa29a3370c104d9e:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-ef3de2a79616ad15cfda-1",
+      "changes": {
+        "status": {
+          "from": "scheduled",
+          "to": "cancelled"
+        }
+      },
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "cancelled",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": null,
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Graz",
+        "event_date": "2027-02-26",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "ef3de2a79616ad15cfda",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "26.02.: FISCHER-Z (uk) @ Orpheum, Graz [cancelled.] [neu: 16.11.]",
+        "state": "Steiermark",
+        "status": "cancelled",
+        "title": null,
+        "venue": "Orpheum"
+      },
+      "event_id": "ef3de2a79616ad15cfda",
+      "guid": "ef3de2a79616ad15cfda:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-fdbb805df4151bb3ce15-1",
+      "changes": {
+        "status": {
+          "from": "scheduled",
+          "to": "cancelled"
+        }
+      },
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "cancelled",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": null,
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-02-27",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "fdbb805df4151bb3ce15",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "27.02.: FISCHER-Z (uk) @ Rockhouse, Salzburg [cancelled.] [neu: 17.11.]",
+        "state": "Salzburg",
+        "status": "cancelled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "fdbb805df4151bb3ce15",
+      "guid": "fdbb805df4151bb3ce15:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-23408f31924ed7f59264-1",
+      "changes": {
+        "status": {
+          "from": "scheduled",
+          "to": "cancelled"
+        }
+      },
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "cancelled",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": null,
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": true,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-02-28",
+        "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "23408f31924ed7f59264",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.02.: FISCHER-Z (uk) @ Conrad Sohm, Dornbirn [cancelled.] [neu: 18.11.]",
+        "state": "Vorarlberg",
+        "status": "cancelled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "23408f31924ed7f59264",
+      "guid": "23408f31924ed7f59264:1",
+      "kind": "changed",
+      "revision": 1
+    },
+    {
+      "anchor": "change-a40460576abeee936382-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.tedmilton.net/",
+            "name": "Ted Milton"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-10",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "a40460576abeee936382",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "Ted Milton",
+            "url": "https://www.tedmilton.net/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.facebook.com/events/1513294923433338"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "10.03.: Ted Milton (uk) @ rhiz, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "rhiz"
+      },
+      "event_id": "a40460576abeee936382",
+      "guid": "a40460576abeee936382:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-37d57c09382d3f847220-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://grimming.bandcamp.com/",
+            "name": "GRIMMING"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-03-26",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal"
+          ]
+        },
+        "id": "37d57c09382d3f847220",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "GRIMMING",
+            "url": "https://grimming.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1547436467227574"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "26.03.: GRIMMING @ Rockhouse Bar, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse Bar"
+      },
+      "event_id": "37d57c09382d3f847220",
+      "guid": "37d57c09382d3f847220:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-7f0d7d5a71ca008828f9-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": null,
+            "name": "Die PARTIE"
+          },
+          {
+            "country": "CZE",
+            "link": "https://blankout.bandcamp.com/",
+            "name": "BLANK OUT"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/no_braids.band22/",
+            "name": "NO BRAIDS"
+          },
+          {
+            "country": null,
+            "link": "https://stumbling-politely.bandcamp.com/",
+            "name": "STUMBLING POLITELY"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wels",
+        "event_date": "2027-03-27",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "7f0d7d5a71ca008828f9",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "BLANK OUT",
+            "url": "https://blankout.bandcamp.com/"
+          },
+          {
+            "label": "NO BRAIDS",
+            "url": "https://www.instagram.com/no_braids.band22/"
+          },
+          {
+            "label": "STUMBLING POLITELY",
+            "url": "https://stumbling-politely.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "27.03.: Die PARTIE / BLANK OUT (cze) / NO BRAIDS / STUMBLING POLITELY @ A. Schl8hof, Wels",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "A. Schl8hof"
+      },
+      "event_id": "7f0d7d5a71ca008828f9",
+      "guid": "7f0d7d5a71ca008828f9:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-331248b340395578dc54-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.instagram.com/highfademusic",
+            "name": "HIGH FADE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Linz",
+        "event_date": "2027-03-31",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "331248b340395578dc54",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "HIGH FADE",
+            "url": "https://www.instagram.com/highfademusic"
+          },
+          {
+            "label": "[web]",
+            "url": "https://club.stwst.at/events/high-fade-twice-as-nice-tour-2027/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "31.03.: HIGH FADE (uk) @ Stadtwerkstatt, Linz [web]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadtwerkstatt"
+      },
+      "event_id": "331248b340395578dc54",
+      "guid": "331248b340395578dc54:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-2f85826719303ed77016-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.instagram.com/highfademusic",
+            "name": "HIGH FADE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Imst",
+        "event_date": "2027-04-02",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "2f85826719303ed77016",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "HIGH FADE",
+            "url": "https://www.instagram.com/highfademusic"
+          },
+          {
+            "label": "[web]",
+            "url": "https://www.stadtbuehne.at/programm/veranstaltung/high-fade-twice-as-nice-tour-2027/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "02.04.: HIGH FADE (uk) @ Stadtbühne, Imst [web]",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadtbühne"
+      },
+      "event_id": "2f85826719303ed77016",
+      "guid": "2f85826719303ed77016:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-7b516c3519f909b5bbc0-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://www.instagram.com/highfademusic",
+            "name": "HIGH FADE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-04-03",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "7b516c3519f909b5bbc0",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "HIGH FADE",
+            "url": "https://www.instagram.com/highfademusic"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2127402291198426/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.04.: HIGH FADE (uk) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "7b516c3519f909b5bbc0",
+      "guid": "7b516c3519f909b5bbc0:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3002bc93d6076f4cf5e6-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": null,
+            "name": "PSYCHLONA"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/stonetreemusic",
+            "name": "STONETREE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Linz",
+        "event_date": "2027-04-23",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3002bc93d6076f4cf5e6",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "STONETREE",
+            "url": "https://www.facebook.com/stonetreemusic"
+          },
+          {
+            "label": "[web]",
+            "url": "https://club.stwst.at/events/psychlona-stonetree/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "23.04.: PSYCHLONA (uk) / STONETREE @ Stadtwerkstatt, Linz [web]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadtwerkstatt"
+      },
+      "event_id": "3002bc93d6076f4cf5e6",
+      "guid": "3002bc93d6076f4cf5e6:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-bed446dbd3a78fa937c1-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://daswartenhateinende.bandcamp.com/",
+            "name": "ENDE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-05-14",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Black Metal"
+          ]
+        },
+        "id": "bed446dbd3a78fa937c1",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "ENDE",
+            "url": "https://daswartenhateinende.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1173780045179081/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.05.: ENDE @ B72, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "B72"
+      },
+      "event_id": "bed446dbd3a78fa937c1",
+      "guid": "bed446dbd3a78fa937c1:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-845b78b1a222b16a1399-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://daswartenhateinende.bandcamp.com/",
+            "name": "ENDE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Linz",
+        "event_date": "2027-05-15",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Black Metal"
+          ]
+        },
+        "id": "845b78b1a222b16a1399",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "ENDE",
+            "url": "https://daswartenhateinende.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://club.stwst.at/events/ende-trubel-und-grant-tour-2027/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.05.: ENDE @ Stadtwerkstatt, Linz [web]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadtwerkstatt"
+      },
+      "event_id": "845b78b1a222b16a1399",
+      "guid": "845b78b1a222b16a1399:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-b86dd843415190dd61e9-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "NZL/USA",
+            "link": "https://dionlunadon.bandcamp.com/music",
+            "name": "Dion Lunadon"
+          },
+          {
+            "country": "USA",
+            "link": "https://smirk1.bandcamp.com/",
+            "name": "SMIRK"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-05-18",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "b86dd843415190dd61e9",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "Dion Lunadon",
+            "url": "https://dionlunadon.bandcamp.com/music"
+          },
+          {
+            "label": "SMIRK",
+            "url": "https://smirk1.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/3754453048043613/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "18.05.: Dion Lunadon (nzl/usa) / SMIRK (usa) @ Chelsea, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Chelsea"
+      },
+      "event_id": "b86dd843415190dd61e9",
+      "guid": "b86dd843415190dd61e9:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e2e9d7238a24cb76ebf4-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://battleruins.bandcamp.com/",
+            "name": "BATTLE RUINS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Linz",
+        "event_date": "2027-05-21",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "e2e9d7238a24cb76ebf4",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "BATTLE RUINS",
+            "url": "https://battleruins.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "21.05.: BATTLE RUINS (usa) @ Kapu, Linz",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kapu"
+      },
+      "event_id": "e2e9d7238a24cb76ebf4",
+      "guid": "e2e9d7238a24cb76ebf4:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-31bfb2a31456a67fd08a-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/steamingsatellites/",
+            "name": "STEAMING SATELLITES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-06-03",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Rock",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "31bfb2a31456a67fd08a",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "STEAMING SATELLITES",
+            "url": "https://www.facebook.com/steamingsatellites/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2668928080222548/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.06.: STEAMING SATELLITES @ Metropol, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Metropol"
+      },
+      "event_id": "31bfb2a31456a67fd08a",
+      "guid": "31bfb2a31456a67fd08a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-7d6d9525d6b255ea9883-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://www.facebook.com/silversteinmusic",
+            "name": "SILVERSTEIN"
+          },
+          {
+            "country": "USA",
+            "link": "https://currentsofficial.com/",
+            "name": "CURRENTS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-06-09",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Hardcore",
+          "source": "lastfm",
+          "subgenres": [
+            "Hardcore Punk"
+          ]
+        },
+        "id": "7d6d9525d6b255ea9883",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "SILVERSTEIN",
+            "url": "https://www.facebook.com/silversteinmusic"
+          },
+          {
+            "label": "CURRENTS",
+            "url": "https://currentsofficial.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1893923058700739/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.06.: SILVERSTEIN (can) / CURRENTS (usa) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "7d6d9525d6b255ea9883",
+      "guid": "7d6d9525d6b255ea9883:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-efb4b0a5def830e29950-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "http://www.penelope.net/",
+            "name": "AVENGERS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-07-01",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "efb4b0a5def830e29950",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "AVENGERS",
+            "url": "http://www.penelope.net/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1057800590684067/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "01.07.: AVENGERS (usa) @ Chelsea, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Chelsea"
+      },
+      "event_id": "efb4b0a5def830e29950",
+      "guid": "efb4b0a5def830e29950:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-5b6984cea9b802bbd01a-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://teermusik.bandcamp.com/",
+            "name": "TEER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-10-01",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "5b6984cea9b802bbd01a",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "TEER",
+            "url": "https://teermusik.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1659109595679121/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "01.10.: TEER (d) @ Lucia, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Lucia"
+      },
+      "event_id": "5b6984cea9b802bbd01a",
+      "guid": "5b6984cea9b802bbd01a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3d794c64ddf7f574cf97-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "SWE",
+            "link": "https://bloodbath.bandcamp.com/",
+            "name": "BLOODBATH"
+          },
+          {
+            "country": "GRE",
+            "link": "https://www.rotting-christ.com/en",
+            "name": "ROTTING CHRIST"
+          },
+          {
+            "country": null,
+            "link": "https://perchta-official.bandcamp.com/",
+            "name": "PERCHTA"
+          },
+          {
+            "country": "DEN",
+            "link": "https://sunkendenmark.bandcamp.com/",
+            "name": "SUNKEN"
+          },
+          {
+            "country": null,
+            "link": "https://venatorsteelcity.bandcamp.com/",
+            "name": "VENATOR"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-10-09",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3d794c64ddf7f574cf97",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "BLOODBATH",
+            "url": "https://bloodbath.bandcamp.com/"
+          },
+          {
+            "label": "ROTTING CHRIST",
+            "url": "https://www.rotting-christ.com/en"
+          },
+          {
+            "label": "PERCHTA",
+            "url": "https://perchta-official.bandcamp.com/"
+          },
+          {
+            "label": "SUNKEN",
+            "url": "https://sunkendenmark.bandcamp.com/"
+          },
+          {
+            "label": "VENATOR",
+            "url": "https://venatorsteelcity.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1477948674530020/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.10.: BLOODBATH (swe) / ROTTING CHRIST (gre) / PERCHTA / SUNKEN (den) / VENATOR u.a. @ Arena, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena"
+      },
+      "event_id": "3d794c64ddf7f574cf97",
+      "guid": "3d794c64ddf7f574cf97:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-a7df812e702285235e29-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/endlesswellnesshallo/",
+            "name": "ENDLESS WELLNESS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-10-25",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "a7df812e702285235e29",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "ENDLESS WELLNESS",
+            "url": "https://www.instagram.com/endlesswellnesshallo/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1187550576951653/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "25.10.: ENDLESS WELLNESS @ Konzerthaus, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Konzerthaus"
+      },
+      "event_id": "a7df812e702285235e29",
+      "guid": "a7df812e702285235e29:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-eeaf45db15063f7dbba1-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://fischer-z.com/",
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Wien",
+        "event_date": "2027-11-15",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "eeaf45db15063f7dbba1",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "FISCHER-Z",
+            "url": "https://fischer-z.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1438174944090214/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.11.: FISCHER-Z (uk) @ Arena (gr. Halle), Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (gr. Halle)"
+      },
+      "event_id": "eeaf45db15063f7dbba1",
+      "guid": "eeaf45db15063f7dbba1:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-50b15bf3e02b047d85ab-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://fischer-z.com/",
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Graz",
+        "event_date": "2027-11-16",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "50b15bf3e02b047d85ab",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "FISCHER-Z",
+            "url": "https://fischer-z.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/954432550456284/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "16.11.: FISCHER-Z (uk) @ Orpheum, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Orpheum"
+      },
+      "event_id": "50b15bf3e02b047d85ab",
+      "guid": "50b15bf3e02b047d85ab:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-efd83099f0465baabee2-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://fischer-z.com/",
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-11-17",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "efd83099f0465baabee2",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "FISCHER-Z",
+            "url": "https://fischer-z.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1440706514199955/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "17.11.: FISCHER-Z (uk) @ Rockhouse, Salzburg [fb]",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Rockhouse"
+      },
+      "event_id": "efd83099f0465baabee2",
+      "guid": "efd83099f0465baabee2:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-777542edc1e86805c351-1",
+      "changes": {},
+      "detected_at": "2026-12-22T08:56:40.123564+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://fischer-z.com/",
+            "name": "FISCHER-Z"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-22T08:56:40.123564+00:00",
+        "city": "Dornbirn",
+        "event_date": "2027-11-18",
+        "first_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "genre": {
+          "family": "Goth/Post-Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Post-Punk"
+          ]
+        },
+        "id": "777542edc1e86805c351",
+        "last_seen_at": "2026-12-22T08:56:40.123564+00:00",
+        "links": [
+          {
+            "label": "FISCHER-Z",
+            "url": "https://fischer-z.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1990860918201878/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "18.11.: FISCHER-Z (uk) @ Conrad Sohm, Dornbirn [fb]",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Conrad Sohm"
+      },
+      "event_id": "777542edc1e86805c351",
+      "guid": "777542edc1e86805c351:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-a74e0383cb91ef8fa1ab-4",
       "changes": {
