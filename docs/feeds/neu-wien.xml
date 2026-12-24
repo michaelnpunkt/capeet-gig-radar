@@ -5,8 +5,50 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-wien.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: CASTLE, MINDCURSE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1d7360d808c34f8e37e6-2</link>
+      <guid isPermaLink="false">1d7360d808c34f8e37e6:2</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-03-12 · Arena (DreiRaum),  Wien · Wien · Line-up: CASTLE → CASTLE · MINDCURSE</description>
+    </item>
+    <item>
+      <title>Neu: BRIGHTER DEATH NOW, TREPANERINGSRITUALEN, ARCANA – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-acae349f8cc5aeb24f32-1</link>
+      <guid isPermaLink="false">acae349f8cc5aeb24f32:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-02-23 · Viper Room,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: GRIMMING – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7e51f013011b8c984245-1</link>
+      <guid isPermaLink="false">7e51f013011b8c984245:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-04-10 · Escape,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: GUTRECTOMY, NECROTTED – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-4750e49ceb6134f5a6d1-1</link>
+      <guid isPermaLink="false">4750e49ceb6134f5a6d1:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-04-24 · Weberknecht,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: NEKROGOBLIKON – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-64a81ac273a000c27a93-1</link>
+      <guid isPermaLink="false">64a81ac273a000c27a93:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-06-03 · Szene,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: KRYPTOS – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3e6f058e068ab8cf1016-1</link>
+      <guid isPermaLink="false">3e6f058e068ab8cf1016:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-07-25 · Viper Room,  Wien · Wien</description>
+    </item>
     <item>
       <title>Neu: PARC DE TRIOMPHE, LAUT FRAGEN – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e4000e94927f25cddb5d-1</link>
@@ -664,48 +706,6 @@
       <guid isPermaLink="false">a0ccc5f0e42077101bf0:1</guid>
       <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
       <description>2027-02-12 · Weberknecht,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: NAKED LUNCH – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7b167f6f0ebd80578a00-1</link>
-      <guid isPermaLink="false">7b167f6f0ebd80578a00:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-02-12 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: HANGOVER IN MINSK, VANTHORY, WELTENBRECHER – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2f40b369e65912d44659-1</link>
-      <guid isPermaLink="false">2f40b369e65912d44659:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-02-26 · Escape,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: NO TURNING BACK, DAGGER THREAT, PEACE OF MIND, CURSELIFTER – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-66baa129212785426d32-1</link>
-      <guid isPermaLink="false">66baa129212785426d32:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-03-12 · Weberknecht,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: COMPADRES RECERDOS – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f3cc2d9cb28c3d302f61-1</link>
-      <guid isPermaLink="false">f3cc2d9cb28c3d302f61:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-04-17 · rhiz,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: SOCIAL DISTORTION – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-31ab3379169062d26992-1</link>
-      <guid isPermaLink="false">31ab3379169062d26992:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-07-12 · Arena (Open Air),  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: David Kushner – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-373bc672a9d0f211ec89-1</link>
-      <guid isPermaLink="false">373bc672a9d0f211ec89:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-07-23 · Arena (Open Air),  Wien · Wien</description>
     </item>
   </channel>
 </rss>

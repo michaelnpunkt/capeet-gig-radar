@@ -5,8 +5,22 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-niederosterreich.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: FRANZ FUEXE, SHEEPFIELD, HEROES AND HEROINE, COCK'N'TAIL – St. Pölten</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-94e2e7972ff01aff4570-1</link>
+      <guid isPermaLink="false">94e2e7972ff01aff4570:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-03-13 · Freiraum,  St. Pölten · Niederösterreich</description>
+    </item>
+    <item>
+      <title>Neu: DISTASTE, ERLAUFTALER SPRITZBUAM – Scheibbs</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8ca29727a18421d1b796-1</link>
+      <guid isPermaLink="false">8ca29727a18421d1b796:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-03-20 · Proberaum,  Scheibbs · Niederösterreich</description>
+    </item>
     <item>
       <title>Neu: KÜENRING, TÜRBÖWITCH, BURNOUT GRANNYS – St. Pölten</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-6ae5b0428922577d8baf-1</link>

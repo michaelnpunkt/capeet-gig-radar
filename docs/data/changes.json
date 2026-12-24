@@ -1,6 +1,932 @@
 {
-  "generated_at": "2026-12-22T08:56:40.123564+00:00",
+  "generated_at": "2026-12-24T08:53:54.769209+00:00",
   "revisions": [
+    {
+      "anchor": "change-1d7360d808c34f8e37e6-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "CASTLE"
+            }
+          ],
+          "to": [
+            {
+              "name": "CASTLE"
+            },
+            {
+              "name": "MINDCURSE"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://heavycastle.bandcamp.com/music",
+            "name": "CASTLE"
+          },
+          {
+            "country": null,
+            "link": "https://mindcurse.bandcamp.com/",
+            "name": "MINDCURSE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-12",
+        "first_seen_at": "2026-10-06T09:00:02.729229+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal",
+            "Doom Metal"
+          ]
+        },
+        "id": "1d7360d808c34f8e37e6",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "CASTLE",
+            "url": "https://heavycastle.bandcamp.com/music"
+          },
+          {
+            "label": "MINDCURSE",
+            "url": "https://mindcurse.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1881765719851960/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "12.03.: CASTLE (usa) / MINDCURSE @ Arena (DreiRaum), Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (DreiRaum)"
+      },
+      "event_id": "1d7360d808c34f8e37e6",
+      "guid": "1d7360d808c34f8e37e6:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-9ec384037efaf625af2f-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://phalangst.bandcamp.com/",
+            "name": "PHAL:ANGST"
+          },
+          {
+            "country": "UKR",
+            "link": "https://www.instagram.com/illuminated_by_light/",
+            "name": "ILLUMINATED BY LIGHT"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Graz",
+        "event_date": "2027-01-22",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Rock",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "9ec384037efaf625af2f",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "PHAL:ANGST",
+            "url": "https://phalangst.bandcamp.com/"
+          },
+          {
+            "label": "ILLUMINATED BY LIGHT",
+            "url": "https://www.instagram.com/illuminated_by_light/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1149812021227516/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "22.01.: PHAL:ANGST / ILLUMINATED BY LIGHT (ukr) @ Club Wakuum, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Club Wakuum"
+      },
+      "event_id": "9ec384037efaf625af2f",
+      "guid": "9ec384037efaf625af2f:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-e520e266b5e16a244503-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/container_of_fools/",
+            "name": "CONTAINER OF FOOLS"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/ManhattanCentury",
+            "name": "MANHATTAN CENTURY"
+          },
+          {
+            "country": null,
+            "link": "https://skyfyre.bandcamp.com/",
+            "name": "SKYFYRE"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/yieldpointband/",
+            "name": "YIELD POINT"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Linz",
+        "event_date": "2027-02-05",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "heuristic",
+          "subgenres": [
+            "Street Punk"
+          ]
+        },
+        "id": "e520e266b5e16a244503",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "CONTAINER OF FOOLS",
+            "url": "https://www.instagram.com/container_of_fools/"
+          },
+          {
+            "label": "MANHATTAN CENTURY",
+            "url": "https://www.facebook.com/ManhattanCentury"
+          },
+          {
+            "label": "SKYFYRE",
+            "url": "https://skyfyre.bandcamp.com/"
+          },
+          {
+            "label": "YIELD POINT",
+            "url": "https://www.instagram.com/yieldpointband/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1034681892247169/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.02.: CONTAINER OF FOOLS / MANHATTAN CENTURY / SKYFYRE / YIELD POINT u.a. @ Stadtwerkstatt, Linz [fb]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Stadtwerkstatt"
+      },
+      "event_id": "e520e266b5e16a244503",
+      "guid": "e520e266b5e16a244503:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-70591d4860f2d0e7dc4d-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.facebook.com/antriebmusic/",
+            "name": "ANTRIEB"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/albatrosparkmusic/",
+            "name": "ALBATROS PARK"
+          },
+          {
+            "country": null,
+            "link": "https://chancywaves.bandcamp.com/",
+            "name": "CHANCY WAVES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Graz",
+        "event_date": "2027-02-12",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "70591d4860f2d0e7dc4d",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "ANTRIEB",
+            "url": "https://www.facebook.com/antriebmusic/"
+          },
+          {
+            "label": "ALBATROS PARK",
+            "url": "https://www.instagram.com/albatrosparkmusic/"
+          },
+          {
+            "label": "CHANCY WAVES",
+            "url": "https://chancywaves.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2685992148514774/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.02.: ANTRIEB / ALBATROS PARK / CHANCY WAVES @ Wakuum B-Side, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Wakuum B-Side"
+      },
+      "event_id": "70591d4860f2d0e7dc4d",
+      "guid": "70591d4860f2d0e7dc4d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-eb394806cea7b36b476e-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "ITA",
+            "link": "https://nerokane.bandcamp.com/",
+            "name": "Nero Kane"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Graz",
+        "event_date": "2027-02-14",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "eb394806cea7b36b476e",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "Nero Kane",
+            "url": "https://nerokane.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2237267330235833/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.02.: Nero Kane (ita) @ Club Wakuum, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Club Wakuum"
+      },
+      "event_id": "eb394806cea7b36b476e",
+      "guid": "eb394806cea7b36b476e:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-acae349f8cc5aeb24f32-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "SWE",
+            "link": "https://brighterdeathnow.bandcamp.com/",
+            "name": "BRIGHTER DEATH NOW"
+          },
+          {
+            "country": "SWE",
+            "link": "https://trepaneringsritualen.bandcamp.com/",
+            "name": "TREPANERINGSRITUALEN"
+          },
+          {
+            "country": "SWE",
+            "link": "https://www.facebook.com/arcanasweden",
+            "name": "ARCANA"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-23",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "acae349f8cc5aeb24f32",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "BRIGHTER DEATH NOW",
+            "url": "https://brighterdeathnow.bandcamp.com/"
+          },
+          {
+            "label": "TREPANERINGSRITUALEN",
+            "url": "https://trepaneringsritualen.bandcamp.com/"
+          },
+          {
+            "label": "ARCANA",
+            "url": "https://www.facebook.com/arcanasweden"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2352672202256392/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "23.02.: BRIGHTER DEATH NOW (swe) / TREPANERINGSRITUALEN (swe) / ARCANA (swe) @ Viper Room, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Viper Room"
+      },
+      "event_id": "acae349f8cc5aeb24f32",
+      "guid": "acae349f8cc5aeb24f32:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-94e2e7972ff01aff4570-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.franzfuexe.at/",
+            "name": "FRANZ FUEXE"
+          },
+          {
+            "country": null,
+            "link": "https://sheepfieldsux.bandcamp.com/",
+            "name": "SHEEPFIELD"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/heroesandheroine",
+            "name": "HEROES AND HEROINE"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/cock_.n_tail/",
+            "name": "COCK'N'TAIL"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "St. Pölten",
+        "event_date": "2027-03-13",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Hardcore",
+          "source": "lastfm",
+          "subgenres": [
+            "Hardcore Punk"
+          ]
+        },
+        "id": "94e2e7972ff01aff4570",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "FRANZ FUEXE",
+            "url": "https://www.franzfuexe.at/"
+          },
+          {
+            "label": "SHEEPFIELD",
+            "url": "https://sheepfieldsux.bandcamp.com/"
+          },
+          {
+            "label": "HEROES AND HEROINE",
+            "url": "https://www.facebook.com/heroesandheroine"
+          },
+          {
+            "label": "COCK'N'TAIL",
+            "url": "https://www.instagram.com/cock_.n_tail/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2580991802377574/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "13.03.: FRANZ FUEXE / SHEEPFIELD / HEROES AND HEROINE / COCK'N'TAIL @ Freiraum, St. Pölten [fb]",
+        "state": "Niederösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Freiraum"
+      },
+      "event_id": "94e2e7972ff01aff4570",
+      "guid": "94e2e7972ff01aff4570:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-fa9045082ccdf6808212-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.instagram.com/inotdanceband/",
+            "name": "I NOT DANCE"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/gallowhead777/",
+            "name": "GALLOWHEAD"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Feldkirch",
+        "event_date": "2027-03-13",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "fa9045082ccdf6808212",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "I NOT DANCE",
+            "url": "https://www.instagram.com/inotdanceband/"
+          },
+          {
+            "label": "GALLOWHEAD",
+            "url": "https://www.instagram.com/gallowhead777/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "13.03.: I NOT DANCE / GALLOWHEAD @ Antiquariat Chybulski, Feldkirch",
+        "state": "Vorarlberg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Antiquariat Chybulski"
+      },
+      "event_id": "fa9045082ccdf6808212",
+      "guid": "fa9045082ccdf6808212:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-82e917aac4447d1ff6d9-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "FRA",
+            "link": "https://fange.bandcamp.com/",
+            "name": "FANGE"
+          },
+          {
+            "country": null,
+            "link": "https://pencilandcherries.bandcamp.com/",
+            "name": "PENCIL&CHERRIES"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Linz",
+        "event_date": "2027-03-15",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "82e917aac4447d1ff6d9",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "FANGE",
+            "url": "https://fange.bandcamp.com/"
+          },
+          {
+            "label": "PENCIL&CHERRIES",
+            "url": "https://pencilandcherries.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2660575211080789"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.03.: FANGE (fra) / PENCIL&CHERRIES @ Kapu, Linz [fb]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kapu"
+      },
+      "event_id": "82e917aac4447d1ff6d9",
+      "guid": "82e917aac4447d1ff6d9:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-8ca29727a18421d1b796-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://distastegrind.bandcamp.com/",
+            "name": "DISTASTE"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/spritzbuam/",
+            "name": "ERLAUFTALER SPRITZBUAM"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Scheibbs",
+        "event_date": "2027-03-20",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Grindcore",
+            "Death Metal"
+          ]
+        },
+        "id": "8ca29727a18421d1b796",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "DISTASTE",
+            "url": "https://distastegrind.bandcamp.com/"
+          },
+          {
+            "label": "ERLAUFTALER SPRITZBUAM",
+            "url": "https://www.facebook.com/spritzbuam/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1530722308922573/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "20.03.: DISTASTE / ERLAUFTALER SPRITZBUAM u.a. @ Proberaum, Scheibbs [fb]",
+        "state": "Niederösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Proberaum"
+      },
+      "event_id": "8ca29727a18421d1b796",
+      "guid": "8ca29727a18421d1b796:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-7e51f013011b8c984245-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://grimming.bandcamp.com/",
+            "name": "GRIMMING"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-10",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal"
+          ]
+        },
+        "id": "7e51f013011b8c984245",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "GRIMMING",
+            "url": "https://grimming.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2415188639221278/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "10.04.: GRIMMING @ Escape, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Escape"
+      },
+      "event_id": "7e51f013011b8c984245",
+      "guid": "7e51f013011b8c984245:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-4750e49ceb6134f5a6d1-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.instagram.com/gutrectomy",
+            "name": "GUTRECTOMY"
+          },
+          {
+            "country": "D",
+            "link": "https://necrotted.com/",
+            "name": "NECROTTED"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-24",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Deathcore",
+            "Death Metal"
+          ]
+        },
+        "id": "4750e49ceb6134f5a6d1",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "GUTRECTOMY",
+            "url": "https://www.instagram.com/gutrectomy"
+          },
+          {
+            "label": "NECROTTED",
+            "url": "https://necrotted.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2561319217612551"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "24.04.: GUTRECTOMY (d) / NECROTTED (d) @ Weberknecht, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Weberknecht"
+      },
+      "event_id": "4750e49ceb6134f5a6d1",
+      "guid": "4750e49ceb6134f5a6d1:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-64a81ac273a000c27a93-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://nekrogoblikon.bandcamp.com/music",
+            "name": "NEKROGOBLIKON"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Wien",
+        "event_date": "2027-06-03",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "64a81ac273a000c27a93",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "NEKROGOBLIKON",
+            "url": "https://nekrogoblikon.bandcamp.com/music"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4622233031438655/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "03.06.: NEKROGOBLIKON (usa) @ Szene, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Szene"
+      },
+      "event_id": "64a81ac273a000c27a93",
+      "guid": "64a81ac273a000c27a93:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3e6f058e068ab8cf1016-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "IND",
+            "link": "https://kryptosindia.bandcamp.com/music",
+            "name": "KRYPTOS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Wien",
+        "event_date": "2027-07-25",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3e6f058e068ab8cf1016",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "KRYPTOS",
+            "url": "https://kryptosindia.bandcamp.com/music"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1018340507534700/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "25.07.: KRYPTOS (ind) @ Viper Room, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Viper Room"
+      },
+      "event_id": "3e6f058e068ab8cf1016",
+      "guid": "3e6f058e068ab8cf1016:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-0cce77c3b9fab2a1829c-1",
+      "changes": {},
+      "detected_at": "2026-12-24T08:53:54.769209+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.facebook.com/samuraipizzacats",
+            "name": "SAMURAI PIZZA CATS"
+          },
+          {
+            "country": "ITA",
+            "link": "https://sharksinyourmouth.bandcamp.com/",
+            "name": "SHARKS IN YOUR MOUTH"
+          },
+          {
+            "country": "CAN",
+            "link": "https://opalinsky.bandcamp.com/",
+            "name": "OPAL IN SKY"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-24T08:53:54.769209+00:00",
+        "city": "Vorchdorf",
+        "event_date": "2027-10-09",
+        "first_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Metalcore"
+          ]
+        },
+        "id": "0cce77c3b9fab2a1829c",
+        "last_seen_at": "2026-12-24T08:53:54.769209+00:00",
+        "links": [
+          {
+            "label": "SAMURAI PIZZA CATS",
+            "url": "https://www.facebook.com/samuraipizzacats"
+          },
+          {
+            "label": "SHARKS IN YOUR MOUTH",
+            "url": "https://sharksinyourmouth.bandcamp.com/"
+          },
+          {
+            "label": "OPAL IN SKY",
+            "url": "https://opalinsky.bandcamp.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/2123351674957457/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "09.10.: SAMURAI PIZZA CATS (d) / SHARKS IN YOUR MOUTH (ita) / OPAL IN SKY (can) u.a. @ Kitzmantelfabrik, Vorchdorf [fb]",
+        "state": "Oberösterreich",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kitzmantelfabrik"
+      },
+      "event_id": "0cce77c3b9fab2a1829c",
+      "guid": "0cce77c3b9fab2a1829c:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-baa4dfb04eb3031eccd2-2",
       "changes": {

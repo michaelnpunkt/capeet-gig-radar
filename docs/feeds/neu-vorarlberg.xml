@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-vorarlberg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: I NOT DANCE, GALLOWHEAD – Feldkirch</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-fa9045082ccdf6808212-1</link>
+      <guid isPermaLink="false">fa9045082ccdf6808212:1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:53:54 +0000</pubDate>
+      <description>2027-03-13 · Antiquariat Chybulski,  Feldkirch · Vorarlberg</description>
+    </item>
     <item>
       <title>Abgesagt: FISCHER-Z – Dornbirn</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-23408f31924ed7f59264-1</link>
