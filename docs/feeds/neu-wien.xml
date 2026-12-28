@@ -5,8 +5,43 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-wien.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Geändert: WELTENASCHE, AGE OF STRANGE CULTS, PRIMAL VOID, FEARINGANOTHERGOODBYE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3578ce63d858938e745b-2</link>
+      <guid isPermaLink="false">3578ce63d858938e745b:2</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2026-12-29 · Venster,  Wien · Wien · Line-up: WELTENASCHE · AGE OF STRANGE CULTS · PRIMAL VOID → WELTENASCHE · AGE OF STRANGE CULTS · PRIMAL VOID · FEARINGANOTHERGOODBYE</description>
+    </item>
+    <item>
+      <title>Neu: NADESHDA, IIIII, Muri Anda – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-4006a85544e23a39545a-1</link>
+      <guid isPermaLink="false">4006a85544e23a39545a:1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2026-12-28 · Aux Bar,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: TORENA, SAUBERMACHER – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3a9972da5243267b15dc-1</link>
+      <guid isPermaLink="false">3a9972da5243267b15dc:1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2027-02-02 · Venster,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: ITCHI – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b35f0b0baa25469179a9-1</link>
+      <guid isPermaLink="false">b35f0b0baa25469179a9:1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2027-03-13 · Kaorle OWA,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: BORN AT MIDNITE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-da8c276daafae62190fa-1</link>
+      <guid isPermaLink="false">da8c276daafae62190fa:1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2027-04-15 · Kaorle OWA,  Wien · Wien</description>
+    </item>
     <item>
       <title>Geändert: CASTLE, MINDCURSE – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1d7360d808c34f8e37e6-2</link>
@@ -671,41 +706,6 @@
       <guid isPermaLink="false">39276c7f4e7adf5c292a:1</guid>
       <pubDate>Sat, 12 Dec 2026 16:55:20 +0000</pubDate>
       <description>2027-12-03 · Arena (kl. Halle),  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Geändert: SVNTARER, RISS, BACKWARDS CHARM – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f06676ce517fb34053a6-2</link>
-      <guid isPermaLink="false">f06676ce517fb34053a6:2</guid>
-      <pubDate>Fri, 11 Dec 2026 18:12:32 +0000</pubDate>
-      <description>2026-12-12 · rhiz,  Wien · Wien · Line-up: BACKWARDS CHARM → SVNTARER · RISS · BACKWARDS CHARM</description>
-    </item>
-    <item>
-      <title>Geändert: BÄRCHEN UND DIE MILCHBUBIS, SCHÜND, JOPA – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-6ffc6b94f4bb792a388e-2</link>
-      <guid isPermaLink="false">6ffc6b94f4bb792a388e:2</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-02-23 · Venster,  Wien · Wien · Line-up: BÄRCHEN UND DIE MILCHBUBIS → BÄRCHEN UND DIE MILCHBUBIS · SCHÜND · JOPA</description>
-    </item>
-    <item>
-      <title>Geändert: PISS, SWELLE, PLOW – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-099a9ddd41743430a251-2</link>
-      <guid isPermaLink="false">099a9ddd41743430a251:2</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-03-04 · Arena (gr. Halle),  Wien · Wien · Venue: Arena (kl. Halle) → Arena (gr. Halle)</description>
-    </item>
-    <item>
-      <title>Neu: CASTIEL, CHANGING TIDES, STERCORE, SWEPT INTO DECAY – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f860d3aca8f40fdfe78f-1</link>
-      <guid isPermaLink="false">f860d3aca8f40fdfe78f:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-01-26 · Weberknecht,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: KANINE, A NIGHT IN TEXAS, THROWBACK, INSOLAZE – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-a0ccc5f0e42077101bf0-1</link>
-      <guid isPermaLink="false">a0ccc5f0e42077101bf0:1</guid>
-      <pubDate>Thu, 10 Dec 2026 16:53:22 +0000</pubDate>
-      <description>2027-02-12 · Weberknecht,  Wien · Wien</description>
     </item>
   </channel>
 </rss>

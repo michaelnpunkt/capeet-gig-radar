@@ -1,6 +1,512 @@
 {
-  "generated_at": "2026-12-24T08:53:54.769209+00:00",
+  "generated_at": "2026-12-28T09:51:11.752717+00:00",
   "revisions": [
+    {
+      "anchor": "change-3578ce63d858938e745b-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "WELTENASCHE"
+            },
+            {
+              "name": "AGE OF STRANGE CULTS"
+            },
+            {
+              "name": "PRIMAL VOID"
+            }
+          ],
+          "to": [
+            {
+              "name": "WELTENASCHE"
+            },
+            {
+              "name": "AGE OF STRANGE CULTS"
+            },
+            {
+              "name": "PRIMAL VOID"
+            },
+            {
+              "name": "FEARINGANOTHERGOODBYE"
+            }
+          ]
+        }
+      },
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://weltenasche.bandcamp.com/",
+            "name": "WELTENASCHE"
+          },
+          {
+            "country": null,
+            "link": "https://ageofstrangecults.bandcamp.com/",
+            "name": "AGE OF STRANGE CULTS"
+          },
+          {
+            "country": null,
+            "link": "https://www.instagram.com/primal_void_hc/",
+            "name": "PRIMAL VOID"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "FEARINGANOTHERGOODBYE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-29",
+        "first_seen_at": "2026-12-08T13:14:43.781174+00:00",
+        "genre": {
+          "family": "Metal",
+          "source": "lastfm",
+          "subgenres": [
+            "Death Metal",
+            "Black Metal"
+          ]
+        },
+        "id": "3578ce63d858938e745b",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "WELTENASCHE",
+            "url": "https://weltenasche.bandcamp.com/"
+          },
+          {
+            "label": "AGE OF STRANGE CULTS",
+            "url": "https://ageofstrangecults.bandcamp.com/"
+          },
+          {
+            "label": "PRIMAL VOID",
+            "url": "https://www.instagram.com/primal_void_hc/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1696257952154574/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "29.12.: WELTENASCHE / AGE OF STRANGE CULTS / PRIMAL VOID / FEARINGANOTHERGOODBYE @ Venster, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "3578ce63d858938e745b",
+      "guid": "3578ce63d858938e745b:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-4006a85544e23a39545a-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://nadeshda.bandcamp.com/",
+            "name": "NADESHDA"
+          },
+          {
+            "country": null,
+            "link": "https://connyfrischauf.org/",
+            "name": "IIIII"
+          },
+          {
+            "country": null,
+            "link": "https://murianda.bandcamp.com/",
+            "name": "Muri Anda"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Wien",
+        "event_date": "2026-12-28",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "4006a85544e23a39545a",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "NADESHDA",
+            "url": "https://nadeshda.bandcamp.com/"
+          },
+          {
+            "label": "IIIII",
+            "url": "https://connyfrischauf.org/"
+          },
+          {
+            "label": "Muri Anda",
+            "url": "https://murianda.bandcamp.com/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://velak.klingt.org/program/gala-148/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "28.12.: NADESHDA / IIIII / Muri Anda @ Aux Bar, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Aux Bar"
+      },
+      "event_id": "4006a85544e23a39545a",
+      "guid": "4006a85544e23a39545a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-056118b471c4fab43325-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://hiddenbythegrapes.bandcamp.com/",
+            "name": "HIDDEN BY THE GRAPES"
+          },
+          {
+            "country": null,
+            "link": "https://lambda.bandcamp.com/",
+            "name": "LAMBDA"
+          },
+          {
+            "country": null,
+            "link": "https://manekinekoc.bandcamp.com/music",
+            "name": "MANEKI NEKOČ"
+          },
+          {
+            "country": null,
+            "link": "https://interstellar-bungalow.bandcamp.com/",
+            "name": "INTERSTELLAR BUNGALOW"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Graz",
+        "event_date": "2027-01-30",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "056118b471c4fab43325",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "HIDDEN BY THE GRAPES",
+            "url": "https://hiddenbythegrapes.bandcamp.com/"
+          },
+          {
+            "label": "LAMBDA",
+            "url": "https://lambda.bandcamp.com/"
+          },
+          {
+            "label": "MANEKI NEKOČ",
+            "url": "https://manekinekoc.bandcamp.com/music"
+          },
+          {
+            "label": "INTERSTELLAR BUNGALOW",
+            "url": "https://interstellar-bungalow.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "30.01.: HIDDEN BY THE GRAPES / LAMBDA / MANEKI NEKOČ / INTERSTELLAR BUNGALOW @ SUb, Graz",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "SUb"
+      },
+      "event_id": "056118b471c4fab43325",
+      "guid": "056118b471c4fab43325:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-3a9972da5243267b15dc-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.instagram.com/torenahc/",
+            "name": "TORENA"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "SAUBERMACHER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-02",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "3a9972da5243267b15dc",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "TORENA",
+            "url": "https://www.instagram.com/torenahc/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1681730313395677/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "02.02.: TORENA (usa) / SAUBERMACHER @ Venster, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "3a9972da5243267b15dc",
+      "guid": "3a9972da5243267b15dc:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-180cb0587cae08ad9df6-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://revolutionabovedisorder.bandcamp.com/",
+            "name": "REVOLUTION ABOVE DISORDER"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Lienz",
+        "event_date": "2027-02-05",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "180cb0587cae08ad9df6",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "REVOLUTION ABOVE DISORDER",
+            "url": "https://revolutionabovedisorder.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.02.: REVOLUTION ABOVE DISORDER (can) @ mukl, Lienz",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "mukl"
+      },
+      "event_id": "180cb0587cae08ad9df6",
+      "guid": "180cb0587cae08ad9df6:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-b35f0b0baa25469179a9-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://www.itchi.eu/",
+            "name": "ITCHI"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-13",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "b35f0b0baa25469179a9",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "ITCHI",
+            "url": "https://www.itchi.eu/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kollektiv-kaorle.at/de/events/itchi"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "13.03.: ITCHI @ Kaorle OWA, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kaorle OWA"
+      },
+      "event_id": "b35f0b0baa25469179a9",
+      "guid": "b35f0b0baa25469179a9:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-da8c276daafae62190fa-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "CAN",
+            "link": "https://bornatmidnite.bandcamp.com/music",
+            "name": "BORN AT MIDNITE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-15",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Alternative/Indie",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "da8c276daafae62190fa",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "BORN AT MIDNITE",
+            "url": "https://bornatmidnite.bandcamp.com/music"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kollektiv-kaorle.at/de/events/born-at-midnite-15-04-2027"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "15.04.: BORN AT MIDNITE (can) @ Kaorle OWA, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kaorle OWA"
+      },
+      "event_id": "da8c276daafae62190fa",
+      "guid": "da8c276daafae62190fa:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-fcac9ea7a51320c38e68-1",
+      "changes": {},
+      "detected_at": "2026-12-28T09:51:11.752717+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://skindred.net/",
+            "name": "SKINDRED"
+          },
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/TheBrowningOfficial",
+            "name": "The BROWNING"
+          },
+          {
+            "country": "ROM",
+            "link": "https://alexandracapitanescu.com/",
+            "name": "Alexandra Căpitănescu"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2026-12-28T09:51:11.752717+00:00",
+        "city": "Graz",
+        "event_date": "2027-07-31",
+        "first_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "fcac9ea7a51320c38e68",
+        "last_seen_at": "2026-12-28T09:51:11.752717+00:00",
+        "links": [
+          {
+            "label": "SKINDRED",
+            "url": "https://skindred.net/"
+          },
+          {
+            "label": "The BROWNING",
+            "url": "https://www.facebook.com/TheBrowningOfficial"
+          },
+          {
+            "label": "Alexandra Căpitănescu",
+            "url": "https://alexandracapitanescu.com/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1660444041605150"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "31.07.: SKINDRED (uk) / The BROWNING (usa) / Alexandra Căpitănescu (rom) u.a. @ Schloßbergbühne Kasematten, Graz [fb]",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Schloßbergbühne Kasematten"
+      },
+      "event_id": "fcac9ea7a51320c38e68",
+      "guid": "fcac9ea7a51320c38e68:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-1d7360d808c34f8e37e6-2",
       "changes": {

@@ -5,8 +5,22 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: HIDDEN BY THE GRAPES, LAMBDA, MANEKI NEKOČ, INTERSTELLAR BUNGALOW – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-056118b471c4fab43325-1</link>
+      <guid isPermaLink="false">056118b471c4fab43325:1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2027-01-30 · SUb,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: SKINDRED, The BROWNING, Alexandra Căpitănescu – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-fcac9ea7a51320c38e68-1</link>
+      <guid isPermaLink="false">fcac9ea7a51320c38e68:1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:51:11 +0000</pubDate>
+      <description>2027-07-31 · Schloßbergbühne Kasematten,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Neu: PHAL:ANGST, ILLUMINATED BY LIGHT – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9ec384037efaf625af2f-1</link>
@@ -692,20 +706,6 @@
       <guid isPermaLink="false">857b39735bb7dc40a17c:2</guid>
       <pubDate>Tue, 13 Oct 2026 09:26:31 +0000</pubDate>
       <description>2026-11-01 · SUb,  Graz · Steiermark · Line-up: LA CASA FANTOM → LA CASA FANTOM · NO VIDA · PRUNKNELKE</description>
-    </item>
-    <item>
-      <title>Neu: ULTIMA RADIO, MEAT CHEESE, OPIUM MASALA – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-23f6e45c263865338799-1</link>
-      <guid isPermaLink="false">23f6e45c263865338799:1</guid>
-      <pubDate>Tue, 13 Oct 2026 09:26:31 +0000</pubDate>
-      <description>2026-10-17 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: MAGOGO, HEIMLICHE IDIOTEN – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-9192bf18652d4b1459ab-1</link>
-      <guid isPermaLink="false">9192bf18652d4b1459ab:1</guid>
-      <pubDate>Tue, 13 Oct 2026 09:26:31 +0000</pubDate>
-      <description>2026-10-24 · Music-House,  Graz · Steiermark</description>
     </item>
   </channel>
 </rss>

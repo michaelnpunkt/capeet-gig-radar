@@ -5,7 +5,7 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-vorarlberg.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Neu: I NOT DANCE, GALLOWHEAD – Feldkirch</title>
@@ -286,41 +286,6 @@
       <guid isPermaLink="false">100233e78d7a94900809:1</guid>
       <pubDate>Wed, 21 Oct 2026 07:40:54 +0000</pubDate>
       <description>2027-03-27 · Spielboden,  Dornbirn · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: DEVIATED INSTINCT, KVAL – Bregenz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-947d62d0dbc9013068a9-1</link>
-      <guid isPermaLink="false">947d62d0dbc9013068a9:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-10-17 · Between,  Bregenz · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: DEATHRITE, RAZE – Feldkirch</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3f93c6fa563b84c6c0ed-1</link>
-      <guid isPermaLink="false">3f93c6fa563b84c6c0ed:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-10-19 · Antiquariat Chybulski,  Feldkirch · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: WREX, ALL-HANDS DOWN – Feldkirch</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c6fc543a2734416a6c20-1</link>
-      <guid isPermaLink="false">c6fc543a2734416a6c20:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-10-30 · Antiquariat Chybulski,  Feldkirch · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: CRINGE BLIZZARD, CHEAP$HOT, REFLECTION OF DESTINY, HOROBI – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f973f1d33d6587951322-1</link>
-      <guid isPermaLink="false">f973f1d33d6587951322:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-11-14 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg</description>
-    </item>
-    <item>
-      <title>Neu: DESERTED FEAR, MANUS MORTIS, LAMAGRA – Dornbirn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-183f5bf6b82b7f95cd48-1</link>
-      <guid isPermaLink="false">183f5bf6b82b7f95cd48:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-11-28 · Kulturcafé Schlachthaus,  Dornbirn · Vorarlberg</description>
     </item>
   </channel>
 </rss>

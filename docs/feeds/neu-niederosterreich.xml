@@ -5,7 +5,7 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-niederosterreich.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Neu: FRANZ FUEXE, SHEEPFIELD, HEROES AND HEROINE, COCK'N'TAIL – St. Pölten</title>
@@ -125,13 +125,6 @@
       <guid isPermaLink="false">8b757ee21756dc4670ec:1</guid>
       <pubDate>Wed, 07 Oct 2026 08:40:22 +0000</pubDate>
       <description>2026-11-28 · Stadtsaal,  Krems · Niederösterreich</description>
-    </item>
-    <item>
-      <title>Neu: BLOODSUCKING ZOMBIES FROM OUTER SPACE – Hollabrunn</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-1119b16f90faedc0545c-1</link>
-      <guid isPermaLink="false">1119b16f90faedc0545c:1</guid>
-      <pubDate>Tue, 29 Sep 2026 08:32:15 +0000</pubDate>
-      <description>2026-10-31 · Alter Schlachthof,  Hollabrunn · Niederösterreich</description>
     </item>
   </channel>
 </rss>
