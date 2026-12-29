@@ -5,8 +5,29 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:39:15 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-oberosterreich.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: Bernhard Eder, Martin Klein – Gaspoltshofen</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-025b2e6857421042f3ef-1</link>
+      <guid isPermaLink="false">025b2e6857421042f3ef:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-01-23 · Spielraum,  Gaspoltshofen · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: URGEIST, FECHTA, Melanka Piroschik, Jakob Steinmann – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-f84331280e3c906b4ddf-1</link>
+      <guid isPermaLink="false">f84331280e3c906b4ddf:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-05-14 · Cinematograph,  Linz · Oberösterreich</description>
+    </item>
+    <item>
+      <title>Neu: DJ Warzone, MARTERWERK, EYCHENGEYST, FERHENGNIS – Linz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5f088c85606bb22d4a18-1</link>
+      <guid isPermaLink="false">5f088c85606bb22d4a18:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-05-15 · Cinematograph,  Linz · Oberösterreich</description>
+    </item>
     <item>
       <title>Neu: CONTAINER OF FOOLS, MANHATTAN CENTURY, SKYFYRE, YIELD POINT – Linz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e520e266b5e16a244503-1</link>
@@ -685,27 +706,6 @@
       <guid isPermaLink="false">e71b6a6cf6f7e53cc8c5:1</guid>
       <pubDate>Wed, 21 Oct 2026 07:40:54 +0000</pubDate>
       <description>2026-11-13 · OKH,  Vöcklabruck · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Neu: KOMMANDO ELEFANT – Vöcklabruck</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-63110dacf10412a7d796-1</link>
-      <guid isPermaLink="false">63110dacf10412a7d796:1</guid>
-      <pubDate>Wed, 21 Oct 2026 07:40:54 +0000</pubDate>
-      <description>2027-05-21 · OKH,  Vöcklabruck · Oberösterreich</description>
-    </item>
-    <item>
-      <title>Geändert: Christian Fetish, PHAL:ANGST – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bc5b48ccc80aaf453038-2</link>
-      <guid isPermaLink="false">bc5b48ccc80aaf453038:2</guid>
-      <pubDate>Sun, 18 Oct 2026 07:14:11 +0000</pubDate>
-      <description>2026-11-21 · Kapu,  Linz · Oberösterreich · Line-up: PHAL:ANGST → Christian Fetish · PHAL:ANGST</description>
-    </item>
-    <item>
-      <title>Neu: FRANTX – Linz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b29ae5b4a5088a807840-1</link>
-      <guid isPermaLink="false">b29ae5b4a5088a807840:1</guid>
-      <pubDate>Sun, 18 Oct 2026 07:14:11 +0000</pubDate>
-      <description>2027-05-09 · Raumschiff,  Linz · Oberösterreich</description>
     </item>
   </channel>
 </rss>

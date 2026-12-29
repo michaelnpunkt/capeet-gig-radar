@@ -5,8 +5,36 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:39:15 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-salzburg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: Bernhard Eder – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-762f751a9d9cf22f5f86-1</link>
+      <guid isPermaLink="false">762f751a9d9cf22f5f86:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-01-22 · ARGEkultur,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: GET WELL SOON – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b7f97474d9ddbac92206-1</link>
+      <guid isPermaLink="false">b7f97474d9ddbac92206:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-02-04 · ARGEkultur,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: BEAKS – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b852e13be92562ed3899-1</link>
+      <guid isPermaLink="false">b852e13be92562ed3899:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-02-19 · ARGEkultur,  Salzburg · Salzburg</description>
+    </item>
+    <item>
+      <title>Neu: ENDE – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-bd2a0d1dab04f46fa90f-1</link>
+      <guid isPermaLink="false">bd2a0d1dab04f46fa90f:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-05-26 · ARGEkultur,  Salzburg · Salzburg</description>
+    </item>
     <item>
       <title>Geändert: TULSADOOM, HELLRAZORS, DEATHFUCKOASCHZIPFI – Salzburg</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-baa4dfb04eb3031eccd2-2</link>

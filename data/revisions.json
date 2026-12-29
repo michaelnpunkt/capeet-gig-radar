@@ -94374,5 +94374,1373 @@
     "guid": "fcac9ea7a51320c38e68:1",
     "kind": "new",
     "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://fragrantsweat.bandcamp.com/",
+          "name": "FRAGRANT SWEAT"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/turist.music/",
+          "name": "TURIST"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-08",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "82e4f7803e852160f760",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "FRAGRANT SWEAT",
+          "url": "https://fragrantsweat.bandcamp.com/"
+        },
+        {
+          "label": "TURIST",
+          "url": "https://www.instagram.com/turist.music/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.clublucia.at/event/fragrant-sweat-turist/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "08.01.: FRAGRANT SWEAT / TURIST @ Lucia, Wien [web]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Lucia"
+    },
+    "event_id": "82e4f7803e852160f760",
+    "guid": "82e4f7803e852160f760:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.sisterless.band/",
+          "name": "SISTERLESS"
+        },
+        {
+          "country": null,
+          "link": "https://www.facebook.com/waranteeband/",
+          "name": "WARANTEE"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/thesunspots.official/",
+          "name": "The SUNSPOTS"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Graz",
+      "event_date": "2027-01-09",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "8725f15aed7dedf170df",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "SISTERLESS",
+          "url": "https://www.sisterless.band/"
+        },
+        {
+          "label": "WARANTEE",
+          "url": "https://www.facebook.com/waranteeband/"
+        },
+        {
+          "label": "The SUNSPOTS",
+          "url": "https://www.instagram.com/thesunspots.official/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/2222187615393595"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "09.01.: SISTERLESS / WARANTEE / The SUNSPOTS @ Club Wakuum, Graz [fb]",
+      "state": "Steiermark",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Club Wakuum"
+    },
+    "event_id": "8725f15aed7dedf170df",
+    "guid": "8725f15aed7dedf170df:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "D",
+          "link": "https://klinikel.bandcamp.com/",
+          "name": "KLINIKEL"
+        },
+        {
+          "country": null,
+          "link": "https://lautfragen.bandcamp.com/",
+          "name": "LAUT FRAGEN"
+        },
+        {
+          "country": null,
+          "link": "https://buntcunnies.at/",
+          "name": "BUNT CUNNIES"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-16",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "2c81d3d41e3968c7b562",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "KLINIKEL",
+          "url": "https://klinikel.bandcamp.com/"
+        },
+        {
+          "label": "LAUT FRAGEN",
+          "url": "https://lautfragen.bandcamp.com/"
+        },
+        {
+          "label": "BUNT CUNNIES",
+          "url": "https://buntcunnies.at/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1041685865652497"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "16.01.: KLINIKEL (d) / LAUT FRAGEN / BUNT CUNNIES @ Café Carina, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Café Carina"
+    },
+    "event_id": "2c81d3d41e3968c7b562",
+    "guid": "2c81d3d41e3968c7b562:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://bernhardeder.net/",
+          "name": "Bernhard Eder"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/thetristandacunaproject",
+          "name": "The TRISTAN DA CUNA PROJECT"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Hall in Tirol",
+      "event_date": "2027-01-21",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "7a2a2c08b97ffcdefb2a",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "Bernhard Eder",
+          "url": "https://bernhardeder.net/"
+        },
+        {
+          "label": "The TRISTAN DA CUNA PROJECT",
+          "url": "https://www.instagram.com/thetristandacunaproject"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.stromboli.at/bernhard-eder-the-tristan-da-cuna-project/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "21.01.: Bernhard Eder / The TRISTAN DA CUNA PROJECT @ Stromboli, Hall in Tirol [web]",
+      "state": "Tirol",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Stromboli"
+    },
+    "event_id": "7a2a2c08b97ffcdefb2a",
+    "guid": "7a2a2c08b97ffcdefb2a:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://bernhardeder.net/",
+          "name": "Bernhard Eder"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Salzburg",
+      "event_date": "2027-01-22",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "762f751a9d9cf22f5f86",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "Bernhard Eder",
+          "url": "https://bernhardeder.net/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.argekultur.at/Event/17811/bernhard-eder"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "22.01.: Bernhard Eder @ ARGEkultur, Salzburg [web]",
+      "state": "Salzburg",
+      "status": "scheduled",
+      "title": null,
+      "venue": "ARGEkultur"
+    },
+    "event_id": "762f751a9d9cf22f5f86",
+    "guid": "762f751a9d9cf22f5f86:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://bernhardeder.net/",
+          "name": "Bernhard Eder"
+        },
+        {
+          "country": null,
+          "link": "https://martinklein.at/",
+          "name": "Martin Klein"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Gaspoltshofen",
+      "event_date": "2027-01-23",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "025b2e6857421042f3ef",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "Bernhard Eder",
+          "url": "https://bernhardeder.net/"
+        },
+        {
+          "label": "Martin Klein",
+          "url": "https://martinklein.at/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.spielraum.at/details/fables-of-the-deconstruction"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "23.01.: Bernhard Eder / Martin Klein @ Spielraum, Gaspoltshofen [web]",
+      "state": "Oberösterreich",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Spielraum"
+    },
+    "event_id": "025b2e6857421042f3ef",
+    "guid": "025b2e6857421042f3ef:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.facebook.com/rollyinthedark666",
+          "name": "ROLLY IN THE DARK"
+        },
+        {
+          "country": null,
+          "link": "https://poormansrevenge.bandcamp.com/music",
+          "name": "POOR MAN'S REVENGE"
+        },
+        {
+          "country": null,
+          "link": "https://vanjoost.bandcamp.com/",
+          "name": "VAN JOOST"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-23",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "f79108264e95aabf60e7",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "ROLLY IN THE DARK",
+          "url": "https://www.facebook.com/rollyinthedark666"
+        },
+        {
+          "label": "POOR MAN'S REVENGE",
+          "url": "https://poormansrevenge.bandcamp.com/music"
+        },
+        {
+          "label": "VAN JOOST",
+          "url": "https://vanjoost.bandcamp.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1599630608582229"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "23.01.: ROLLY IN THE DARK / POOR MAN'S REVENGE / VAN JOOST @ Café Carina, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Café Carina"
+    },
+    "event_id": "f79108264e95aabf60e7",
+    "guid": "f79108264e95aabf60e7:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {
+      "venue": {
+        "from": "WUK",
+        "to": "WUK B72"
+      }
+    },
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "USA",
+          "link": "https://www.davehause.com/",
+          "name": "Dave Hause & The MERMAID"
+        },
+        {
+          "country": "USA",
+          "link": "https://www.facebook.com/SincereEngineer",
+          "name": "SINCERE ENGINEER Solo"
+        }
+      ],
+      "baseline": true,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-27",
+      "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "77c861065326307a08dc",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "Dave Hause & The MERMAID",
+          "url": "https://www.davehause.com/"
+        },
+        {
+          "label": "SINCERE ENGINEER Solo",
+          "url": "https://www.facebook.com/SincereEngineer"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1434163565150877/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "27.01.: Dave Hause & The MERMAID (usa) / SINCERE ENGINEER Solo (usa) @ WUK B72, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "WUK B72"
+    },
+    "event_id": "77c861065326307a08dc",
+    "guid": "77c861065326307a08dc:1",
+    "kind": "changed",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.instagram.com/midn_musik/",
+          "name": "MIDN"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/celestialguardmusic",
+          "name": "CELESTIAL GUARD"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-27",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "49c09152a41071eda3cd",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "MIDN",
+          "url": "https://www.instagram.com/midn_musik/"
+        },
+        {
+          "label": "CELESTIAL GUARD",
+          "url": "https://www.instagram.com/celestialguardmusic"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.clublucia.at/event/midn-celestial-guard/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "27.01.: MIDN / CELESTIAL GUARD @ Lucia, Wien [web]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Lucia"
+    },
+    "event_id": "49c09152a41071eda3cd",
+    "guid": "49c09152a41071eda3cd:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.instagram.com/gehoersturz.official/",
+          "name": "GEHÖRSTURZ"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/wirsindgiftig/",
+          "name": "GIFTIG"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/fireinthesubmarine/",
+          "name": "FIRE IN THE SUBMARINE"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-28",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "5ef0c7d87388460df2c0",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "GEHÖRSTURZ",
+          "url": "https://www.instagram.com/gehoersturz.official/"
+        },
+        {
+          "label": "GIFTIG",
+          "url": "https://www.instagram.com/wirsindgiftig/"
+        },
+        {
+          "label": "FIRE IN THE SUBMARINE",
+          "url": "https://www.instagram.com/fireinthesubmarine/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "28.01.: GEHÖRSTURZ / GIFTIG / FIRE IN THE SUBMARINE @ Lucia, Wien",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Lucia"
+    },
+    "event_id": "5ef0c7d87388460df2c0",
+    "guid": "5ef0c7d87388460df2c0:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "D",
+          "link": "https://lamaleza.bandcamp.com/",
+          "name": "MALEZA"
+        },
+        {
+          "country": null,
+          "link": "https://chorosia.bandcamp.com/",
+          "name": "CHOROSIA"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/brutecast/",
+          "name": "BRUTECAST"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-29",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "297eb29225b96903900c",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "MALEZA",
+          "url": "https://lamaleza.bandcamp.com/"
+        },
+        {
+          "label": "CHOROSIA",
+          "url": "https://chorosia.bandcamp.com/"
+        },
+        {
+          "label": "BRUTECAST",
+          "url": "https://www.instagram.com/brutecast/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1066339766029838"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "29.01.: MALEZA (d) / CHOROSIA / BRUTECAST @ Café Carina, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Café Carina"
+    },
+    "event_id": "297eb29225b96903900c",
+    "guid": "297eb29225b96903900c:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://bernhardeder.net/",
+          "name": "Bernhard Eder"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-02-03",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "770e8343a595ed8e3365",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "Bernhard Eder",
+          "url": "https://bernhardeder.net/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://porgy.at/events/13285/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "03.02.: Bernhard Eder @ Porgy & Bess, Wien [web]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Porgy & Bess"
+    },
+    "event_id": "770e8343a595ed8e3365",
+    "guid": "770e8343a595ed8e3365:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "D",
+          "link": "https://www.youwillgetwellsoon.com/",
+          "name": "GET WELL SOON"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Salzburg",
+      "event_date": "2027-02-04",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Alternative/Indie",
+        "source": "lastfm",
+        "subgenres": []
+      },
+      "id": "b7f97474d9ddbac92206",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "GET WELL SOON",
+          "url": "https://www.youwillgetwellsoon.com/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.argekultur.at/Event/17923/get-well-soon"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "04.02.: GET WELL SOON (d) @ ARGEkultur, Salzburg [web]",
+      "state": "Salzburg",
+      "status": "scheduled",
+      "title": null,
+      "venue": "ARGEkultur"
+    },
+    "event_id": "b7f97474d9ddbac92206",
+    "guid": "b7f97474d9ddbac92206:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {
+      "status": {
+        "from": "scheduled",
+        "to": "cancelled"
+      }
+    },
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "NOR",
+          "link": null,
+          "name": "Dagny"
+        }
+      ],
+      "baseline": true,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-02-10",
+      "first_seen_at": "2026-08-07T10:30:08.597781+00:00",
+      "genre": {
+        "family": "Sonstiges",
+        "source": "lastfm",
+        "subgenres": []
+      },
+      "id": "562643e6573bbc726fde",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "10.02.: Dagny (nor) @ Grelle Forelle, Wien [cancelled.]",
+      "state": "Wien",
+      "status": "cancelled",
+      "title": null,
+      "venue": "Grelle Forelle"
+    },
+    "event_id": "562643e6573bbc726fde",
+    "guid": "562643e6573bbc726fde:1",
+    "kind": "changed",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "GRE",
+          "link": "https://methismenaxotika.bandcamp.com/",
+          "name": "ΜΕΘΥΣΜΕΝΑ ΞΩΤΙΚΑ"
+        },
+        {
+          "country": null,
+          "link": "https://morphinepilgrims.bandcamp.com/",
+          "name": "MORPHINE PILGRIMS"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/_lovable_losers_/",
+          "name": "LOVABLE LOSERS"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-02-13",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "87e21a3b93c63f0535b2",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "ΜΕΘΥΣΜΕΝΑ ΞΩΤΙΚΑ",
+          "url": "https://methismenaxotika.bandcamp.com/"
+        },
+        {
+          "label": "MORPHINE PILGRIMS",
+          "url": "https://morphinepilgrims.bandcamp.com/"
+        },
+        {
+          "label": "LOVABLE LOSERS",
+          "url": "https://www.instagram.com/_lovable_losers_/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1527676192252361"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "13.02.: ΜΕΘΥΣΜΕΝΑ ΞΩΤΙΚΑ (gre) / MORPHINE PILGRIMS / LOVABLE LOSERS @ Venster, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Venster"
+    },
+    "event_id": "87e21a3b93c63f0535b2",
+    "guid": "87e21a3b93c63f0535b2:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://www.instagram.com/superfertig",
+          "name": "BEAKS"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Salzburg",
+      "event_date": "2027-02-19",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "b852e13be92562ed3899",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "BEAKS",
+          "url": "https://www.instagram.com/superfertig"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.argekultur.at/Event/17953/beaks"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "19.02.: BEAKS @ ARGEkultur, Salzburg [web]",
+      "state": "Salzburg",
+      "status": "scheduled",
+      "title": null,
+      "venue": "ARGEkultur"
+    },
+    "event_id": "b852e13be92562ed3899",
+    "guid": "b852e13be92562ed3899:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "UK",
+          "link": "https://mynewbandbelieve.bandcamp.com/",
+          "name": "MY NEW BAND BELIEVE"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-02-20",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "b5ac5ce3f8b960ca66a3",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "MY NEW BAND BELIEVE",
+          "url": "https://mynewbandbelieve.bandcamp.com/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://kupfticket.com/en/events/my-new-band-believe"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "20.02.: MY NEW BAND BELIEVE (uk) @ WUK (Projektraum), Wien [web]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "WUK (Projektraum)"
+    },
+    "event_id": "b5ac5ce3f8b960ca66a3",
+    "guid": "b5ac5ce3f8b960ca66a3:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "SWE",
+          "link": "https://sumanoise.bandcamp.com/",
+          "name": "SUMA"
+        },
+        {
+          "country": null,
+          "link": "https://www.facebook.com/arcticseasurvivors/",
+          "name": "ARCTIC SEA SURVIVORS"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Graz",
+      "event_date": "2027-03-07",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Metal",
+        "source": "lastfm",
+        "subgenres": [
+          "Doom Metal",
+          "Sludge Metal",
+          "Stoner Metal"
+        ]
+      },
+      "id": "d64157cd709c705efcf6",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "SUMA",
+          "url": "https://sumanoise.bandcamp.com/"
+        },
+        {
+          "label": "ARCTIC SEA SURVIVORS",
+          "url": "https://www.facebook.com/arcticseasurvivors/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1920391566041120"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "07.03.: SUMA (swe) / ARCTIC SEA SURVIVORS @ Club Wakuum, Graz [fb]",
+      "state": "Steiermark",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Club Wakuum"
+    },
+    "event_id": "d64157cd709c705efcf6",
+    "guid": "d64157cd709c705efcf6:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "CAN",
+          "link": "https://beyondcreation.bandcamp.com/music",
+          "name": "BEYOND CREATION"
+        },
+        {
+          "country": "USA",
+          "link": "https://inferi.bandcamp.com/music",
+          "name": "INFERI"
+        },
+        {
+          "country": "FRA",
+          "link": "https://fractaluniverseband.bandcamp.com/music",
+          "name": "FRACTAL UNIVERSE"
+        },
+        {
+          "country": "CAN",
+          "link": "https://fracturus.bandcamp.com/",
+          "name": "FRACTURUS"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-04-12",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "148e03d05b70d3e5e3f1",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "BEYOND CREATION",
+          "url": "https://beyondcreation.bandcamp.com/music"
+        },
+        {
+          "label": "INFERI",
+          "url": "https://inferi.bandcamp.com/music"
+        },
+        {
+          "label": "FRACTAL UNIVERSE",
+          "url": "https://fractaluniverseband.bandcamp.com/music"
+        },
+        {
+          "label": "FRACTURUS",
+          "url": "https://fracturus.bandcamp.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/2237980000083843/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "12.04.: BEYOND CREATION (can) / INFERI (usa) / FRACTAL UNIVERSE (fra) / FRACTURUS (can) @ Viper Room, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Viper Room"
+    },
+    "event_id": "148e03d05b70d3e5e3f1",
+    "guid": "148e03d05b70d3e5e3f1:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://daswartenhateinende.bandcamp.com/",
+          "name": "ENDE"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Graz",
+      "event_date": "2027-05-13",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Metal",
+        "source": "lastfm",
+        "subgenres": [
+          "Black Metal"
+        ]
+      },
+      "id": "6fc3e512baed4a4d3798",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "ENDE",
+          "url": "https://daswartenhateinende.bandcamp.com/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "13.05.: ENDE @ Music-House, Graz",
+      "state": "Steiermark",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Music-House"
+    },
+    "event_id": "6fc3e512baed4a4d3798",
+    "guid": "6fc3e512baed4a4d3798:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "CH",
+          "link": "https://urgeist93.bandcamp.com/",
+          "name": "URGEIST"
+        },
+        {
+          "country": null,
+          "link": "https://nostalgicdystopia.bandcamp.com/album/fechta",
+          "name": "FECHTA"
+        },
+        {
+          "country": "UKR/D",
+          "link": "https://www.instagram.com/melanka_piroschik/",
+          "name": "Melanka Piroschik"
+        },
+        {
+          "country": null,
+          "link": "https://jakobsteinmann.bandcamp.com/",
+          "name": "Jakob Steinmann"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Linz",
+      "event_date": "2027-05-14",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "f84331280e3c906b4ddf",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "URGEIST",
+          "url": "https://urgeist93.bandcamp.com/"
+        },
+        {
+          "label": "FECHTA",
+          "url": "https://nostalgicdystopia.bandcamp.com/album/fechta"
+        },
+        {
+          "label": "Melanka Piroschik",
+          "url": "https://www.instagram.com/melanka_piroschik/"
+        },
+        {
+          "label": "Jakob Steinmann",
+          "url": "https://jakobsteinmann.bandcamp.com/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://nostalgicdystopia.org/nd27/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "14.05.: URGEIST (ch) / FECHTA / Melanka Piroschik (ukr/d) / Jakob Steinmann @ Cinematograph, Linz [web]",
+      "state": "Oberösterreich",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Cinematograph"
+    },
+    "event_id": "f84331280e3c906b4ddf",
+    "guid": "f84331280e3c906b4ddf:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://soundcloud.com/djwarzonex",
+          "name": "DJ Warzone"
+        },
+        {
+          "country": null,
+          "link": null,
+          "name": "MARTERWERK"
+        },
+        {
+          "country": "D",
+          "link": "https://eychengeyst.bandcamp.com/",
+          "name": "EYCHENGEYST"
+        },
+        {
+          "country": null,
+          "link": "https://feralsanctuary.bandcamp.com/album/ferhengnis-demo-2026",
+          "name": "FERHENGNIS"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Linz",
+      "event_date": "2027-05-15",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Electronic/Industrial",
+        "source": "lastfm",
+        "subgenres": []
+      },
+      "id": "5f088c85606bb22d4a18",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "DJ Warzone",
+          "url": "https://soundcloud.com/djwarzonex"
+        },
+        {
+          "label": "EYCHENGEYST",
+          "url": "https://eychengeyst.bandcamp.com/"
+        },
+        {
+          "label": "FERHENGNIS",
+          "url": "https://feralsanctuary.bandcamp.com/album/ferhengnis-demo-2026"
+        },
+        {
+          "label": "[web]",
+          "url": "https://nostalgicdystopia.org/nd27/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "15.05.: DJ Warzone / MARTERWERK / EYCHENGEYST (d) / FERHENGNIS u.a. @ Cinematograph, Linz [web]",
+      "state": "Oberösterreich",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Cinematograph"
+    },
+    "event_id": "5f088c85606bb22d4a18",
+    "guid": "5f088c85606bb22d4a18:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://daswartenhateinende.bandcamp.com/",
+          "name": "ENDE"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Salzburg",
+      "event_date": "2027-05-26",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Metal",
+        "source": "lastfm",
+        "subgenres": [
+          "Black Metal"
+        ]
+      },
+      "id": "bd2a0d1dab04f46fa90f",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "ENDE",
+          "url": "https://daswartenhateinende.bandcamp.com/"
+        },
+        {
+          "label": "[web]",
+          "url": "https://www.argekultur.at/Event/17944/ende"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "26.05.: ENDE @ ARGEkultur, Salzburg [web]",
+      "state": "Salzburg",
+      "status": "scheduled",
+      "title": null,
+      "venue": "ARGEkultur"
+    },
+    "event_id": "bd2a0d1dab04f46fa90f",
+    "guid": "bd2a0d1dab04f46fa90f:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-29T09:39:15.355625+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "D",
+          "link": "https://247divaheaven.bandcamp.com/",
+          "name": "24/7 DIVA HEAVEN"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-29T09:39:15.355625+00:00",
+      "city": "Wien",
+      "event_date": "2027-11-27",
+      "first_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "91c52393641cc27bf569",
+      "last_seen_at": "2026-12-29T09:39:15.355625+00:00",
+      "links": [
+        {
+          "label": "24/7 DIVA HEAVEN",
+          "url": "https://247divaheaven.bandcamp.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/2362056451026041"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "27.11.: 24/7 DIVA HEAVEN (d) @ Arena (kl. Halle), Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Arena (kl. Halle)"
+    },
+    "event_id": "91c52393641cc27bf569",
+    "guid": "91c52393641cc27bf569:1",
+    "kind": "new",
+    "revision": 1
   }
 ]

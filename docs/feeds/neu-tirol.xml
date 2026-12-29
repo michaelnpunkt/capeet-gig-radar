@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:39:15 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-tirol.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: Bernhard Eder, The TRISTAN DA CUNA PROJECT – Hall in Tirol</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-7a2a2c08b97ffcdefb2a-1</link>
+      <guid isPermaLink="false">7a2a2c08b97ffcdefb2a:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-01-21 · Stromboli,  Hall in Tirol · Tirol</description>
+    </item>
     <item>
       <title>Neu: REVOLUTION ABOVE DISORDER – Lienz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-180cb0587cae08ad9df6-1</link>

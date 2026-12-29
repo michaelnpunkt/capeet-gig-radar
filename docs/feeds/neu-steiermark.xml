@@ -5,8 +5,29 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:51:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:39:15 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: SISTERLESS, WARANTEE, The SUNSPOTS – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8725f15aed7dedf170df-1</link>
+      <guid isPermaLink="false">8725f15aed7dedf170df:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-01-09 · Club Wakuum,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: SUMA, ARCTIC SEA SURVIVORS – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d64157cd709c705efcf6-1</link>
+      <guid isPermaLink="false">d64157cd709c705efcf6:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-03-07 · Club Wakuum,  Graz · Steiermark</description>
+    </item>
+    <item>
+      <title>Neu: ENDE – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-6fc3e512baed4a4d3798-1</link>
+      <guid isPermaLink="false">6fc3e512baed4a4d3798:1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:39:15 +0000</pubDate>
+      <description>2027-05-13 · Music-House,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Neu: HIDDEN BY THE GRAPES, LAMBDA, MANEKI NEKOČ, INTERSTELLAR BUNGALOW – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-056118b471c4fab43325-1</link>
@@ -685,27 +706,6 @@
       <guid isPermaLink="false">912bd00564a90aa4f1d7:1</guid>
       <pubDate>Wed, 14 Oct 2026 07:39:35 +0000</pubDate>
       <description>2026-10-25 · Club Wakuum,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: WE ARE CARGO CULT – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c833d2b9378165aa61eb-1</link>
-      <guid isPermaLink="false">c833d2b9378165aa61eb:1</guid>
-      <pubDate>Wed, 14 Oct 2026 07:39:35 +0000</pubDate>
-      <description>2026-11-19 · Café Wolf,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: SHADOWS OF BEYOND, CROWHEART, MEPHOBIA – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-d117104323d7ee09d1ae-1</link>
-      <guid isPermaLink="false">d117104323d7ee09d1ae:1</guid>
-      <pubDate>Wed, 14 Oct 2026 07:39:35 +0000</pubDate>
-      <description>2026-11-21 · Club Wakuum,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Geändert: LA CASA FANTOM, NO VIDA, PRUNKNELKE – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-857b39735bb7dc40a17c-2</link>
-      <guid isPermaLink="false">857b39735bb7dc40a17c:2</guid>
-      <pubDate>Tue, 13 Oct 2026 09:26:31 +0000</pubDate>
-      <description>2026-11-01 · SUb,  Graz · Steiermark · Line-up: LA CASA FANTOM → LA CASA FANTOM · NO VIDA · PRUNKNELKE</description>
     </item>
   </channel>
 </rss>
