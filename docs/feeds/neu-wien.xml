@@ -5,8 +5,43 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:39:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:22:27 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-wien.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: MANIC DAYS, BURGERS BURGERS, LEBERZERROZE – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c6a6c757a1ee60371d64-1</link>
+      <guid isPermaLink="false">c6a6c757a1ee60371d64:1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:27 +0000</pubDate>
+      <description>2027-01-30 · TüWi,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: GANGRENECTOMY, VAULT, CHILD CEMETERY – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8e2f6215b7aa40e3cb83-1</link>
+      <guid isPermaLink="false">8e2f6215b7aa40e3cb83:1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:27 +0000</pubDate>
+      <description>2027-03-28 · Venster,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: WASTELAND HAZE, ROCK – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-b8afcb553c631c1e0a4d-1</link>
+      <guid isPermaLink="false">b8afcb553c631c1e0a4d:1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:27 +0000</pubDate>
+      <description>2027-05-04 · Kramladen,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: HAIL CONJURER, ABSOLUTE KEY, WEATHERED CREST – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-45342b2221bff5a36ffb-1</link>
+      <guid isPermaLink="false">45342b2221bff5a36ffb:1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:27 +0000</pubDate>
+      <description>2027-05-06 · Viper Room,  Wien · Wien</description>
+    </item>
+    <item>
+      <title>Neu: WOLFHEART – Wien</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-3704f7efc767394d76e9-1</link>
+      <guid isPermaLink="false">3704f7efc767394d76e9:1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:27 +0000</pubDate>
+      <description>2027-09-29 · Viper Room,  Wien · Wien</description>
+    </item>
     <item>
       <title>Neu: FRAGRANT SWEAT, TURIST – Wien</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-82e4f7803e852160f760-1</link>
@@ -671,41 +706,6 @@
       <guid isPermaLink="false">028c2f2df697624a0caf:1</guid>
       <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
       <description>2027-04-02 · Venster,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: DO NOTHING – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-c34fb0b0567fdef04998-1</link>
-      <guid isPermaLink="false">c34fb0b0567fdef04998:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-04-20 · Chelsea,  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: NO CURE, PSYCHO-FRAME, GATES TO HELL, BOLTCUTTER – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-5bb63ce0956e5e416edf-1</link>
-      <guid isPermaLink="false">5bb63ce0956e5e416edf:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-05-13 · Flex (Café),  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: WOLFBRIGADE, VERRAT – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-2e3f4201cedc28b7e076-1</link>
-      <guid isPermaLink="false">2e3f4201cedc28b7e076:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-05-16 · Arena (gr. Halle),  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Neu: The SUICIDE MACHINES – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-224a3bb65977d50bc369-1</link>
-      <guid isPermaLink="false">224a3bb65977d50bc369:1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:42:45 +0000</pubDate>
-      <description>2027-06-09 · Arena (DreiRaum),  Wien · Wien</description>
-    </item>
-    <item>
-      <title>Geändert: NICKELCRACK, STRAGE DI STATO, DEGENERNATION, STÄB – Wien</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-e8a72d8e20ca421e82b0-4</link>
-      <guid isPermaLink="false">e8a72d8e20ca421e82b0:4</guid>
-      <pubDate>Sat, 12 Dec 2026 16:55:20 +0000</pubDate>
-      <description>2026-12-12 · SchloR,  Wien · Wien · Line-up: NICKELCRACK · HARSH RESPONSE · LHUMA · STRAGE DI STATO · STÄB → NICKELCRACK · STRAGE DI STATO · DEGENERNATION · STÄB</description>
     </item>
   </channel>
 </rss>

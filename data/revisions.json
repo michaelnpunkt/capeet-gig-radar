@@ -95742,5 +95742,291 @@
     "guid": "91c52393641cc27bf569:1",
     "kind": "new",
     "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-30T09:22:27.559910+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": null,
+          "link": "https://manicdays.bandcamp.com/",
+          "name": "MANIC DAYS"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/_burgersburgers_/",
+          "name": "BURGERS BURGERS"
+        },
+        {
+          "country": null,
+          "link": "https://leberzerroze.bandcamp.com/",
+          "name": "LEBERZERROZE"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-30T09:22:27.559910+00:00",
+      "city": "Wien",
+      "event_date": "2027-01-30",
+      "first_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "c6a6c757a1ee60371d64",
+      "last_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "links": [
+        {
+          "label": "MANIC DAYS",
+          "url": "https://manicdays.bandcamp.com/"
+        },
+        {
+          "label": "BURGERS BURGERS",
+          "url": "https://www.instagram.com/_burgersburgers_/"
+        },
+        {
+          "label": "LEBERZERROZE",
+          "url": "https://leberzerroze.bandcamp.com/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "30.01.: MANIC DAYS / BURGERS BURGERS / LEBERZERROZE @ TüWi, Wien",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "TüWi"
+    },
+    "event_id": "c6a6c757a1ee60371d64",
+    "guid": "c6a6c757a1ee60371d64:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-30T09:22:27.559910+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "ITA",
+          "link": "https://gangrenectomy.bandcamp.com/",
+          "name": "GANGRENECTOMY"
+        },
+        {
+          "country": null,
+          "link": "https://www.instagram.com/vault_slam/",
+          "name": "VAULT"
+        },
+        {
+          "country": null,
+          "link": "https://childcemetery.bandcamp.com/",
+          "name": "CHILD CEMETERY"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-30T09:22:27.559910+00:00",
+      "city": "Wien",
+      "event_date": "2027-03-28",
+      "first_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "8e2f6215b7aa40e3cb83",
+      "last_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "links": [
+        {
+          "label": "GANGRENECTOMY",
+          "url": "https://gangrenectomy.bandcamp.com/"
+        },
+        {
+          "label": "VAULT",
+          "url": "https://www.instagram.com/vault_slam/"
+        },
+        {
+          "label": "CHILD CEMETERY",
+          "url": "https://childcemetery.bandcamp.com/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "28.03.: GANGRENECTOMY (ita) / VAULT / CHILD CEMETERY @ Venster, Wien",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Venster"
+    },
+    "event_id": "8e2f6215b7aa40e3cb83",
+    "guid": "8e2f6215b7aa40e3cb83:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-30T09:22:27.559910+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "D",
+          "link": "https://wastelandhaze.bandcamp.com/",
+          "name": "WASTELAND HAZE"
+        },
+        {
+          "country": null,
+          "link": null,
+          "name": "ROCK"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-30T09:22:27.559910+00:00",
+      "city": "Wien",
+      "event_date": "2027-05-04",
+      "first_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "b8afcb553c631c1e0a4d",
+      "last_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "links": [
+        {
+          "label": "WASTELAND HAZE",
+          "url": "https://wastelandhaze.bandcamp.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1696381338530685/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "04.05.: WASTELAND HAZE (d) / ROCK @ Kramladen, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Kramladen"
+    },
+    "event_id": "b8afcb553c631c1e0a4d",
+    "guid": "b8afcb553c631c1e0a4d:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-30T09:22:27.559910+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "FIN",
+          "link": "https://hailconjurer.bandcamp.com/",
+          "name": "HAIL CONJURER"
+        },
+        {
+          "country": "FIN",
+          "link": "https://absolutekey.bandcamp.com/",
+          "name": "ABSOLUTE KEY"
+        },
+        {
+          "country": null,
+          "link": "https://weatheredcrest.bandcamp.com/",
+          "name": "WEATHERED CREST"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-30T09:22:27.559910+00:00",
+      "city": "Wien",
+      "event_date": "2027-05-06",
+      "first_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "genre": {
+        "family": "Unklassifiziert",
+        "source": "unclassified",
+        "subgenres": []
+      },
+      "id": "45342b2221bff5a36ffb",
+      "last_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "links": [
+        {
+          "label": "HAIL CONJURER",
+          "url": "https://hailconjurer.bandcamp.com/"
+        },
+        {
+          "label": "ABSOLUTE KEY",
+          "url": "https://absolutekey.bandcamp.com/"
+        },
+        {
+          "label": "WEATHERED CREST",
+          "url": "https://weatheredcrest.bandcamp.com/"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "06.05.: HAIL CONJURER (fin) / ABSOLUTE KEY (fin) / WEATHERED CREST @ Viper Room, Wien",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Viper Room"
+    },
+    "event_id": "45342b2221bff5a36ffb",
+    "guid": "45342b2221bff5a36ffb:1",
+    "kind": "new",
+    "revision": 1
+  },
+  {
+    "changes": {},
+    "detected_at": "2026-12-30T09:22:27.559910+00:00",
+    "event": {
+      "active": true,
+      "artists": [
+        {
+          "country": "FIN",
+          "link": "https://www.wolfheartmetal.com/",
+          "name": "WOLFHEART"
+        }
+      ],
+      "baseline": false,
+      "changed_at": "2026-12-30T09:22:27.559910+00:00",
+      "city": "Wien",
+      "event_date": "2027-09-29",
+      "first_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "genre": {
+        "family": "Metal",
+        "source": "lastfm",
+        "subgenres": [
+          "Death Metal",
+          "Black Metal",
+          "Doom Metal"
+        ]
+      },
+      "id": "3704f7efc767394d76e9",
+      "last_seen_at": "2026-12-30T09:22:27.559910+00:00",
+      "links": [
+        {
+          "label": "WOLFHEART",
+          "url": "https://www.wolfheartmetal.com/"
+        },
+        {
+          "label": "[fb]",
+          "url": "https://www.facebook.com/events/1158538300478116"
+        }
+      ],
+      "postal_code": null,
+      "revision": 1,
+      "source_text": "29.09.: WOLFHEART (fin) @ Viper Room, Wien [fb]",
+      "state": "Wien",
+      "status": "scheduled",
+      "title": null,
+      "venue": "Viper Room"
+    },
+    "event_id": "3704f7efc767394d76e9",
+    "guid": "3704f7efc767394d76e9:1",
+    "kind": "new",
+    "revision": 1
   }
 ]
