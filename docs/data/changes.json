@@ -1,6 +1,507 @@
 {
-  "generated_at": "2026-12-31T09:28:37.188833+00:00",
+  "generated_at": "2027-01-01T09:49:10.989148+00:00",
   "revisions": [
+    {
+      "anchor": "change-831db67db32c19f0095f-2",
+      "changes": {
+        "artists": {
+          "from": [
+            {
+              "name": "DOWNSET"
+            }
+          ],
+          "to": [
+            {
+              "name": "DOWNSET"
+            },
+            {
+              "name": "KICKDOWN"
+            },
+            {
+              "name": "PERFECT SKY"
+            }
+          ]
+        }
+      },
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "changed",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/DownsetLA",
+            "name": "DOWNSET"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/KickDown.WNHC",
+            "name": "KICKDOWN"
+          },
+          {
+            "country": null,
+            "link": "https://www.facebook.com/PerfectSky2.0",
+            "name": "PERFECT SKY"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-09",
+        "first_seen_at": "2026-12-16T13:29:57.475455+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "831db67db32c19f0095f",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "DOWNSET",
+            "url": "https://www.facebook.com/DownsetLA"
+          },
+          {
+            "label": "KICKDOWN",
+            "url": "https://www.facebook.com/KickDown.WNHC"
+          },
+          {
+            "label": "PERFECT SKY",
+            "url": "https://www.facebook.com/PerfectSky2.0"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/4532987796844806"
+          }
+        ],
+        "postal_code": null,
+        "revision": 2,
+        "source_text": "09.03.: DOWNSET (usa) / KICKDOWN / PERFECT SKY @ Weberknecht, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Weberknecht"
+      },
+      "event_id": "831db67db32c19f0095f",
+      "guid": "831db67db32c19f0095f:2",
+      "kind": "changed",
+      "revision": 2
+    },
+    {
+      "anchor": "change-cdd5d69f518c810f4ec8-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": null,
+            "link": "https://hektiks.bandcamp.com/",
+            "name": "HEKTIKS"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-02",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Punk",
+          "source": "lastfm",
+          "subgenres": [
+            "Crust Punk"
+          ]
+        },
+        "id": "cdd5d69f518c810f4ec8",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "HEKTIKS",
+            "url": "https://hektiks.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "02.01.: HEKTIKS @ Venster, Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Venster"
+      },
+      "event_id": "cdd5d69f518c810f4ec8",
+      "guid": "cdd5d69f518c810f4ec8:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-af5df264ee152a4f450a-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://amonyedi.bandcamp.com/",
+            "name": "AMON YEDI"
+          },
+          {
+            "country": null,
+            "link": "https://fraktur1.bandcamp.com/album/neue-heimat-fep002",
+            "name": "NEUE HEIMAT"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Salzburg",
+        "event_date": "2027-01-29",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "af5df264ee152a4f450a",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "AMON YEDI",
+            "url": "https://amonyedi.bandcamp.com/"
+          },
+          {
+            "label": "NEUE HEIMAT",
+            "url": "https://fraktur1.bandcamp.com/album/neue-heimat-fep002"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "29.01.: AMON YEDI (d) / NEUE HEIMAT @ Galerie 5020, Salzburg",
+        "state": "Salzburg",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Galerie 5020"
+      },
+      "event_id": "af5df264ee152a4f450a",
+      "guid": "af5df264ee152a4f450a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-0a329fdaa3ca354c2f6f-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "D",
+            "link": "https://www.instagram.com/christianeroesinger/",
+            "name": "Christiane Rösinger"
+          },
+          {
+            "country": null,
+            "link": null,
+            "name": "Die REVUE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Wien",
+        "event_date": "2027-01-29",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Sonstiges",
+          "source": "lastfm",
+          "subgenres": []
+        },
+        "id": "0a329fdaa3ca354c2f6f",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "Christiane Rösinger",
+            "url": "https://www.instagram.com/christianeroesinger/"
+          },
+          {
+            "label": "[web]",
+            "url": "https://kollektiv-kaorle.at/de/events/siluh-soiree-15-christiane-roesinger-die-revue-zusatzkonzert-29-01-2027"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "29.01.: Christiane Rösinger (d) / Die REVUE @ Kaorle OWA, Wien [web]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Kaorle OWA"
+      },
+      "event_id": "0a329fdaa3ca354c2f6f",
+      "guid": "0a329fdaa3ca354c2f6f:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-55c39b08947b2861708d-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://kutetheband.bandcamp.com/",
+            "name": "KUTE"
+          },
+          {
+            "country": null,
+            "link": "https://violetbloomhc.bandcamp.com/",
+            "name": "VIOLET BLOOM"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Innsbruck",
+        "event_date": "2027-02-12",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "55c39b08947b2861708d",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "KUTE",
+            "url": "https://kutetheband.bandcamp.com/"
+          },
+          {
+            "label": "VIOLET BLOOM",
+            "url": "https://violetbloomhc.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "12.02.: KUTE (uk) / VIOLET BLOOM @ Prometheus, Innsbruck",
+        "state": "Tirol",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Prometheus"
+      },
+      "event_id": "55c39b08947b2861708d",
+      "guid": "55c39b08947b2861708d:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-63dd11efcd488fe1c720-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "UK",
+            "link": "https://kutetheband.bandcamp.com/",
+            "name": "KUTE"
+          },
+          {
+            "country": null,
+            "link": "https://violetbloomhc.bandcamp.com/",
+            "name": "VIOLET BLOOM"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Graz",
+        "event_date": "2027-02-14",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "63dd11efcd488fe1c720",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "KUTE",
+            "url": "https://kutetheband.bandcamp.com/"
+          },
+          {
+            "label": "VIOLET BLOOM",
+            "url": "https://violetbloomhc.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "14.02.: KUTE (uk) / VIOLET BLOOM @ SUb, Graz",
+        "state": "Steiermark",
+        "status": "scheduled",
+        "title": null,
+        "venue": "SUb"
+      },
+      "event_id": "63dd11efcd488fe1c720",
+      "guid": "63dd11efcd488fe1c720:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-f46de77ade0d414cb158-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.facebook.com/uglykidjoetheband/",
+            "name": "UGLY KID JOE"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Wien",
+        "event_date": "2027-02-23",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "f46de77ade0d414cb158",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "UGLY KID JOE",
+            "url": "https://www.facebook.com/uglykidjoetheband/"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/29682137058061055"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "23.02.: UGLY KID JOE (usa) @ Flex, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Flex"
+      },
+      "event_id": "f46de77ade0d414cb158",
+      "guid": "f46de77ade0d414cb158:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-448ce4f50460c5d9553a-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "FRA",
+            "link": "https://prisonnierdutemps.bandcamp.com/",
+            "name": "PRISONNIER DU TEMPS"
+          },
+          {
+            "country": null,
+            "link": "https://urbanmisery.bandcamp.com/",
+            "name": "URBAN MISERY"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Wien",
+        "event_date": "2027-03-05",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "448ce4f50460c5d9553a",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "PRISONNIER DU TEMPS",
+            "url": "https://prisonnierdutemps.bandcamp.com/"
+          },
+          {
+            "label": "URBAN MISERY",
+            "url": "https://urbanmisery.bandcamp.com/"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "05.03.: PRISONNIER DU TEMPS (fra) / URBAN MISERY @ Arena (DreiRaum), Wien",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Arena (DreiRaum)"
+      },
+      "event_id": "448ce4f50460c5d9553a",
+      "guid": "448ce4f50460c5d9553a:1",
+      "kind": "new",
+      "revision": 1
+    },
+    {
+      "anchor": "change-692f7b359a05640567d2-1",
+      "changes": {},
+      "detected_at": "2027-01-01T09:49:10.989148+00:00",
+      "display_type": "new",
+      "event": {
+        "active": true,
+        "artists": [
+          {
+            "country": "USA",
+            "link": "https://www.instagram.com/fallujahsf",
+            "name": "FALLUJAH"
+          }
+        ],
+        "baseline": false,
+        "changed_at": "2027-01-01T09:49:10.989148+00:00",
+        "city": "Wien",
+        "event_date": "2027-04-04",
+        "first_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "genre": {
+          "family": "Unklassifiziert",
+          "source": "unclassified",
+          "subgenres": []
+        },
+        "id": "692f7b359a05640567d2",
+        "last_seen_at": "2027-01-01T09:49:10.989148+00:00",
+        "links": [
+          {
+            "label": "FALLUJAH",
+            "url": "https://www.instagram.com/fallujahsf"
+          },
+          {
+            "label": "[fb]",
+            "url": "https://www.facebook.com/events/1175299321614803"
+          }
+        ],
+        "postal_code": null,
+        "revision": 1,
+        "source_text": "04.04.: FALLUJAH (usa) @ Weberknecht, Wien [fb]",
+        "state": "Wien",
+        "status": "scheduled",
+        "title": null,
+        "venue": "Weberknecht"
+      },
+      "event_id": "692f7b359a05640567d2",
+      "guid": "692f7b359a05640567d2:1",
+      "kind": "new",
+      "revision": 1
+    },
     {
       "anchor": "change-c6a6c757a1ee60371d64-1",
       "changes": {},

@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:28:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:49:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-salzburg.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: AMON YEDI, NEUE HEIMAT – Salzburg</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-af5df264ee152a4f450a-1</link>
+      <guid isPermaLink="false">af5df264ee152a4f450a:1</guid>
+      <pubDate>Fri, 01 Jan 2027 09:49:10 +0000</pubDate>
+      <description>2027-01-29 · Galerie 5020,  Salzburg · Salzburg</description>
+    </item>
     <item>
       <title>Neu: Bernhard Eder – Salzburg</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-762f751a9d9cf22f5f86-1</link>

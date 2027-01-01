@@ -5,8 +5,15 @@
     <link>https://michaelnpunkt.github.io/capeet-gig-radar</link>
     <description>Neue, geänderte und nicht mehr gelistete Capeet-Konzerte in Österreich</description>
     <language>de-AT</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:28:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:49:10 +0000</lastBuildDate>
     <atom:link href="https://michaelnpunkt.github.io/capeet-gig-radar/feeds/neu-steiermark.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neu: KUTE, VIOLET BLOOM – Graz</title>
+      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-63dd11efcd488fe1c720-1</link>
+      <guid isPermaLink="false">63dd11efcd488fe1c720:1</guid>
+      <pubDate>Fri, 01 Jan 2027 09:49:10 +0000</pubDate>
+      <description>2027-02-14 · SUb,  Graz · Steiermark</description>
+    </item>
     <item>
       <title>Neu: SISTERLESS, WARANTEE, The SUNSPOTS – Graz</title>
       <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-8725f15aed7dedf170df-1</link>
@@ -699,13 +706,6 @@
       <guid isPermaLink="false">1a3e209ffa3e35ba00eb:1</guid>
       <pubDate>Thu, 15 Oct 2026 07:27:45 +0000</pubDate>
       <description>2026-11-18 · Music-House,  Graz · Steiermark</description>
-    </item>
-    <item>
-      <title>Neu: POPPO VON ROTT, BAMBI SHOOTS BACK – Graz</title>
-      <link>https://michaelnpunkt.github.io/capeet-gig-radar/changes.html#change-912bd00564a90aa4f1d7-1</link>
-      <guid isPermaLink="false">912bd00564a90aa4f1d7:1</guid>
-      <pubDate>Wed, 14 Oct 2026 07:39:35 +0000</pubDate>
-      <description>2026-10-25 · Club Wakuum,  Graz · Steiermark</description>
     </item>
   </channel>
 </rss>
